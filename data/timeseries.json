@@ -15,7 +15,8 @@
     "2026-W45",
     "2026-W46",
     "2026-W47",
-    "2026-W48"
+    "2026-W48",
+    "2026-W49"
   ],
   "repos": {
     "openclaw/openclaw": {
@@ -114,6 +115,12 @@
         "score": 81.22,
         "stars": 395094,
         "forks": 82961
+      },
+      "2026-W49": {
+        "rank": 3,
+        "score": 79.66,
+        "stars": 395478,
+        "forks": 83031
       }
     },
     "NousResearch/hermes-agent": {
@@ -212,6 +219,12 @@
         "score": 80.24,
         "stars": 265615,
         "forks": 60101
+      },
+      "2026-W49": {
+        "rank": 2,
+        "score": 81.07,
+        "stars": 267230,
+        "forks": 60774
       }
     },
     "microsoft/vscode": {
@@ -310,6 +323,12 @@
         "score": 77.03,
         "stars": 195754,
         "forks": 43888
+      },
+      "2026-W49": {
+        "rank": 9,
+        "score": 76.22,
+        "stars": 195902,
+        "forks": 44388
       }
     },
     "n8n-io/n8n": {
@@ -408,6 +427,12 @@
         "score": 80.63,
         "stars": 211915,
         "forks": 61633
+      },
+      "2026-W49": {
+        "rank": 5,
+        "score": 78.45,
+        "stars": 212604,
+        "forks": 61712
       }
     },
     "tensorflow/tensorflow": {
@@ -506,6 +531,12 @@
         "score": 74.55,
         "stars": 201789,
         "forks": 77418
+      },
+      "2026-W49": {
+        "rank": 10,
+        "score": 73.9,
+        "stars": 201876,
+        "forks": 77306
       }
     },
     "nodejs/node": {
@@ -604,6 +635,12 @@
         "score": 69.5,
         "stars": 123955,
         "forks": 38028
+      },
+      "2026-W49": {
+        "rank": 15,
+        "score": 71.28,
+        "stars": 124065,
+        "forks": 37934
       }
     },
     "langgenius/dify": {
@@ -702,6 +739,12 @@
         "score": 73.7,
         "stars": 161749,
         "forks": 25540
+      },
+      "2026-W49": {
+        "rank": 12,
+        "score": 72.68,
+        "stars": 162170,
+        "forks": 25610
       }
     },
     "vercel/next.js": {
@@ -800,6 +843,12 @@
         "score": 66.88,
         "stars": 143601,
         "forks": 32734
+      },
+      "2026-W49": {
+        "rank": 22,
+        "score": 69.85,
+        "stars": 143859,
+        "forks": 32654
       }
     },
     "huggingface/transformers": {
@@ -898,6 +947,12 @@
         "score": 75.61,
         "stars": 169373,
         "forks": 35279
+      },
+      "2026-W49": {
+        "rank": 11,
+        "score": 73.83,
+        "stars": 169435,
+        "forks": 35343
       }
     },
     "ggml-org/llama.cpp": {
@@ -996,6 +1051,12 @@
         "score": 76.87,
         "stars": 136164,
         "forks": 25969
+      },
+      "2026-W49": {
+        "rank": 8,
+        "score": 76.69,
+        "stars": 136759,
+        "forks": 26310
       }
     },
     "public-apis/public-apis": {
@@ -1094,6 +1155,12 @@
         "score": 61.4,
         "stars": 501011,
         "forks": 56276
+      },
+      "2026-W49": {
+        "rank": 53,
+        "score": 63.59,
+        "stars": 502246,
+        "forks": 56611
       }
     },
     "kubernetes/kubernetes": {
@@ -1192,6 +1259,12 @@
         "score": 71.68,
         "stars": 129344,
         "forks": 45106
+      },
+      "2026-W49": {
+        "rank": 28,
+        "score": 68.24,
+        "stars": 129397,
+        "forks": 45036
       }
     },
     "electron/electron": {
@@ -1290,6 +1363,12 @@
         "score": 62.92,
         "stars": 124067,
         "forks": 17895
+      },
+      "2026-W49": {
+        "rank": 63,
+        "score": 62.67,
+        "stars": 124214,
+        "forks": 17923
       }
     },
     "anomalyco/opencode": {
@@ -1388,6 +1467,12 @@
         "score": 80.56,
         "stars": 228769,
         "forks": 31104
+      },
+      "2026-W49": {
+        "rank": 6,
+        "score": 78.19,
+        "stars": 230210,
+        "forks": 31397
       }
     },
     "vllm-project/vllm": {
@@ -1486,6 +1571,12 @@
         "score": 72.19,
         "stars": 97413,
         "forks": 25185
+      },
+      "2026-W49": {
+        "rank": 13,
+        "score": 72.67,
+        "stars": 97912,
+        "forks": 25503
       }
     },
     "react/react-native": {
@@ -1584,6 +1675,12 @@
         "score": 66.74,
         "stars": 126993,
         "forks": 25421
+      },
+      "2026-W49": {
+        "rank": 33,
+        "score": 66.77,
+        "stars": 127030,
+        "forks": 25444
       }
     },
     "Significant-Gravitas/AutoGPT": {
@@ -1682,6 +1779,12 @@
         "score": 66.61,
         "stars": 188155,
         "forks": 45823
+      },
+      "2026-W49": {
+        "rank": 44,
+        "score": 65.15,
+        "stars": 188233,
+        "forks": 45817
       }
     },
     "freeCodeCamp/freeCodeCamp": {
@@ -1780,6 +1883,12 @@
         "score": 63.39,
         "stars": 459536,
         "forks": 47411
+      },
+      "2026-W49": {
+        "rank": 67,
+        "score": 62.2,
+        "stars": 459769,
+        "forks": 47355
       }
     },
     "home-assistant/core": {
@@ -1878,6 +1987,12 @@
         "score": 72.07,
         "stars": 92571,
         "forks": 39346
+      },
+      "2026-W49": {
+        "rank": 25,
+        "score": 68.48,
+        "stars": 92567,
+        "forks": 39401
       }
     },
     "openai/codex": {
@@ -1976,6 +2091,12 @@
         "score": 70.33,
         "stars": 136238,
         "forks": 21614
+      },
+      "2026-W49": {
+        "rank": 24,
+        "score": 69.06,
+        "stars": 136891,
+        "forks": 21688
       }
     },
     "open-webui/open-webui": {
@@ -2074,6 +2195,12 @@
         "score": 67.92,
         "stars": 159346,
         "forks": 23125
+      },
+      "2026-W49": {
+        "rank": 29,
+        "score": 68.2,
+        "stars": 159891,
+        "forks": 23196
       }
     },
     "github/spec-kit": {
@@ -2172,6 +2299,12 @@
         "score": 70.23,
         "stars": 151139,
         "forks": 13577
+      },
+      "2026-W49": {
+        "rank": 16,
+        "score": 71.26,
+        "stars": 153106,
+        "forks": 13754
       }
     },
     "earendil-works/pi": {
@@ -2270,6 +2403,12 @@
         "score": 70.62,
         "stars": 123503,
         "forks": 15953
+      },
+      "2026-W49": {
+        "rank": 18,
+        "score": 70.8,
+        "stars": 124893,
+        "forks": 16160
       }
     },
     "langchain-ai/langchain": {
@@ -2368,6 +2507,12 @@
         "score": 67.74,
         "stars": 149958,
         "forks": 25161
+      },
+      "2026-W49": {
+        "rank": 32,
+        "score": 67.07,
+        "stars": 150194,
+        "forks": 25215
       }
     },
     "flutter/flutter": {
@@ -2466,6 +2611,12 @@
         "score": 64.82,
         "stars": 181474,
         "forks": 32080
+      },
+      "2026-W49": {
+        "rank": 62,
+        "score": 62.67,
+        "stars": 181493,
+        "forks": 31979
       }
     },
     "google-gemini/gemini-cli": {
@@ -2564,6 +2715,12 @@
         "score": 63.11,
         "stars": 109023,
         "forks": 14982
+      },
+      "2026-W49": {
+        "rank": 58,
+        "score": 63.15,
+        "stars": 109437,
+        "forks": 15051
       }
     },
     "rust-lang/rust": {
@@ -2662,6 +2819,12 @@
         "score": 67.04,
         "stars": 122413,
         "forks": 16670
+      },
+      "2026-W49": {
+        "rank": 37,
+        "score": 65.87,
+        "stars": 122655,
+        "forks": 16599
       }
     },
     "supabase/supabase": {
@@ -2760,6 +2923,12 @@
         "score": 66.61,
         "stars": 115382,
         "forks": 15157
+      },
+      "2026-W49": {
+        "rank": 40,
+        "score": 65.55,
+        "stars": 115671,
+        "forks": 15105
       }
     },
     "ollama/ollama": {
@@ -2858,6 +3027,12 @@
         "score": 61.29,
         "stars": 187905,
         "forks": 19150
+      },
+      "2026-W49": {
+        "rank": 73,
+        "score": 61.41,
+        "stars": 188634,
+        "forks": 19301
       }
     },
     "affaan-m/ECC": {
@@ -2956,6 +3131,12 @@
         "score": 71.93,
         "stars": 309417,
         "forks": 45520
+      },
+      "2026-W49": {
+        "rank": 27,
+        "score": 68.35,
+        "stars": 313500,
+        "forks": 46027
       }
     },
     "ant-design/ant-design": {
@@ -3054,6 +3235,12 @@
         "score": 62.83,
         "stars": 100358,
         "forks": 54612
+      },
+      "2026-W49": {
+        "rank": 66,
+        "score": 62.24,
+        "stars": 100441,
+        "forks": 54603
       }
     },
     "react/react": {
@@ -3152,6 +3339,12 @@
         "score": 67.99,
         "stars": 252902,
         "forks": 51804
+      },
+      "2026-W49": {
+        "rank": 50,
+        "score": 64.34,
+        "stars": 252977,
+        "forks": 51896
       }
     },
     "immich-app/immich": {
@@ -3250,6 +3443,12 @@
         "score": 64.75,
         "stars": 119941,
         "forks": 7683
+      },
+      "2026-W49": {
+        "rank": 39,
+        "score": 65.62,
+        "stars": 120538,
+        "forks": 7735
       }
     },
     "zed-industries/zed": {
@@ -3348,6 +3547,12 @@
         "score": 65.11,
         "stars": 95567,
         "forks": 11819
+      },
+      "2026-W49": {
+        "rank": 36,
+        "score": 66.28,
+        "stars": 96062,
+        "forks": 11936
       }
     },
     "elastic/elasticsearch": {
@@ -3446,6 +3651,12 @@
         "score": 65.44,
         "stars": 78796,
         "forks": 26150
+      },
+      "2026-W49": {
+        "rank": 47,
+        "score": 64.71,
+        "stars": 78859,
+        "forks": 26131
       }
     },
     "spring-projects/spring-boot": {
@@ -3544,6 +3755,12 @@
         "score": 59.02,
         "stars": 82017,
         "forks": 42699
+      },
+      "2026-W49": {
+        "rank": 114,
+        "score": 54.73,
+        "stars": 81919,
+        "forks": 42591
       }
     },
     "langflow-ai/langflow": {
@@ -3642,6 +3859,12 @@
         "score": 57.38,
         "stars": 156882,
         "forks": 10442
+      },
+      "2026-W49": {
+        "rank": 88,
+        "score": 58.26,
+        "stars": 157039,
+        "forks": 10473
       }
     },
     "angular/angular": {
@@ -3740,6 +3963,12 @@
         "score": 65.84,
         "stars": 101562,
         "forks": 28169
+      },
+      "2026-W49": {
+        "rank": 65,
+        "score": 62.32,
+        "stars": 101628,
+        "forks": 28063
       }
     },
     "pytorch/pytorch": {
@@ -3838,6 +4067,12 @@
         "score": 62.75,
         "stars": 105799,
         "forks": 30701
+      },
+      "2026-W49": {
+        "rank": 81,
+        "score": 60.06,
+        "stars": 105792,
+        "forks": 30636
       }
     },
     "godotengine/godot": {
@@ -3936,6 +4171,12 @@
         "score": 62.44,
         "stars": 120628,
         "forks": 27619
+      },
+      "2026-W49": {
+        "rank": 56,
+        "score": 63.39,
+        "stars": 121230,
+        "forks": 27729
       }
     },
     "mui/material-ui": {
@@ -4034,6 +4275,12 @@
         "score": 61.17,
         "stars": 99391,
         "forks": 32459
+      },
+      "2026-W49": {
+        "rank": 68,
+        "score": 61.67,
+        "stars": 99425,
+        "forks": 32452
       }
     },
     "santifer/career-ops": {
@@ -4158,6 +4405,12 @@
         "score": 61.58,
         "stars": 94593,
         "forks": 11373
+      },
+      "2026-W49": {
+        "rank": 78,
+        "score": 60.58,
+        "stars": 94957,
+        "forks": 11446
       }
     },
     "ansible/ansible": {
@@ -4256,6 +4509,12 @@
         "score": 58,
         "stars": 71664,
         "forks": 24389
+      },
+      "2026-W49": {
+        "rank": 126,
+        "score": 52.6,
+        "stars": 71631,
+        "forks": 24369
       }
     },
     "ohmyzsh/ohmyzsh": {
@@ -4354,6 +4613,12 @@
         "score": 51,
         "stars": 190868,
         "forks": 27172
+      },
+      "2026-W49": {
+        "rank": 69,
+        "score": 61.67,
+        "stars": 190951,
+        "forks": 27041
       }
     },
     "oven-sh/bun": {
@@ -4452,6 +4717,12 @@
         "score": 54.36,
         "stars": 96842,
         "forks": 5219
+      },
+      "2026-W49": {
+        "rank": 92,
+        "score": 57.85,
+        "stars": 97106,
+        "forks": 5231
       }
     },
     "Comfy-Org/ComfyUI": {
@@ -4550,6 +4821,12 @@
         "score": 63.31,
         "stars": 148271,
         "forks": 17660
+      },
+      "2026-W49": {
+        "rank": 57,
+        "score": 63.28,
+        "stars": 149360,
+        "forks": 17837
       }
     },
     "bitcoin/bitcoin": {
@@ -4648,6 +4925,12 @@
         "score": 59.15,
         "stars": 90747,
         "forks": 39467
+      },
+      "2026-W49": {
+        "rank": 89,
+        "score": 58.24,
+        "stars": 90786,
+        "forks": 39454
       }
     },
     "astral-sh/uv": {
@@ -4746,6 +5029,12 @@
         "score": 53.13,
         "stars": 92648,
         "forks": 3930
+      },
+      "2026-W49": {
+        "rank": 146,
+        "score": 49.9,
+        "stars": 92774,
+        "forks": 4001
       }
     },
     "Fission-AI/OpenSpec": {
@@ -4844,6 +5133,12 @@
         "score": 48.23,
         "stars": 75553,
         "forks": 5164
+      },
+      "2026-W49": {
+        "rank": 161,
+        "score": 47.17,
+        "stars": 76073,
+        "forks": 5221
       }
     },
     "twbs/bootstrap": {
@@ -4942,6 +5237,12 @@
         "score": 67.18,
         "stars": 175114,
         "forks": 78759
+      },
+      "2026-W49": {
+        "rank": 31,
+        "score": 67.97,
+        "stars": 175125,
+        "forks": 78910
       }
     },
     "mrdoob/three.js": {
@@ -5040,6 +5341,12 @@
         "score": 66.12,
         "stars": 119222,
         "forks": 37009
+      },
+      "2026-W49": {
+        "rank": 34,
+        "score": 66.47,
+        "stars": 119878,
+        "forks": 37103
       }
     },
     "storybookjs/storybook": {
@@ -5138,6 +5445,12 @@
         "score": 60.94,
         "stars": 91697,
         "forks": 10587
+      },
+      "2026-W49": {
+        "rank": 79,
+        "score": 60.51,
+        "stars": 91796,
+        "forks": 10595
       }
     },
     "nexu-io/open-design": {
@@ -5236,6 +5549,12 @@
         "score": 62.49,
         "stars": 109139,
         "forks": 12346
+      },
+      "2026-W49": {
+        "rank": 84,
+        "score": 59.6,
+        "stars": 110373,
+        "forks": 12447
       }
     },
     "microsoft/playwright": {
@@ -5334,6 +5653,12 @@
         "score": 62.05,
         "stars": 100904,
         "forks": 6957
+      },
+      "2026-W49": {
+        "rank": 82,
+        "score": 59.86,
+        "stars": 101408,
+        "forks": 7019
       }
     },
     "lobehub/lobehub": {
@@ -5408,6 +5733,12 @@
         "score": 64.15,
         "stars": 86054,
         "forks": 16350
+      },
+      "2026-W49": {
+        "rank": 61,
+        "score": 62.71,
+        "stars": 86291,
+        "forks": 16375
       }
     },
     "clash-verge-rev/clash-verge-rev": {
@@ -5506,6 +5837,12 @@
         "score": 64.98,
         "stars": 160182,
         "forks": 11516
+      },
+      "2026-W49": {
+        "rank": 48,
+        "score": 64.46,
+        "stars": 161683,
+        "forks": 11634
       }
     },
     "rustdesk/rustdesk": {
@@ -5604,6 +5941,12 @@
         "score": 67.39,
         "stars": 130984,
         "forks": 21134
+      },
+      "2026-W49": {
+        "rank": 35,
+        "score": 66.34,
+        "stars": 132229,
+        "forks": 21444
       }
     },
     "microsoft/PowerToys": {
@@ -5702,6 +6045,12 @@
         "score": 61.3,
         "stars": 141326,
         "forks": 8729
+      },
+      "2026-W49": {
+        "rank": 77,
+        "score": 60.95,
+        "stars": 141580,
+        "forks": 8749
       }
     },
     "neovim/neovim": {
@@ -5800,6 +6149,12 @@
         "score": 56.22,
         "stars": 103955,
         "forks": 7345
+      },
+      "2026-W49": {
+        "rank": 101,
+        "score": 56.47,
+        "stars": 104043,
+        "forks": 7343
       }
     },
     "rails/rails": {
@@ -5954,6 +6309,12 @@
         "score": 53.83,
         "stars": 128848,
         "forks": 11445
+      },
+      "2026-W49": {
+        "rank": 129,
+        "score": 52.44,
+        "stars": 129529,
+        "forks": 11431
       }
     },
     "paperclipai/paperclip": {
@@ -6052,6 +6413,12 @@
         "score": 72.28,
         "stars": 116231,
         "forks": 19306
+      },
+      "2026-W49": {
+        "rank": 19,
+        "score": 70.57,
+        "stars": 118436,
+        "forks": 19715
       }
     },
     "redis/redis": {
@@ -6150,6 +6517,12 @@
         "score": 57.48,
         "stars": 77717,
         "forks": 24983
+      },
+      "2026-W49": {
+        "rank": 99,
+        "score": 56.51,
+        "stars": 77816,
+        "forks": 24979
       }
     },
     "2dust/v2rayN": {
@@ -6248,6 +6621,12 @@
         "score": 64.52,
         "stars": 121262,
         "forks": 16381
+      },
+      "2026-W49": {
+        "rank": 38,
+        "score": 65.79,
+        "stars": 121817,
+        "forks": 16439
       }
     },
     "scikit-learn/scikit-learn": {
@@ -6346,6 +6725,12 @@
         "score": 56.87,
         "stars": 68296,
         "forks": 27686
+      },
+      "2026-W49": {
+        "rank": 95,
+        "score": 57.39,
+        "stars": 68396,
+        "forks": 27730
       }
     },
     "firstcontributions/first-contributions": {
@@ -6470,6 +6855,12 @@
         "score": 59.81,
         "stars": 85683,
         "forks": 12084
+      },
+      "2026-W49": {
+        "rank": 83,
+        "score": 59.84,
+        "stars": 86002,
+        "forks": 12151
       }
     },
     "browser-use/browser-use": {
@@ -6568,6 +6959,12 @@
         "score": 62.18,
         "stars": 121846,
         "forks": 13621
+      },
+      "2026-W49": {
+        "rank": 60,
+        "score": 62.91,
+        "stars": 122405,
+        "forks": 13699
       }
     },
     "Shubhamsaboo/awesome-llm-apps": {
@@ -6666,6 +7063,12 @@
         "score": 50.01,
         "stars": 145509,
         "forks": 21411
+      },
+      "2026-W49": {
+        "rank": 113,
+        "score": 54.75,
+        "stars": 146386,
+        "forks": 21571
       }
     },
     "OpenHands/OpenHands": {
@@ -6764,6 +7167,12 @@
         "score": 64.47,
         "stars": 94153,
         "forks": 12601
+      },
+      "2026-W49": {
+        "rank": 51,
+        "score": 64.17,
+        "stars": 94622,
+        "forks": 12707
       }
     },
     "vitejs/vite": {
@@ -6930,6 +7339,12 @@
         "score": 45.76,
         "stars": 226415,
         "forks": 51339
+      },
+      "2026-W49": {
+        "rank": 170,
+        "score": 44.99,
+        "stars": 226564,
+        "forks": 51370
       }
     },
     "koala73/worldmonitor": {
@@ -7028,6 +7443,12 @@
         "score": 61.39,
         "stars": 91106,
         "forks": 14144
+      },
+      "2026-W49": {
+        "rank": 71,
+        "score": 61.49,
+        "stars": 91359,
+        "forks": 14204
       }
     },
     "golang/go": {
@@ -7126,6 +7547,12 @@
         "score": 52.53,
         "stars": 140144,
         "forks": 20187
+      },
+      "2026-W49": {
+        "rank": 133,
+        "score": 52.04,
+        "stars": 139988,
+        "forks": 20085
       }
     },
     "denoland/deno": {
@@ -7224,6 +7651,12 @@
         "score": 41.06,
         "stars": 109009,
         "forks": 6599
+      },
+      "2026-W49": {
+        "rank": 165,
+        "score": 46.68,
+        "stars": 109055,
+        "forks": 6664
       }
     },
     "fastapi/fastapi": {
@@ -7322,6 +7755,12 @@
         "score": 52.73,
         "stars": 105029,
         "forks": 10367
+      },
+      "2026-W49": {
+        "rank": 119,
+        "score": 54.25,
+        "stars": 105116,
+        "forks": 10419
       }
     },
     "nilbuild/developer-roadmap": {
@@ -7420,6 +7859,12 @@
         "score": 62.11,
         "stars": 372632,
         "forks": 45380
+      },
+      "2026-W49": {
+        "rank": 54,
+        "score": 63.53,
+        "stars": 373085,
+        "forks": 45526
       }
     },
     "spring-projects/spring-framework": {
@@ -7592,6 +8037,12 @@
         "score": 60.57,
         "stars": 402130,
         "forks": 67224
+      },
+      "2026-W49": {
+        "rank": 64,
+        "score": 62.37,
+        "stars": 402527,
+        "forks": 67311
       }
     },
     "ruvnet/RuView": {
@@ -7690,6 +8141,12 @@
         "score": 51.05,
         "stars": 104936,
         "forks": 13599
+      },
+      "2026-W49": {
+        "rank": 136,
+        "score": 51.25,
+        "stars": 105614,
+        "forks": 13742
       }
     },
     "localsend/localsend": {
@@ -7788,6 +8245,12 @@
         "score": 52.88,
         "stars": 100436,
         "forks": 5770
+      },
+      "2026-W49": {
+        "rank": 148,
+        "score": 49.47,
+        "stars": 101614,
+        "forks": 5891
       }
     },
     "farion1231/cc-switch": {
@@ -7886,6 +8349,12 @@
         "score": 70.52,
         "stars": 156627,
         "forks": 10227
+      },
+      "2026-W49": {
+        "rank": 23,
+        "score": 69.6,
+        "stars": 158217,
+        "forks": 10342
       }
     },
     "headroomlabs-ai/headroom": {
@@ -7984,6 +8453,12 @@
         "score": 61.7,
         "stars": 80649,
         "forks": 6321
+      },
+      "2026-W49": {
+        "rank": 74,
+        "score": 61.2,
+        "stars": 81197,
+        "forks": 6384
       }
     },
     "firecrawl/firecrawl": {
@@ -8082,6 +8557,12 @@
         "score": 62.38,
         "stars": 207664,
         "forks": 10855
+      },
+      "2026-W49": {
+        "rank": 59,
+        "score": 63.07,
+        "stars": 213600,
+        "forks": 11354
       }
     },
     "tw93/Mole": {
@@ -8180,6 +8661,12 @@
         "score": 55.21,
         "stars": 75950,
         "forks": 2726
+      },
+      "2026-W49": {
+        "rank": 110,
+        "score": 55.31,
+        "stars": 76703,
+        "forks": 2769
       }
     },
     "axios/axios": {
@@ -8278,6 +8765,12 @@
         "score": 54.59,
         "stars": 109483,
         "forks": 12108
+      },
+      "2026-W49": {
+        "rank": 144,
+        "score": 49.97,
+        "stars": 109446,
+        "forks": 12149
       }
     },
     "microsoft/markitdown": {
@@ -8376,6 +8869,12 @@
         "score": 46.83,
         "stars": 198053,
         "forks": 15005
+      },
+      "2026-W49": {
+        "rank": 171,
+        "score": 44.29,
+        "stars": 199121,
+        "forks": 15132
       }
     },
     "python/cpython": {
@@ -8474,6 +8973,12 @@
         "score": 56.6,
         "stars": 78449,
         "forks": 36565
+      },
+      "2026-W49": {
+        "rank": 115,
+        "score": 54.73,
+        "stars": 78476,
+        "forks": 36487
       }
     },
     "louislam/uptime-kuma": {
@@ -8572,6 +9077,12 @@
         "score": 58.42,
         "stars": 94790,
         "forks": 8876
+      },
+      "2026-W49": {
+        "rank": 118,
+        "score": 54.53,
+        "stars": 95051,
+        "forks": 8896
       }
     },
     "f/prompts.chat": {
@@ -8670,6 +9181,12 @@
         "score": 61.67,
         "stars": 178324,
         "forks": 22729
+      },
+      "2026-W49": {
+        "rank": 106,
+        "score": 55.5,
+        "stars": 178956,
+        "forks": 22787
       }
     },
     "Stirling-Tools/Stirling-PDF": {
@@ -8768,6 +9285,12 @@
         "score": 56.93,
         "stars": 97301,
         "forks": 9397
+      },
+      "2026-W49": {
+        "rank": 98,
+        "score": 56.52,
+        "stars": 97783,
+        "forks": 9322
       }
     },
     "justjavac/free-programming-books-zh_CN": {
@@ -8866,6 +9389,12 @@
         "score": 33.27,
         "stars": 119693,
         "forks": 28237
+      },
+      "2026-W49": {
+        "rank": 207,
+        "score": 33.37,
+        "stars": 119739,
+        "forks": 28239
       }
     },
     "opencv/opencv": {
@@ -8964,6 +9493,12 @@
         "score": 59.52,
         "stars": 91692,
         "forks": 57124
+      },
+      "2026-W49": {
+        "rank": 80,
+        "score": 60.22,
+        "stars": 91786,
+        "forks": 57144
       }
     },
     "puppeteer/puppeteer": {
@@ -9062,6 +9597,12 @@
         "score": 55.9,
         "stars": 95895,
         "forks": 9603
+      },
+      "2026-W49": {
+        "rank": 111,
+        "score": 55.28,
+        "stars": 95920,
+        "forks": 9608
       }
     },
     "thedotmack/claude-mem": {
@@ -9160,6 +9701,12 @@
         "score": 71.16,
         "stars": 119273,
         "forks": 10361
+      },
+      "2026-W49": {
+        "rank": 14,
+        "score": 71.4,
+        "stars": 120843,
+        "forks": 10523
       }
     },
     "github/gitignore": {
@@ -9258,6 +9805,12 @@
         "score": 54.82,
         "stars": 176434,
         "forks": 82010
+      },
+      "2026-W49": {
+        "rank": 132,
+        "score": 52.14,
+        "stars": 176492,
+        "forks": 81975
       }
     },
     "syncthing/syncthing": {
@@ -9356,6 +9909,12 @@
         "score": 39.81,
         "stars": 90747,
         "forks": 5599
+      },
+      "2026-W49": {
+        "rank": 179,
+        "score": 42.88,
+        "stars": 91070,
+        "forks": 5628
       }
     },
     "odoo/odoo": {
@@ -9468,6 +10027,12 @@
         "score": 54.93,
         "stars": 143445,
         "forks": 15439
+      },
+      "2026-W49": {
+        "rank": 94,
+        "score": 57.61,
+        "stars": 144517,
+        "forks": 15645
       }
     },
     "fatedier/frp": {
@@ -9566,6 +10131,12 @@
         "score": 40.8,
         "stars": 110733,
         "forks": 15311
+      },
+      "2026-W49": {
+        "rank": 183,
+        "score": 41.15,
+        "stars": 110891,
+        "forks": 15342
       }
     },
     "iptv-org/iptv": {
@@ -9664,6 +10235,12 @@
         "score": 58.12,
         "stars": 144583,
         "forks": 8620
+      },
+      "2026-W49": {
+        "rank": 85,
+        "score": 59.47,
+        "stars": 144969,
+        "forks": 8662
       }
     },
     "tensorflow/models": {
@@ -9762,6 +10339,12 @@
         "score": 37.71,
         "stars": 77634,
         "forks": 44703
+      },
+      "2026-W49": {
+        "rank": 203,
+        "score": 34.33,
+        "stars": 77632,
+        "forks": 44691
       }
     },
     "excalidraw/excalidraw": {
@@ -9860,6 +10443,12 @@
         "score": 47.3,
         "stars": 136182,
         "forks": 16264
+      },
+      "2026-W49": {
+        "rank": 152,
+        "score": 48.92,
+        "stars": 136607,
+        "forks": 16377
       }
     },
     "pbakaus/impeccable": {
@@ -9958,6 +10547,12 @@
         "score": 64.81,
         "stars": 115487,
         "forks": 6883
+      },
+      "2026-W49": {
+        "rank": 46,
+        "score": 64.83,
+        "stars": 119458,
+        "forks": 7162
       }
     },
     "code-yeongyu/oh-my-openagent": {
@@ -10056,6 +10651,12 @@
         "score": 55.23,
         "stars": 71080,
         "forks": 5836
+      },
+      "2026-W49": {
+        "rank": 90,
+        "score": 58.16,
+        "stars": 71230,
+        "forks": 5881
       }
     },
     "netdata/netdata": {
@@ -10186,6 +10787,12 @@
         "score": 35.58,
         "stars": 143620,
         "forks": 16898
+      },
+      "2026-W49": {
+        "rank": 200,
+        "score": 34.91,
+        "stars": 143807,
+        "forks": 16930
       }
     },
     "avelino/awesome-go": {
@@ -10284,6 +10891,12 @@
         "score": 58.38,
         "stars": 195558,
         "forks": 13761
+      },
+      "2026-W49": {
+        "rank": 76,
+        "score": 61,
+        "stars": 196896,
+        "forks": 13788
       }
     },
     "FlowiseAI/Flowise": {
@@ -10390,6 +11003,12 @@
         "score": 38.3,
         "stars": 98813,
         "forks": 14443
+      },
+      "2026-W49": {
+        "rank": 211,
+        "score": 32.75,
+        "stars": 99039,
+        "forks": 14483
       }
     },
     "Graphify-Labs/graphify": {
@@ -10488,6 +11107,12 @@
         "score": 71.42,
         "stars": 152414,
         "forks": 14652
+      },
+      "2026-W49": {
+        "rank": 17,
+        "score": 71.07,
+        "stars": 155367,
+        "forks": 14967
       }
     },
     "666ghj/MiroFish": {
@@ -10586,6 +11211,12 @@
         "score": 28.45,
         "stars": 86441,
         "forks": 13081
+      },
+      "2026-W49": {
+        "rank": 213,
+        "score": 31.91,
+        "stars": 87202,
+        "forks": 13209
       }
     },
     "punkpeye/awesome-mcp-servers": {
@@ -10684,6 +11315,12 @@
         "score": 50.69,
         "stars": 98421,
         "forks": 20742
+      },
+      "2026-W49": {
+        "rank": 137,
+        "score": 51.13,
+        "stars": 98667,
+        "forks": 21280
       }
     },
     "microsoft/terminal": {
@@ -10782,6 +11419,12 @@
         "score": 48.27,
         "stars": 105484,
         "forks": 9740
+      },
+      "2026-W49": {
+        "rank": 147,
+        "score": 49.59,
+        "stars": 105569,
+        "forks": 9767
       }
     },
     "django/django": {
@@ -10880,6 +11523,12 @@
         "score": 49.62,
         "stars": 91908,
         "forks": 35112
+      },
+      "2026-W49": {
+        "rank": 167,
+        "score": 45.84,
+        "stars": 91840,
+        "forks": 35008
       }
     },
     "gohugoio/hugo": {
@@ -10978,6 +11627,12 @@
         "score": 51.32,
         "stars": 90554,
         "forks": 8528
+      },
+      "2026-W49": {
+        "rank": 130,
+        "score": 52.37,
+        "stars": 90604,
+        "forks": 8577
       }
     },
     "tauri-apps/tauri": {
@@ -11076,6 +11731,12 @@
         "score": 54.3,
         "stars": 113180,
         "forks": 4234
+      },
+      "2026-W49": {
+        "rank": 103,
+        "score": 55.85,
+        "stars": 113326,
+        "forks": 4250
       }
     },
     "Snailclimb/JavaGuide": {
@@ -11174,6 +11835,12 @@
         "score": 41.5,
         "stars": 159654,
         "forks": 46094
+      },
+      "2026-W49": {
+        "rank": 157,
+        "score": 48.09,
+        "stars": 159730,
+        "forks": 46083
       }
     },
     "laravel/laravel": {
@@ -11272,6 +11939,12 @@
         "score": 46.27,
         "stars": 85481,
         "forks": 25457
+      },
+      "2026-W49": {
+        "rank": 182,
+        "score": 41.39,
+        "stars": 85407,
+        "forks": 25315
       }
     },
     "sveltejs/svelte": {
@@ -11370,6 +12043,12 @@
         "score": 60.05,
         "stars": 89895,
         "forks": 6124
+      },
+      "2026-W49": {
+        "rank": 87,
+        "score": 58.71,
+        "stars": 90031,
+        "forks": 5988
       }
     },
     "MemPalace/mempalace": {
@@ -11530,6 +12209,12 @@
         "score": 36.64,
         "stars": 129610,
         "forks": 12504
+      },
+      "2026-W49": {
+        "rank": 198,
+        "score": 35.47,
+        "stars": 129644,
+        "forks": 12507
       }
     },
     "torvalds/linux": {
@@ -11628,6 +12313,12 @@
         "score": 52.35,
         "stars": 256524,
         "forks": 66717
+      },
+      "2026-W49": {
+        "rank": 124,
+        "score": 53.18,
+        "stars": 257272,
+        "forks": 66804
       }
     },
     "obra/superpowers": {
@@ -11726,6 +12417,12 @@
         "score": 52.69,
         "stars": 324842,
         "forks": 28818
+      },
+      "2026-W49": {
+        "rank": 104,
+        "score": 55.82,
+        "stars": 330587,
+        "forks": 29457
       }
     },
     "modelcontextprotocol/servers": {
@@ -11824,6 +12521,12 @@
         "score": 54.13,
         "stars": 92190,
         "forks": 11977
+      },
+      "2026-W49": {
+        "rank": 131,
+        "score": 52.16,
+        "stars": 92378,
+        "forks": 11996
       }
     },
     "tailwindlabs/tailwindcss": {
@@ -11922,6 +12625,12 @@
         "score": 53.22,
         "stars": 98694,
         "forks": 6398
+      },
+      "2026-W49": {
+        "rank": 102,
+        "score": 56.43,
+        "stars": 98996,
+        "forks": 6334
       }
     },
     "ZhuLinsen/daily_stock_analysis": {
@@ -12020,6 +12729,12 @@
         "score": 62.86,
         "stars": 73964,
         "forks": 58196
+      },
+      "2026-W49": {
+        "rank": 41,
+        "score": 65.39,
+        "stars": 75495,
+        "forks": 59170
       }
     },
     "krahets/hello-algo": {
@@ -12118,6 +12833,12 @@
         "score": 52.06,
         "stars": 132632,
         "forks": 15625
+      },
+      "2026-W49": {
+        "rank": 149,
+        "score": 49.16,
+        "stars": 132866,
+        "forks": 15626
       }
     },
     "mattpocock/skills": {
@@ -12216,6 +12937,12 @@
         "score": 55.72,
         "stars": 331219,
         "forks": 27826
+      },
+      "2026-W49": {
+        "rank": 93,
+        "score": 57.73,
+        "stars": 336271,
+        "forks": 28329
       }
     },
     "jaywcjlove/awesome-mac": {
@@ -12314,6 +13041,12 @@
         "score": 57.6,
         "stars": 119193,
         "forks": 10545
+      },
+      "2026-W49": {
+        "rank": 97,
+        "score": 57.17,
+        "stars": 119916,
+        "forks": 10796
       }
     },
     "garrytan/gstack": {
@@ -12412,6 +13145,12 @@
         "score": 66.5,
         "stars": 142459,
         "forks": 21016
+      },
+      "2026-W49": {
+        "rank": 45,
+        "score": 65.04,
+        "stars": 143098,
+        "forks": 21103
       }
     },
     "anthropics/claude-code": {
@@ -12510,6 +13249,12 @@
         "score": 59.12,
         "stars": 156801,
         "forks": 25113
+      },
+      "2026-W49": {
+        "rank": 70,
+        "score": 61.57,
+        "stars": 157621,
+        "forks": 25120
       }
     },
     "junegunn/fzf": {
@@ -12682,6 +13427,12 @@
         "score": 34.67,
         "stars": 113431,
         "forks": 13721
+      },
+      "2026-W49": {
+        "rank": 205,
+        "score": 33.57,
+        "stars": 113840,
+        "forks": 13780
       }
     },
     "3b1b/manim": {
@@ -12780,6 +13531,12 @@
         "score": 26.75,
         "stars": 96859,
         "forks": 7936
+      },
+      "2026-W49": {
+        "rank": 228,
+        "score": 27.48,
+        "stars": 97120,
+        "forks": 7959
       }
     },
     "nextlevelbuilder/ui-ux-pro-max-skill": {
@@ -12878,6 +13635,12 @@
         "score": 62.48,
         "stars": 153195,
         "forks": 16152
+      },
+      "2026-W49": {
+        "rank": 43,
+        "score": 65.22,
+        "stars": 156299,
+        "forks": 16479
       }
     },
     "Panniantong/Agent-Reach": {
@@ -12976,6 +13739,12 @@
         "score": 58.18,
         "stars": 114217,
         "forks": 10256
+      },
+      "2026-W49": {
+        "rank": 117,
+        "score": 54.56,
+        "stars": 116171,
+        "forks": 10466
       }
     },
     "ultraworkers/claw-code": {
@@ -13074,6 +13843,12 @@
         "score": 55.25,
         "stars": 194730,
         "forks": 107132
+      },
+      "2026-W49": {
+        "rank": 108,
+        "score": 55.42,
+        "stars": 194691,
+        "forks": 106995
       }
     },
     "mermaid-js/mermaid": {
@@ -13172,6 +13947,12 @@
         "score": 54.18,
         "stars": 91213,
         "forks": 9519
+      },
+      "2026-W49": {
+        "rank": 134,
+        "score": 51.81,
+        "stars": 91314,
+        "forks": 9559
       }
     },
     "sherlock-project/sherlock": {
@@ -13270,6 +14051,12 @@
         "score": 46.8,
         "stars": 116209,
         "forks": 13275
+      },
+      "2026-W49": {
+        "rank": 135,
+        "score": 51.27,
+        "stars": 119578,
+        "forks": 13628
       }
     },
     "ruvnet/ruflo": {
@@ -13368,6 +14155,12 @@
         "score": 54.69,
         "stars": 82320,
         "forks": 9700
+      },
+      "2026-W49": {
+        "rank": 109,
+        "score": 55.37,
+        "stars": 82696,
+        "forks": 9743
       }
     },
     "microsoft/TypeScript": {
@@ -13466,6 +14259,12 @@
         "score": 57.04,
         "stars": 111876,
         "forks": 14619
+      },
+      "2026-W49": {
+        "rank": 96,
+        "score": 57.33,
+        "stars": 111948,
+        "forks": 14521
       }
     },
     "vinta/awesome-python": {
@@ -13564,6 +14363,12 @@
         "score": 49.84,
         "stars": 336659,
         "forks": 29137
+      },
+      "2026-W49": {
+        "rank": 142,
+        "score": 50.4,
+        "stars": 338154,
+        "forks": 29165
       }
     },
     "rtk-ai/rtk": {
@@ -13662,6 +14467,12 @@
         "score": 55.49,
         "stars": 87583,
         "forks": 5628
+      },
+      "2026-W49": {
+        "rank": 100,
+        "score": 56.48,
+        "stars": 88319,
+        "forks": 5687
       }
     },
     "rasbt/LLMs-from-scratch": {
@@ -13760,6 +14571,12 @@
         "score": 48.48,
         "stars": 108909,
         "forks": 16832
+      },
+      "2026-W49": {
+        "rank": 160,
+        "score": 47.71,
+        "stars": 109343,
+        "forks": 16894
       }
     },
     "swisskyrepo/PayloadsAllTheThings": {
@@ -13896,6 +14713,12 @@
         "score": 53.69,
         "stars": 65334,
         "forks": 3265
+      },
+      "2026-W49": {
+        "rank": 125,
+        "score": 52.87,
+        "stars": 65693,
+        "forks": 3289
       }
     },
     "jesseduffield/lazygit": {
@@ -14076,6 +14899,12 @@
         "score": 60.2,
         "stars": 145209,
         "forks": 23360
+      },
+      "2026-W49": {
+        "rank": 75,
+        "score": 61.15,
+        "stars": 146868,
+        "forks": 23693
       }
     },
     "datawhalechina/hello-agents": {
@@ -14174,6 +15003,12 @@
         "score": 35.7,
         "stars": 87743,
         "forks": 10957
+      },
+      "2026-W49": {
+        "rank": 196,
+        "score": 35.68,
+        "stars": 88283,
+        "forks": 11027
       }
     },
     "addyosmani/agent-skills": {
@@ -14272,6 +15107,12 @@
         "score": 57.26,
         "stars": 119952,
         "forks": 12459
+      },
+      "2026-W49": {
+        "rank": 122,
+        "score": 53.92,
+        "stars": 121563,
+        "forks": 12648
       }
     },
     "danielmiessler/SecLists": {
@@ -14370,6 +15211,12 @@
         "score": 37.71,
         "stars": 74908,
         "forks": 25185
+      },
+      "2026-W49": {
+        "rank": 187,
+        "score": 39.8,
+        "stars": 75055,
+        "forks": 25198
       }
     },
     "yt-dlp/yt-dlp": {
@@ -14468,6 +15315,12 @@
         "score": 66,
         "stars": 210174,
         "forks": 18593
+      },
+      "2026-W49": {
+        "rank": 52,
+        "score": 63.8,
+        "stars": 211858,
+        "forks": 18793
       }
     },
     "anthropics/skills": {
@@ -14566,6 +15419,12 @@
         "score": 45.67,
         "stars": 199362,
         "forks": 23331
+      },
+      "2026-W49": {
+        "rank": 178,
+        "score": 43.09,
+        "stars": 202716,
+        "forks": 23732
       }
     },
     "awesome-selfhosted/awesome-selfhosted": {
@@ -14664,6 +15523,12 @@
         "score": 46.05,
         "stars": 339781,
         "forks": 15918
+      },
+      "2026-W49": {
+        "rank": 168,
+        "score": 45.53,
+        "stars": 341967,
+        "forks": 16000
       }
     },
     "D4Vinci/Scrapling": {
@@ -14762,6 +15627,12 @@
         "score": 52.03,
         "stars": 105252,
         "forks": 11018
+      },
+      "2026-W49": {
+        "rank": 105,
+        "score": 55.81,
+        "stars": 107254,
+        "forks": 11279
       }
     },
     "Hack-with-Github/Awesome-Hacking": {
@@ -14860,6 +15731,12 @@
         "score": 38.44,
         "stars": 126351,
         "forks": 11048
+      },
+      "2026-W49": {
+        "rank": 225,
+        "score": 28.11,
+        "stars": 127004,
+        "forks": 11091
       }
     },
     "colbymchenry/codegraph": {
@@ -14958,6 +15835,12 @@
         "score": 50.62,
         "stars": 78497,
         "forks": 5227
+      },
+      "2026-W49": {
+        "rank": 143,
+        "score": 50.16,
+        "stars": 79256,
+        "forks": 5293
       }
     },
     "microsoft/generative-ai-for-beginners": {
@@ -15056,6 +15939,12 @@
         "score": 55.74,
         "stars": 124075,
         "forks": 66861
+      },
+      "2026-W49": {
+        "rank": 127,
+        "score": 52.54,
+        "stars": 124604,
+        "forks": 67294
       }
     },
     "DigitalPlatDev/FreeDomain": {
@@ -15154,6 +16043,12 @@
         "score": 32.99,
         "stars": 209065,
         "forks": 4693
+      },
+      "2026-W49": {
+        "rank": 209,
+        "score": 32.98,
+        "stars": 209680,
+        "forks": 4713
       }
     },
     "codecrafters-io/build-your-own-x": {
@@ -15252,6 +16147,12 @@
         "score": 63.17,
         "stars": 564962,
         "forks": 52789
+      },
+      "2026-W49": {
+        "rank": 72,
+        "score": 61.48,
+        "stars": 566558,
+        "forks": 52914
       }
     },
     "mvanhorn/last30days-skill": {
@@ -15350,6 +16251,12 @@
         "score": 61.26,
         "stars": 73285,
         "forks": 6476
+      },
+      "2026-W49": {
+        "rank": 55,
+        "score": 63.51,
+        "stars": 78076,
+        "forks": 7014
       }
     },
     "nvm-sh/nvm": {
@@ -15448,6 +16355,12 @@
         "score": 49.51,
         "stars": 96386,
         "forks": 10723
+      },
+      "2026-W49": {
+        "rank": 162,
+        "score": 47.16,
+        "stars": 96298,
+        "forks": 10707
       }
     },
     "microsoft/ai-agents-for-beginners": {
@@ -15546,6 +16459,12 @@
         "score": 47.48,
         "stars": 80842,
         "forks": 26425
+      },
+      "2026-W49": {
+        "rank": 195,
+        "score": 37.04,
+        "stars": 81303,
+        "forks": 26624
       }
     },
     "vuejs/vue": {
@@ -15643,6 +16562,12 @@
         "rank": 194,
         "score": 38.3,
         "stars": 212501,
+        "forks": 33650
+      },
+      "2026-W49": {
+        "rank": 188,
+        "score": 39.56,
+        "stars": 212567,
         "forks": 33650
       }
     },
@@ -15742,6 +16667,12 @@
         "score": 30.77,
         "stars": 187992,
         "forks": 55683
+      },
+      "2026-W49": {
+        "rank": 216,
+        "score": 31.28,
+        "stars": 188084,
+        "forks": 55656
       }
     },
     "521xueweihan/HelloGitHub": {
@@ -15840,6 +16771,12 @@
         "score": 46.75,
         "stars": 190770,
         "forks": 13369
+      },
+      "2026-W49": {
+        "rank": 175,
+        "score": 43.6,
+        "stars": 192153,
+        "forks": 13428
       }
     },
     "Egonex-AI/Understand-Anything": {
@@ -15938,6 +16875,12 @@
         "score": 50.51,
         "stars": 93768,
         "forks": 7971
+      },
+      "2026-W49": {
+        "rank": 138,
+        "score": 51.07,
+        "stars": 94994,
+        "forks": 8085
       }
     },
     "shareAI-lab/learn-claude-code": {
@@ -16030,6 +16973,12 @@
         "score": 46.05,
         "stars": 80796,
         "forks": 12889
+      },
+      "2026-W49": {
+        "rank": 206,
+        "score": 33.43,
+        "stars": 81111,
+        "forks": 12929
       }
     },
     "ossu/computer-science": {
@@ -16128,6 +17077,12 @@
         "score": 49.38,
         "stars": 211455,
         "forks": 26159
+      },
+      "2026-W49": {
+        "rank": 156,
+        "score": 48.6,
+        "stars": 211706,
+        "forks": 26173
       }
     },
     "AUTOMATIC1111/stable-diffusion-webui": {
@@ -16226,6 +17181,12 @@
         "score": 37.89,
         "stars": 165374,
         "forks": 31080
+      },
+      "2026-W49": {
+        "rank": 194,
+        "score": 37.91,
+        "stars": 165416,
+        "forks": 30975
       }
     },
     "git/git": {
@@ -16324,6 +17285,12 @@
         "score": 37.38,
         "stars": 64479,
         "forks": 28696
+      },
+      "2026-W49": {
+        "rank": 191,
+        "score": 38.84,
+        "stars": 64568,
+        "forks": 28715
       }
     },
     "jwasham/coding-interview-university": {
@@ -16422,6 +17389,12 @@
         "score": 53.76,
         "stars": 364848,
         "forks": 85207
+      },
+      "2026-W49": {
+        "rank": 123,
+        "score": 53.75,
+        "stars": 365238,
+        "forks": 85288
       }
     },
     "Anduin2017/HowToCook": {
@@ -16520,6 +17493,12 @@
         "score": 39.3,
         "stars": 104208,
         "forks": 11230
+      },
+      "2026-W49": {
+        "rank": 201,
+        "score": 34.74,
+        "stars": 104415,
+        "forks": 11240
       }
     },
     "react/create-react-app": {
@@ -16618,6 +17597,12 @@
         "score": 35.46,
         "stars": 103223,
         "forks": 26812
+      },
+      "2026-W49": {
+        "rank": 197,
+        "score": 35.6,
+        "stars": 103215,
+        "forks": 26807
       }
     },
     "OpenCut-app/OpenCut": {
@@ -16716,6 +17701,12 @@
         "score": 32.07,
         "stars": 99241,
         "forks": 9938
+      },
+      "2026-W49": {
+        "rank": 217,
+        "score": 30.79,
+        "stars": 99652,
+        "forks": 9978
       }
     },
     "tonsky/FiraCode": {
@@ -16864,6 +17855,12 @@
         "score": 35.21,
         "stars": 277258,
         "forks": 20621
+      },
+      "2026-W49": {
+        "rank": 199,
+        "score": 35.18,
+        "stars": 277265,
+        "forks": 20608
       }
     },
     "getify/You-Dont-Know-JS": {
@@ -16962,6 +17959,12 @@
         "score": 39.64,
         "stars": 184861,
         "forks": 33301
+      },
+      "2026-W49": {
+        "rank": 210,
+        "score": 32.76,
+        "stars": 184853,
+        "forks": 33292
       }
     },
     "odysseus-dev/odysseus": {
@@ -17060,6 +18063,12 @@
         "score": 51.22,
         "stars": 95915,
         "forks": 2029
+      },
+      "2026-W49": {
+        "rank": 169,
+        "score": 45.4,
+        "stars": 96104,
+        "forks": 2062
       }
     },
     "ruanyf/weekly": {
@@ -17158,6 +18167,12 @@
         "score": 40.92,
         "stars": 108606,
         "forks": 4587
+      },
+      "2026-W49": {
+        "rank": 185,
+        "score": 39.86,
+        "stars": 109015,
+        "forks": 4601
       }
     },
     "airbnb/javascript": {
@@ -17256,6 +18271,12 @@
         "score": 33.59,
         "stars": 148018,
         "forks": 26486
+      },
+      "2026-W49": {
+        "rank": 204,
+        "score": 33.75,
+        "stars": 148024,
+        "forks": 26464
       }
     },
     "d3/d3": {
@@ -17354,6 +18375,12 @@
         "score": 42.86,
         "stars": 113997,
         "forks": 22643
+      },
+      "2026-W49": {
+        "rank": 158,
+        "score": 47.79,
+        "stars": 114060,
+        "forks": 22655
       }
     },
     "PaddlePaddle/PaddleOCR": {
@@ -17452,6 +18479,12 @@
         "score": 37.68,
         "stars": 93076,
         "forks": 11670
+      },
+      "2026-W49": {
+        "rank": 192,
+        "score": 38.6,
+        "stars": 93507,
+        "forks": 11731
       }
     },
     "JuliusBrussee/caveman": {
@@ -17550,6 +18583,12 @@
         "score": 55.79,
         "stars": 122364,
         "forks": 7142
+      },
+      "2026-W49": {
+        "rank": 112,
+        "score": 55.01,
+        "stars": 123927,
+        "forks": 7259
       }
     },
     "CyC2018/CS-Notes": {
@@ -17648,6 +18687,12 @@
         "score": 53.76,
         "stars": 186570,
         "forks": 50599
+      },
+      "2026-W49": {
+        "rank": 174,
+        "score": 43.69,
+        "stars": 186624,
+        "forks": 50576
       }
     },
     "donnemartin/system-design-primer": {
@@ -17746,6 +18791,12 @@
         "score": 39.26,
         "stars": 378921,
         "forks": 59341
+      },
+      "2026-W49": {
+        "rank": 190,
+        "score": 39.46,
+        "stars": 379848,
+        "forks": 59434
       }
     },
     "asgeirtj/system_prompts_leaks": {
@@ -17844,6 +18895,12 @@
         "score": 43.3,
         "stars": 72506,
         "forks": 11682
+      },
+      "2026-W49": {
+        "rank": 184,
+        "score": 39.9,
+        "stars": 73794,
+        "forks": 12104
       }
     },
     "ytdl-org/youtube-dl": {
@@ -17942,6 +18999,12 @@
         "score": 44.61,
         "stars": 141641,
         "forks": 10673
+      },
+      "2026-W49": {
+        "rank": 159,
+        "score": 47.72,
+        "stars": 141702,
+        "forks": 10678
       }
     },
     "virattt/ai-hedge-fund": {
@@ -18138,6 +19201,12 @@
         "score": 39.96,
         "stars": 97157,
         "forks": 16142
+      },
+      "2026-W49": {
+        "rank": 186,
+        "score": 39.83,
+        "stars": 97204,
+        "forks": 16196
       }
     },
     "deepseek-ai/DeepSeek-V3": {
@@ -18236,6 +19305,12 @@
         "score": 29.92,
         "stars": 104892,
         "forks": 16734
+      },
+      "2026-W49": {
+        "rank": 220,
+        "score": 30.5,
+        "stars": 104944,
+        "forks": 16743
       }
     },
     "massgravel/Microsoft-Activation-Scripts": {
@@ -18334,6 +19409,12 @@
         "score": 52.01,
         "stars": 200653,
         "forks": 18943
+      },
+      "2026-W49": {
+        "rank": 139,
+        "score": 50.92,
+        "stars": 201557,
+        "forks": 19003
       }
     },
     "DietrichGebert/ponytail": {
@@ -18432,6 +19513,12 @@
         "score": 55.18,
         "stars": 197394,
         "forks": 11151
+      },
+      "2026-W49": {
+        "rank": 141,
+        "score": 50.4,
+        "stars": 202135,
+        "forks": 11534
       }
     },
     "ComposioHQ/awesome-claude-skills": {
@@ -18586,6 +19673,12 @@
         "score": 38.62,
         "stars": 260761,
         "forks": 14945
+      },
+      "2026-W49": {
+        "rank": 193,
+        "score": 38.53,
+        "stars": 262587,
+        "forks": 15024
       }
     },
     "multica-ai/andrej-karpathy-skills": {
@@ -18684,6 +19777,12 @@
         "score": 38.66,
         "stars": 235278,
         "forks": 23334
+      },
+      "2026-W49": {
+        "rank": 189,
+        "score": 39.48,
+        "stars": 237479,
+        "forks": 23587
       }
     },
     "ChatGPTNextWeb/NextChat": {
@@ -18782,6 +19881,12 @@
         "score": 29.88,
         "stars": 88989,
         "forks": 58445
+      },
+      "2026-W49": {
+        "rank": 221,
+        "score": 29.9,
+        "stars": 88994,
+        "forks": 58393
       }
     },
     "labuladong/fucking-algorithm": {
@@ -18880,6 +19985,12 @@
         "score": 28.14,
         "stars": 136075,
         "forks": 23498
+      },
+      "2026-W49": {
+        "rank": 224,
+        "score": 28.54,
+        "stars": 136112,
+        "forks": 23494
       }
     },
     "msitarzewski/agency-agents": {
@@ -18978,6 +20089,12 @@
         "score": 44.39,
         "stars": 169914,
         "forks": 27606
+      },
+      "2026-W49": {
+        "rank": 176,
+        "score": 43.46,
+        "stars": 172249,
+        "forks": 28041
       }
     },
     "TauricResearch/TradingAgents": {
@@ -19076,6 +20193,12 @@
         "score": 45.4,
         "stars": 123582,
         "forks": 23666
+      },
+      "2026-W49": {
+        "rank": 172,
+        "score": 44.19,
+        "stars": 124212,
+        "forks": 23760
       }
     },
     "x1xhlol/system-prompts-and-models-of-ai-tools": {
@@ -19174,6 +20297,12 @@
         "score": 27.36,
         "stars": 144827,
         "forks": 34639
+      },
+      "2026-W49": {
+        "rank": 226,
+        "score": 27.74,
+        "stars": 144940,
+        "forks": 34608
       }
     },
     "deepseek-ai/DeepSeek-R1": {
@@ -19272,6 +20401,12 @@
         "score": 25.24,
         "stars": 92057,
         "forks": 11664
+      },
+      "2026-W49": {
+        "rank": 236,
+        "score": 23.73,
+        "stars": 92055,
+        "forks": 11657
       }
     },
     "PanJiaChen/vue-element-admin": {
@@ -19370,6 +20505,12 @@
         "score": 27.45,
         "stars": 90090,
         "forks": 30157
+      },
+      "2026-W49": {
+        "rank": 229,
+        "score": 27.35,
+        "stars": 90083,
+        "forks": 30139
       }
     },
     "practical-tutorials/project-based-learning": {
@@ -19468,6 +20609,12 @@
         "score": 43.07,
         "stars": 290330,
         "forks": 36857
+      },
+      "2026-W49": {
+        "rank": 180,
+        "score": 42.81,
+        "stars": 290747,
+        "forks": 36888
       }
     },
     "MunGell/awesome-for-beginners": {
@@ -19566,6 +20713,12 @@
         "score": 22.16,
         "stars": 91724,
         "forks": 8069
+      },
+      "2026-W49": {
+        "rank": 212,
+        "score": 32.24,
+        "stars": 91948,
+        "forks": 8083
       }
     },
     "macrozheng/mall": {
@@ -19663,6 +20816,12 @@
         "rank": 230,
         "score": 26.02,
         "stars": 85076,
+        "forks": 29805
+      },
+      "2026-W49": {
+        "rank": 233,
+        "score": 26.31,
+        "stars": 85091,
         "forks": 29805
       }
     },
@@ -19762,6 +20921,12 @@
         "score": 28.63,
         "stars": 162834,
         "forks": 14848
+      },
+      "2026-W49": {
+        "rank": 223,
+        "score": 28.62,
+        "stars": 162863,
+        "forks": 14854
       }
     },
     "shanraisshan/claude-code-best-practice": {
@@ -19860,6 +21025,12 @@
         "score": 32.16,
         "stars": 69351,
         "forks": 6884
+      },
+      "2026-W49": {
+        "rank": 214,
+        "score": 31.7,
+        "stars": 69537,
+        "forks": 6891
       }
     },
     "expressjs/express": {
@@ -19958,6 +21129,12 @@
         "score": 37.68,
         "stars": 69783,
         "forks": 25691
+      },
+      "2026-W49": {
+        "rank": 202,
+        "score": 34.62,
+        "stars": 69726,
+        "forks": 25804
       }
     },
     "sindresorhus/awesome": {
@@ -20056,6 +21233,12 @@
         "score": 46.14,
         "stars": 541525,
         "forks": 38626
+      },
+      "2026-W49": {
+        "rank": 166,
+        "score": 46.08,
+        "stars": 545405,
+        "forks": 38770
       }
     },
     "trekhleb/javascript-algorithms": {
@@ -20154,6 +21337,12 @@
         "score": 33.29,
         "stars": 196766,
         "forks": 30951
+      },
+      "2026-W49": {
+        "rank": 208,
+        "score": 33.35,
+        "stars": 196773,
+        "forks": 30954
       }
     },
     "d2l-ai/d2l-zh": {
@@ -20284,6 +21473,12 @@
         "score": 44.94,
         "stars": 92421,
         "forks": 22961
+      },
+      "2026-W49": {
+        "rank": 173,
+        "score": 44.15,
+        "stars": 92554,
+        "forks": 23008
       }
     },
     "animate-css/animate.css": {
@@ -20438,6 +21633,12 @@
         "score": 37.55,
         "stars": 128754,
         "forks": 14192
+      },
+      "2026-W49": {
+        "rank": 219,
+        "score": 30.67,
+        "stars": 129972,
+        "forks": 14312
       }
     },
     "karpathy/autoresearch": {
@@ -20536,6 +21737,12 @@
         "score": 27.57,
         "stars": 100468,
         "forks": 13798
+      },
+      "2026-W49": {
+        "rank": 227,
+        "score": 27.56,
+        "stars": 100828,
+        "forks": 13820
       }
     },
     "bregman-arie/devops-exercises": {
@@ -20634,6 +21841,12 @@
         "score": 25.82,
         "stars": 86917,
         "forks": 20658
+      },
+      "2026-W49": {
+        "rank": 230,
+        "score": 27.14,
+        "stars": 87026,
+        "forks": 20687
       }
     },
     "Genymobile/scrcpy": {
@@ -20732,6 +21945,12 @@
         "score": 41.96,
         "stars": 155486,
         "forks": 14267
+      },
+      "2026-W49": {
+        "rank": 181,
+        "score": 42.03,
+        "stars": 156189,
+        "forks": 14302
       }
     },
     "mtdvio/every-programmer-should-know": {
@@ -20830,6 +22049,12 @@
         "score": 23.5,
         "stars": 100697,
         "forks": 8755
+      },
+      "2026-W49": {
+        "rank": 237,
+        "score": 23.48,
+        "stars": 100705,
+        "forks": 8749
       }
     },
     "ryanmcdermott/clean-code-javascript": {
@@ -20928,6 +22153,12 @@
         "score": 22.47,
         "stars": 94690,
         "forks": 12490
+      },
+      "2026-W49": {
+        "rank": 240,
+        "score": 22.54,
+        "stars": 94680,
+        "forks": 12485
       }
     },
     "florinpop17/app-ideas": {
@@ -21025,6 +22256,12 @@
         "rank": 234,
         "score": 24.1,
         "stars": 98693,
+        "forks": 10676
+      },
+      "2026-W49": {
+        "rank": 235,
+        "score": 24.68,
+        "stars": 98802,
         "forks": 10676
       }
     },
@@ -21124,6 +22361,12 @@
         "score": 22.21,
         "stars": 97963,
         "forks": 3967
+      },
+      "2026-W49": {
+        "rank": 239,
+        "score": 23.35,
+        "stars": 98022,
+        "forks": 3970
       }
     },
     "Leonxlnx/taste-skill": {
@@ -21222,6 +22465,12 @@
         "score": 53.21,
         "stars": 120560,
         "forks": 8081
+      },
+      "2026-W49": {
+        "rank": 163,
+        "score": 47.04,
+        "stars": 123529,
+        "forks": 8344
       }
     },
     "realworld-apps/realworld": {
@@ -21400,6 +22649,12 @@
         "score": 24.17,
         "stars": 89571,
         "forks": 8824
+      },
+      "2026-W49": {
+        "rank": 215,
+        "score": 31.29,
+        "stars": 89639,
+        "forks": 8838
       }
     },
     "anuraghazra/github-readme-stats": {
@@ -21498,6 +22753,12 @@
         "score": 29.45,
         "stars": 79829,
         "forks": 38275
+      },
+      "2026-W49": {
+        "rank": 218,
+        "score": 30.74,
+        "stars": 79847,
+        "forks": 38283
       }
     },
     "goldbergyoni/nodebestpractices": {
@@ -21596,6 +22857,12 @@
         "score": 26.63,
         "stars": 105775,
         "forks": 10715
+      },
+      "2026-W49": {
+        "rank": 231,
+        "score": 26.71,
+        "stars": 105788,
+        "forks": 10710
       }
     },
     "iluwatar/java-design-patterns": {
@@ -21694,6 +22961,12 @@
         "score": 29.66,
         "stars": 94900,
         "forks": 27314
+      },
+      "2026-W49": {
+        "rank": 222,
+        "score": 29.71,
+        "stars": 94909,
+        "forks": 27307
       }
     },
     "ByteByteGoHq/system-design-101": {
@@ -21792,6 +23065,12 @@
         "score": 22.82,
         "stars": 91354,
         "forks": 10178
+      },
+      "2026-W49": {
+        "rank": 238,
+        "score": 23.38,
+        "stars": 91473,
+        "forks": 10199
       }
     },
     "sansan0/TrendRadar": {
@@ -22230,6 +23509,12 @@
         "score": 36.69,
         "stars": 111777,
         "forks": 6478
+      },
+      "2026-W49": {
+        "rank": 232,
+        "score": 26.63,
+        "stars": 111991,
+        "forks": 6475
       }
     },
     "Developer-Y/cs-video-courses": {
@@ -22446,6 +23731,12 @@
         "score": 65.82,
         "stars": 285997,
         "forks": 35602
+      },
+      "2026-W49": {
+        "rank": 42,
+        "score": 65.36,
+        "stars": 289198,
+        "forks": 36187
       }
     },
     "FoundationAgents/OpenManus": {
@@ -22570,6 +23861,12 @@
         "score": 48.89,
         "stars": 77234,
         "forks": 8797
+      },
+      "2026-W49": {
+        "rank": 153,
+        "score": 48.78,
+        "stars": 78401,
+        "forks": 9025
       }
     },
     "diegosouzapw/OmniRoute": {
@@ -22700,6 +23997,12 @@
         "score": 77.67,
         "stars": 134224,
         "forks": 8579
+      },
+      "2026-W49": {
+        "rank": 4,
+        "score": 78.71,
+        "stars": 147066,
+        "forks": 9429
       }
     },
     "unclecode/crawl4ai": {
@@ -22780,6 +24083,12 @@
         "score": 50.12,
         "stars": 87720,
         "forks": 9140
+      },
+      "2026-W49": {
+        "rank": 145,
+        "score": 49.94,
+        "stars": 88182,
+        "forks": 9207
       }
     },
     "career-ops-hq/career-ops": {
@@ -22854,6 +24163,12 @@
         "score": 71.59,
         "stars": 84392,
         "forks": 15439
+      },
+      "2026-W49": {
+        "rank": 20,
+        "score": 70.26,
+        "stars": 85731,
+        "forks": 15660
       }
     },
     "tt-a1i/archify": {
@@ -22922,6 +24237,12 @@
         "score": 55.34,
         "stars": 99044,
         "forks": 6776
+      },
+      "2026-W49": {
+        "rank": 91,
+        "score": 57.89,
+        "stars": 101736,
+        "forks": 6971
       }
     },
     "calesthio/OpenMontage": {
@@ -23028,6 +24349,12 @@
         "score": 48.77,
         "stars": 79927,
         "forks": 14295
+      },
+      "2026-W49": {
+        "rank": 128,
+        "score": 52.53,
+        "stars": 81252,
+        "forks": 14607
       }
     },
     "hugohe3/ppt-master": {
@@ -23078,6 +24405,12 @@
         "score": 50.9,
         "stars": 79554,
         "forks": 6194
+      },
+      "2026-W49": {
+        "rank": 140,
+        "score": 50.78,
+        "stars": 81440,
+        "forks": 6331
       }
     },
     "morluto/rea": {
@@ -23122,6 +24455,12 @@
         "score": 82.24,
         "stars": 475287,
         "forks": 115836
+      },
+      "2026-W49": {
+        "rank": 1,
+        "score": 84.91,
+        "stars": 484560,
+        "forks": 117502
       }
     },
     "heygen-com/hyperframes": {
@@ -23166,6 +24505,12 @@
         "score": 67.83,
         "stars": 88790,
         "forks": 8282
+      },
+      "2026-W49": {
+        "rank": 30,
+        "score": 68.04,
+        "stars": 93253,
+        "forks": 8724
       }
     },
     "debpalash/VoiceStudio": {
@@ -23210,6 +24555,12 @@
         "score": 73.08,
         "stars": 117048,
         "forks": 13046
+      },
+      "2026-W49": {
+        "rank": 26,
+        "score": 68.36,
+        "stars": 120826,
+        "forks": 13478
       }
     },
     "NationalSecurityAgency/ghidra": {
@@ -23254,6 +24605,12 @@
         "score": 55.46,
         "stars": 101084,
         "forks": 11489
+      },
+      "2026-W49": {
+        "rank": 107,
+        "score": 55.48,
+        "stars": 101795,
+        "forks": 11596
       }
     },
     "eternity4719/HowToLiveBetter": {
@@ -23298,6 +24655,12 @@
         "score": 41.97,
         "stars": 77263,
         "forks": 6840
+      },
+      "2026-W49": {
+        "rank": 177,
+        "score": 43.38,
+        "stars": 78090,
+        "forks": 6916
       }
     },
     "storytold/photocraft": {
@@ -23336,6 +24699,12 @@
         "score": 66.25,
         "stars": 81147,
         "forks": 14281
+      },
+      "2026-W49": {
+        "rank": 49,
+        "score": 64.4,
+        "stars": 82308,
+        "forks": 14443
       }
     },
     "Alishahryar1/free-claude-code": {
@@ -23374,6 +24743,12 @@
         "score": 53.1,
         "stars": 72827,
         "forks": 11315
+      },
+      "2026-W49": {
+        "rank": 120,
+        "score": 54.16,
+        "stars": 74694,
+        "forks": 11575
       }
     },
     "cheaper-inference/OmniRoute": {
@@ -23406,6 +24781,12 @@
         "score": 69.13,
         "stars": 89815,
         "forks": 13926
+      },
+      "2026-W49": {
+        "rank": 21,
+        "score": 70.17,
+        "stars": 91443,
+        "forks": 14308
       }
     },
     "ai-job-search-dev/ai-job-search": {
@@ -23438,6 +24819,12 @@
         "score": 54.22,
         "stars": 73123,
         "forks": 23401
+      },
+      "2026-W49": {
+        "rank": 121,
+        "score": 53.92,
+        "stars": 74026,
+        "forks": 23624
       }
     },
     "cathrynlavery/diagram-design": {
@@ -23470,6 +24857,12 @@
         "score": 47.63,
         "stars": 70809,
         "forks": 4742
+      },
+      "2026-W49": {
+        "rank": 164,
+        "score": 46.75,
+        "stars": 76078,
+        "forks": 5254
       }
     },
     "blader/humanizer": {
@@ -23502,6 +24895,12 @@
         "score": 47.93,
         "stars": 72668,
         "forks": 5692
+      },
+      "2026-W49": {
+        "rank": 150,
+        "score": 49.12,
+        "stars": 75360,
+        "forks": 5926
       }
     },
     "bilawalsidhu/gods-eye-view": {
@@ -23528,6 +24927,12 @@
         "score": 60.53,
         "stars": 66484,
         "forks": 13158
+      },
+      "2026-W49": {
+        "rank": 86,
+        "score": 58.92,
+        "stars": 67598,
+        "forks": 13416
       }
     },
     "Ebony-Vinyl/dsh-our-free-model": {
@@ -23548,6 +24953,12 @@
         "score": 54.14,
         "stars": 84947,
         "forks": 2387
+      },
+      "2026-W49": {
+        "rank": 116,
+        "score": 54.57,
+        "stars": 91369,
+        "forks": 2599
       }
     },
     "OpenMontageInc/OpenMontage": {
@@ -23568,6 +24979,12 @@
         "score": 49.82,
         "stars": 82652,
         "forks": 11266
+      },
+      "2026-W49": {
+        "rank": 154,
+        "score": 48.74,
+        "stars": 84540,
+        "forks": 11533
       }
     },
     "ayghri/i-have-adhd": {
@@ -23590,6 +25007,36 @@
         "score": 76.67,
         "stars": 74281,
         "forks": 12362
+      },
+      "2026-W49": {
+        "rank": 7,
+        "score": 77.02,
+        "stars": 84868,
+        "forks": 14849
+      }
+    },
+    "HKUDS/DeepTutor": {
+      "2026-W49": {
+        "rank": 151,
+        "score": 49.02,
+        "stars": 64527,
+        "forks": 7781
+      }
+    },
+    "vectorize-io/hindsight": {
+      "2026-W49": {
+        "rank": 155,
+        "score": 48.62,
+        "stars": 64262,
+        "forks": 7428
+      }
+    },
+    "HKUDS/CLI-Anything": {
+      "2026-W49": {
+        "rank": 234,
+        "score": 25.5,
+        "stars": 68704,
+        "forks": 6404
       }
     }
   }
