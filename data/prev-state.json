@@ -1,3365 +1,3365 @@
 {
-  "weekId": "2026-W50",
-  "capturedAt": "2026-12-07T18:53:45.569Z",
+  "weekId": "2026-W51",
+  "capturedAt": "2026-12-15T01:06:18.647Z",
   "entries": [
     {
-      "fullName": "NousResearch/hermes-agent",
-      "rank": 1,
-      "score": 82.64848944873657,
-      "stars": 268969,
-      "forks": 61366,
-      "pillarPoints": {
-        "popularity": 17.61087866108787,
-        "activity": 21.776075286696557,
-        "growth": 14.339931863532282,
-        "health": 13.794720192467322,
-        "impact": 15.126883444952538
-      }
-    },
-    {
       "fullName": "morluto/rea",
-      "rank": 2,
-      "score": 82.2017199900346,
-      "stars": 492350,
-      "forks": 118758,
+      "rank": 1,
+      "score": 85.94088533518533,
+      "stars": 499559,
+      "forks": 119913,
       "pillarPoints": {
-        "popularity": 17.280334728033473,
-        "activity": 21.43308725352356,
-        "growth": 15.775389788224658,
-        "health": 13.66757318118445,
-        "impact": 14.04533503906846
-      }
-    },
-    {
-      "fullName": "n8n-io/n8n",
-      "rank": 3,
-      "score": 80.07242190659795,
-      "stars": 213402,
-      "forks": 61775,
-      "pillarPoints": {
-        "popularity": 16.343096234309627,
-        "activity": 20.930213037630498,
-        "growth": 11.388611381804388,
-        "health": 17.37095205858718,
-        "impact": 14.039549194266277
-      }
-    },
-    {
-      "fullName": "stablyai/orca",
-      "rank": 4,
-      "score": 79.92211793801944,
-      "stars": 162892,
-      "forks": 10472,
-      "pillarPoints": {
-        "popularity": 10.456066945606697,
-        "activity": 21.84015208789924,
-        "growth": 16.83821784799387,
-        "health": 15.472924650935498,
-        "impact": 15.314756405584129
+        "popularity": 17.376569037656907,
+        "activity": 21.490451849270688,
+        "growth": 16.083993323457868,
+        "health": 16.98684226712984,
+        "impact": 14.003028857670039
       }
     },
     {
       "fullName": "openclaw/openclaw",
-      "rank": 5,
-      "score": 79.35319013571291,
-      "stars": 395803,
-      "forks": 83115,
+      "rank": 2,
+      "score": 81.27635969941355,
+      "stars": 396185,
+      "forks": 83201,
       "pillarPoints": {
         "popularity": 18.472803347280333,
-        "activity": 21.89287514531596,
-        "growth": 7.0120269261720924,
-        "health": 15.678697193308855,
-        "impact": 16.29678752363568
+        "activity": 21.908823357324096,
+        "growth": 8.098836663023533,
+        "health": 16.45230914197532,
+        "impact": 16.343587189810265
+      }
+    },
+    {
+      "fullName": "stablyai/orca",
+      "rank": 3,
+      "score": 80.84529579772484,
+      "stars": 182954,
+      "forks": 11798,
+      "pillarPoints": {
+        "popularity": 11.25313807531381,
+        "activity": 21.84769129984353,
+        "growth": 17.18183889942137,
+        "health": 15.157574069144413,
+        "impact": 15.405053454001722
+      }
+    },
+    {
+      "fullName": "n8n-io/n8n",
+      "rank": 4,
+      "score": 79.97802114591916,
+      "stars": 214169,
+      "forks": 61861,
+      "pillarPoints": {
+        "popularity": 16.326359832635983,
+        "activity": 20.870132658214082,
+        "growth": 11.180241643409511,
+        "health": 17.541080755860072,
+        "impact": 14.060206255799516
+      }
+    },
+    {
+      "fullName": "pingdotgg/t3code",
+      "rank": 5,
+      "score": 79.28046730801562,
+      "stars": 100689,
+      "forks": 16961,
+      "pillarPoints": {
+        "popularity": 9.192468619246863,
+        "activity": 21.78461111248215,
+        "growth": 16.61393180453896,
+        "health": 16.310093012123797,
+        "impact": 15.379362759623847
       }
     },
     {
       "fullName": "ggml-org/llama.cpp",
       "rank": 6,
-      "score": 78.72927211711595,
-      "stars": 138040,
-      "forks": 26785,
+      "score": 78.36535800228634,
+      "stars": 139201,
+      "forks": 27197,
       "pillarPoints": {
-        "popularity": 13.635983263598325,
-        "activity": 20.26249272656962,
-        "growth": 12.906407186977695,
-        "health": 17.93560014671531,
-        "impact": 13.988788793254999
+        "popularity": 13.644351464435148,
+        "activity": 20.30970038620352,
+        "growth": 12.398291735060583,
+        "health": 18.014567661933302,
+        "impact": 13.998446754653779
       }
     },
     {
       "fullName": "anomalyco/opencode",
       "rank": 7,
-      "score": 78.19059684548048,
-      "stars": 231607,
-      "forks": 31681,
+      "score": 78.27062410426277,
+      "stars": 233100,
+      "forks": 31992,
       "pillarPoints": {
-        "popularity": 15.623430962343098,
-        "activity": 21.03226087969866,
-        "growth": 11.487909299264372,
-        "health": 15.056768268516626,
-        "impact": 14.990227435657715
+        "popularity": 15.644351464435147,
+        "activity": 21.439655146501252,
+        "growth": 12.78930667156988,
+        "health": 13.412822945954794,
+        "impact": 14.984487875801683
       }
     },
     {
-      "fullName": "pingdotgg/t3code",
+      "fullName": "NousResearch/hermes-agent",
       "rank": 8,
-      "score": 77.4332466845372,
-      "stars": 92176,
-      "forks": 15805,
+      "score": 77.41280945140076,
+      "stars": 272301,
+      "forks": 62512,
       "pillarPoints": {
-        "popularity": 7.8744769874477,
-        "activity": 21.80826259017724,
-        "growth": 17.203924475585058,
-        "health": 15.310441379989934,
-        "impact": 15.23614125133726
+        "popularity": 17.644351464435147,
+        "activity": 21.780770152085527,
+        "growth": 12.965507834467779,
+        "health": 9.848191851160975,
+        "impact": 15.173988149251342
       }
     },
     {
       "fullName": "huggingface/transformers",
       "rank": 9,
-      "score": 75.68784435962124,
-      "stars": 169699,
-      "forks": 35428,
+      "score": 75.07514762596696,
+      "stars": 169824,
+      "forks": 35499,
       "pillarPoints": {
-        "popularity": 15.941422594142264,
-        "activity": 19.459075431541294,
-        "growth": 8.931511772225342,
-        "health": 18.61436675732199,
-        "impact": 12.741467804390352
-      }
-    },
-    {
-      "fullName": "microsoft/vscode",
-      "rank": 10,
-      "score": 72.28723298177941,
-      "stars": 195758,
-      "forks": 43934,
-      "pillarPoints": {
-        "popularity": 17.338912133891217,
-        "activity": 21.209723753233842,
-        "growth": 4.086234369665576,
-        "health": 16.38090069226209,
-        "impact": 13.271462032726683
-      }
-    },
-    {
-      "fullName": "tensorflow/tensorflow",
-      "rank": 11,
-      "score": 72.0390202584574,
-      "stars": 201436,
-      "forks": 77323,
-      "pillarPoints": {
-        "popularity": 18.539748953974897,
-        "activity": 19.85110583077342,
-        "growth": 3.780402289437361,
-        "health": 16.711570715652478,
-        "impact": 13.156192468619246
-      }
-    },
-    {
-      "fullName": "thedotmack/claude-mem",
-      "rank": 12,
-      "score": 72.00848890694726,
-      "stars": 122128,
-      "forks": 10662,
-      "pillarPoints": {
-        "popularity": 8.610878661087867,
-        "activity": 20.26756775047991,
-        "growth": 13.53217376766271,
-        "health": 17.45746697568982,
-        "impact": 12.140401752026957
-      }
-    },
-    {
-      "fullName": "vllm-project/vllm",
-      "rank": 13,
-      "score": 71.9373405635949,
-      "stars": 98402,
-      "forks": 25838,
-      "pillarPoints": {
-        "popularity": 11.292887029288707,
-        "activity": 20.58163886824953,
-        "growth": 10.118873360875217,
-        "health": 16.75029813076897,
-        "impact": 13.193643174412466
+        "popularity": 15.895397489539754,
+        "activity": 19.498178419691925,
+        "growth": 8.38624218174388,
+        "health": 18.587355441408526,
+        "impact": 12.70797409358288
       }
     },
     {
       "fullName": "langgenius/dify",
-      "rank": 14,
-      "score": 71.5233185287849,
-      "stars": 162584,
-      "forks": 25698,
+      "rank": 10,
+      "score": 73.56957792885296,
+      "stars": 163074,
+      "forks": 25814,
       "pillarPoints": {
-        "popularity": 14.133891213389123,
-        "activity": 19.935655033892424,
-        "growth": 9.112080157974734,
-        "health": 15.097719898395484,
-        "impact": 13.243972225133138
+        "popularity": 14.117154811715482,
+        "activity": 20.294652415422938,
+        "growth": 9.671722673872972,
+        "health": 16.326231463828723,
+        "impact": 13.159816564012857
       }
     },
     {
-      "fullName": "paperclipai/paperclip",
-      "rank": 15,
-      "score": 71.34799972147712,
-      "stars": 120207,
-      "forks": 20054,
+      "fullName": "vllm-project/vllm",
+      "rank": 11,
+      "score": 71.87654928236657,
+      "stars": 98831,
+      "forks": 26212,
       "pillarPoints": {
-        "popularity": 10,
-        "activity": 20.908520865629026,
-        "growth": 13.538424321713633,
-        "health": 13.529928389913168,
-        "impact": 13.371126144221302
+        "popularity": 11.179916317991632,
+        "activity": 20.962703711278003,
+        "growth": 9.734784902344629,
+        "health": 16.809808323895425,
+        "impact": 13.189336026856886
       }
     },
     {
-      "fullName": "heygen-com/hyperframes",
-      "rank": 16,
-      "score": 71.25493435604717,
-      "stars": 97025,
-      "forks": 9245,
+      "fullName": "microsoft/vscode",
+      "rank": 12,
+      "score": 71.72167451348838,
+      "stars": 195561,
+      "forks": 43824,
       "pillarPoints": {
-        "popularity": 5.2384937238493725,
-        "activity": 20.3258270047058,
-        "growth": 15.865591440864456,
-        "health": 16.37930692754429,
-        "impact": 13.445715259083249
-      }
-    },
-    {
-      "fullName": "openai/codex",
-      "rank": 17,
-      "score": 70.49023124983329,
-      "stars": 137537,
-      "forks": 21778,
-      "pillarPoints": {
-        "popularity": 12.144351464435147,
-        "activity": 20.790646449104962,
-        "growth": 10.652931749043992,
-        "health": 12.193697531734928,
-        "impact": 14.708604055514252
-      }
-    },
-    {
-      "fullName": "yt-dlp/yt-dlp",
-      "rank": 18,
-      "score": 70.38264701548611,
-      "stars": 213640,
-      "forks": 18998,
-      "pillarPoints": {
-        "popularity": 14.807531380753138,
-        "activity": 15.610147231320074,
-        "growth": 15.990694643747252,
-        "health": 13.491250130191599,
-        "impact": 10.48302362947405
-      }
-    },
-    {
-      "fullName": "cheaper-inference/OmniRoute",
-      "rank": 19,
-      "score": 70.22657069419967,
-      "stars": 92783,
-      "forks": 14646,
-      "pillarPoints": {
-        "popularity": 8.405857740585777,
-        "activity": 21.12523160317954,
-        "growth": 14.266872879354153,
-        "health": 12.153578959424859,
-        "impact": 14.27502951165533
-      }
-    },
-    {
-      "fullName": "nodejs/node",
-      "rank": 20,
-      "score": 70.17070366696692,
-      "stars": 123647,
-      "forks": 37966,
-      "pillarPoints": {
-        "popularity": 15.251046025104605,
-        "activity": 19.070670252062673,
-        "growth": 6.141169359529589,
-        "health": 17.438134911235647,
-        "impact": 12.269683119034404
-      }
-    },
-    {
-      "fullName": "career-ops-hq/career-ops",
-      "rank": 21,
-      "score": 70.05713925104479,
-      "stars": 87149,
-      "forks": 15910,
-      "pillarPoints": {
-        "popularity": 7.02092050209205,
-        "activity": 20.304142803493846,
-        "growth": 13.137734530607897,
-        "health": 16.424756480934853,
-        "impact": 13.16958493391614
-      }
-    },
-    {
-      "fullName": "earendil-works/pi",
-      "rank": 22,
-      "score": 70.00520290746849,
-      "stars": 126072,
-      "forks": 16329,
-      "pillarPoints": {
-        "popularity": 9.878661087866108,
-        "activity": 19.72305642265456,
-        "growth": 14.072434012091058,
-        "health": 13.715820733632944,
-        "impact": 12.615230651223811
-      }
-    },
-    {
-      "fullName": "github/spec-kit",
-      "rank": 23,
-      "score": 69.91272683962376,
-      "stars": 154333,
-      "forks": 13860,
-      "pillarPoints": {
-        "popularity": 11.104602510460252,
-        "activity": 17.155918331232336,
-        "growth": 11.005922186484165,
-        "health": 18.15507947247309,
-        "impact": 12.49120433897392
-      }
-    },
-    {
-      "fullName": "vercel/next.js",
-      "rank": 24,
-      "score": 69.32168375194777,
-      "stars": 144023,
-      "forks": 32687,
-      "pillarPoints": {
-        "popularity": 15.259414225941425,
-        "activity": 19.2187589840474,
-        "growth": 7.296251567060712,
-        "health": 13.93526202543377,
-        "impact": 13.611996949464459
-      }
-    },
-    {
-      "fullName": "farion1231/cc-switch",
-      "rank": 25,
-      "score": 69.20063935993922,
-      "stars": 159690,
-      "forks": 10406,
-      "pillarPoints": {
-        "popularity": 9.652719665271968,
-        "activity": 19.64153929464819,
-        "growth": 12.24832354214592,
-        "health": 16.502488702155123,
-        "impact": 11.15556815571802
+        "popularity": 17.338912133891217,
+        "activity": 21.022347190210898,
+        "growth": 3.526489849000989,
+        "health": 16.570910512044314,
+        "impact": 13.26301482834097
       }
     },
     {
       "fullName": "home-assistant/core",
-      "rank": 26,
-      "score": 68.79544182758251,
-      "stars": 92773,
-      "forks": 39499,
+      "rank": 13,
+      "score": 71.69822666816954,
+      "stars": 92871,
+      "forks": 39543,
       "pillarPoints": {
-        "popularity": 12.284518828451885,
-        "activity": 21.47632657584138,
-        "growth": 7.614698922333002,
-        "health": 14.125504195516905,
-        "impact": 13.29439330543933
+        "popularity": 12.154811715481172,
+        "activity": 21.398464458140165,
+        "growth": 7.206512874995825,
+        "health": 17.692998289008443,
+        "impact": 13.245439330543936
       }
     },
     {
-      "fullName": "Graphify-Labs/graphify",
-      "rank": 27,
-      "score": 68.45599750884027,
-      "stars": 158117,
-      "forks": 15213,
+      "fullName": "yt-dlp/yt-dlp",
+      "rank": 14,
+      "score": 71.62241002299875,
+      "stars": 215561,
+      "forks": 19175,
       "pillarPoints": {
-        "popularity": 11.251046025104603,
-        "activity": 16.218336984061622,
-        "growth": 13.596206213228527,
-        "health": 16.055829625968933,
-        "impact": 11.334578660476593
+        "popularity": 14.82845188284519,
+        "activity": 16.038069268136272,
+        "growth": 16.58363910169851,
+        "health": 13.70483580431989,
+        "impact": 10.467413965998885
       }
     },
     {
-      "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "rank": 28,
-      "score": 67.83070186819283,
-      "stars": 160407,
-      "forks": 16874,
+      "fullName": "tensorflow/tensorflow",
+      "rank": 15,
+      "score": 71.51994599454075,
+      "stars": 201335,
+      "forks": 77207,
       "pillarPoints": {
-        "popularity": 10.99163179916318,
-        "activity": 12.391995803065207,
-        "growth": 17.786900076588164,
-        "health": 17.10122271700629,
-        "impact": 9.558951472369982
+        "popularity": 18.50627615062762,
+        "activity": 19.049666383661958,
+        "growth": 3.8921044620398075,
+        "health": 16.933405274361977,
+        "impact": 13.138493723849374
       }
     },
     {
-      "fullName": "rustdesk/rustdesk",
-      "rank": 29,
-      "score": 67.80995594236178,
-      "stars": 133808,
-      "forks": 21859,
+      "fullName": "openai/codex",
+      "rank": 16,
+      "score": 71.20008332407761,
+      "stars": 138498,
+      "forks": 21928,
       "pillarPoints": {
-        "popularity": 11.713389121338912,
-        "activity": 16.492435039751353,
-        "growth": 12.939730674577582,
-        "health": 16.188340449495485,
-        "impact": 10.476060657198449
+        "popularity": 12.117154811715483,
+        "activity": 20.91898345248457,
+        "growth": 11.619352475623455,
+        "health": 11.812753927429553,
+        "impact": 14.731838656824554
       }
     },
     {
-      "fullName": "pbakaus/impeccable",
-      "rank": 30,
-      "score": 67.80812892162346,
-      "stars": 123469,
-      "forks": 7537,
+      "fullName": "heygen-com/hyperframes",
+      "rank": 17,
+      "score": 70.99967746625948,
+      "stars": 104208,
+      "forks": 9922,
       "pillarPoints": {
-        "popularity": 6.150627615062763,
-        "activity": 19.67455320821802,
-        "growth": 18.963444774765943,
-        "health": 12.50213539506278,
-        "impact": 10.517367928513961
+        "popularity": 6.148535564853557,
+        "activity": 20.526804967603958,
+        "growth": 16.290278736411658,
+        "health": 14.505257979994393,
+        "impact": 13.528800217395915
       }
     },
     {
-      "fullName": "langchain-ai/langchain",
-      "rank": 31,
-      "score": 67.53761414668807,
-      "stars": 150479,
-      "forks": 25246,
+      "fullName": "nodejs/node",
+      "rank": 18,
+      "score": 70.89095215753538,
+      "stars": 123686,
+      "forks": 37878,
       "pillarPoints": {
-        "popularity": 14.297071129707115,
-        "activity": 17.211512038568767,
-        "growth": 8.083321650888363,
-        "health": 14.729725243671751,
-        "impact": 13.215984083852067
+        "popularity": 15.150627615062765,
+        "activity": 19.19615155023317,
+        "growth": 7.298894760015708,
+        "health": 16.98442740311991,
+        "impact": 12.260850829103825
+      }
+    },
+    {
+      "fullName": "farion1231/cc-switch",
+      "rank": 19,
+      "score": 70.25663030863042,
+      "stars": 161245,
+      "forks": 10487,
+      "pillarPoints": {
+        "popularity": 9.769874476987448,
+        "activity": 19.537684197790778,
+        "growth": 12.822810416140873,
+        "health": 17.010764012063472,
+        "impact": 11.11549720564784
+      }
+    },
+    {
+      "fullName": "career-ops-hq/career-ops",
+      "rank": 20,
+      "score": 70.09592496066031,
+      "stars": 88557,
+      "forks": 16089,
+      "pillarPoints": {
+        "popularity": 6.991631799163181,
+        "activity": 20.10210429031087,
+        "growth": 12.967944979092593,
+        "health": 16.910920673986222,
+        "impact": 13.12332321810745
+      }
+    },
+    {
+      "fullName": "github/spec-kit",
+      "rank": 21,
+      "score": 69.85465205586982,
+      "stars": 155564,
+      "forks": 13957,
+      "pillarPoints": {
+        "popularity": 11.167364016736403,
+        "activity": 16.960472117224228,
+        "growth": 11.12915051258289,
+        "health": 18.132694946336127,
+        "impact": 12.464970462990168
       }
     },
     {
       "fullName": "open-webui/open-webui",
-      "rank": 32,
-      "score": 67.46385925758779,
-      "stars": 160463,
-      "forks": 23285,
+      "rank": 22,
+      "score": 69.40460179767122,
+      "stars": 161084,
+      "forks": 23346,
       "pillarPoints": {
-        "popularity": 13.188284518828453,
-        "activity": 19.91768726782465,
-        "growth": 8.544002459876706,
-        "health": 12.974188008213927,
-        "impact": 12.839697002844048
+        "popularity": 13.133891213389123,
+        "activity": 20.267993311013527,
+        "growth": 9.834136431917994,
+        "health": 13.330185158295743,
+        "impact": 12.838395683054838
       }
     },
     {
-      "fullName": "zed-industries/zed",
-      "rank": 33,
-      "score": 67.37297867956985,
-      "stars": 96514,
-      "forks": 12046,
+      "fullName": "cheaper-inference/OmniRoute",
+      "rank": 23,
+      "score": 69.08179126446356,
+      "stars": 94106,
+      "forks": 14951,
       "pillarPoints": {
-        "popularity": 8.376569037656905,
-        "activity": 19.354845601016255,
-        "growth": 10.309466204778248,
-        "health": 16.472873522573376,
-        "impact": 12.859224313545075
+        "popularity": 8.359832635983263,
+        "activity": 20.80715416955693,
+        "growth": 13.415591219322764,
+        "health": 12.232642358567054,
+        "impact": 14.266570881033555
       }
     },
     {
-      "fullName": "mrdoob/three.js",
-      "rank": 34,
-      "score": 67.33139407013513,
-      "stars": 120604,
-      "forks": 37186,
+      "fullName": "earendil-works/pi",
+      "rank": 24,
+      "score": 69.08022228420867,
+      "stars": 127160,
+      "forks": 16511,
       "pillarPoints": {
-        "popularity": 14.380753138075313,
-        "activity": 17.076216034745187,
-        "growth": 10.266565518142807,
-        "health": 15.346505108221246,
-        "impact": 10.26135427095058
+        "popularity": 9.89121338912134,
+        "activity": 19.83718079287406,
+        "growth": 13.936413846454348,
+        "health": 12.819698542941676,
+        "impact": 12.595715712817245
+      }
+    },
+    {
+      "fullName": "langchain-ai/langchain",
+      "rank": 25,
+      "score": 68.90869832969932,
+      "stars": 150802,
+      "forks": 25296,
+      "pillarPoints": {
+        "popularity": 14.284518828451883,
+        "activity": 17.100128103083026,
+        "growth": 8.252528494849788,
+        "health": 15.993981547998143,
+        "impact": 13.277541355316478
+      }
+    },
+    {
+      "fullName": "vercel/next.js",
+      "rank": 26,
+      "score": 68.69311783828559,
+      "stars": 144022,
+      "forks": 32553,
+      "pillarPoints": {
+        "popularity": 15.225941422594143,
+        "activity": 19.300979994772156,
+        "growth": 5.141483834231253,
+        "health": 15.465344690256128,
+        "impact": 13.55936789643191
+      }
+    },
+    {
+      "fullName": "elastic/elasticsearch",
+      "rank": 27,
+      "score": 68.68966694496443,
+      "stars": 79506,
+      "forks": 26180,
+      "pillarPoints": {
+        "popularity": 10.05020920502092,
+        "activity": 20.897047756207453,
+        "growth": 10.24847478145726,
+        "health": 15.17790698115141,
+        "impact": 12.316028221127388
+      }
+    },
+    {
+      "fullName": "Graphify-Labs/graphify",
+      "rank": 28,
+      "score": 68.51289129092494,
+      "stars": 160982,
+      "forks": 15536,
+      "pillarPoints": {
+        "popularity": 11.414225941422593,
+        "activity": 15.821442870116421,
+        "growth": 13.718523201969116,
+        "health": 16.226521776244475,
+        "impact": 11.33217750117233
       }
     },
     {
       "fullName": "affaan-m/ECC",
-      "rank": 35,
-      "score": 67.09181497105658,
-      "stars": 318264,
-      "forks": 46603,
+      "rank": 29,
+      "score": 68.17189705004117,
+      "stars": 322941,
+      "forks": 47254,
       "pillarPoints": {
-        "popularity": 16.338912133891213,
-        "activity": 15.848678518145535,
-        "growth": 11.608765934156576,
-        "health": 12.328255059858574,
-        "impact": 10.967203325004677
+        "popularity": 16.376569037656907,
+        "activity": 15.68133596717797,
+        "growth": 12.881844800142513,
+        "health": 12.316158799138718,
+        "impact": 10.915988445925047
       }
     },
     {
-      "fullName": "twbs/bootstrap",
-      "rank": 36,
-      "score": 67.08388879918571,
-      "stars": 175153,
-      "forks": 79022,
+      "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "rank": 30,
+      "score": 68.10546450284487,
+      "stars": 163771,
+      "forks": 17201,
       "pillarPoints": {
-        "popularity": 17.393305439330543,
-        "activity": 15.579598556665896,
-        "growth": 6.122458650888209,
-        "health": 15.910450838493528,
-        "impact": 12.078075313807531
-      }
-    },
-    {
-      "fullName": "react/react-native",
-      "rank": 37,
-      "score": 66.67283666597814,
-      "stars": 127068,
-      "forks": 25469,
-      "pillarPoints": {
-        "popularity": 14.77405857740586,
-        "activity": 18.501869938370376,
-        "growth": 6.782481757599544,
-        "health": 16.550115737865124,
-        "impact": 10.064310654737234
-      }
-    },
-    {
-      "fullName": "mvanhorn/last30days-skill",
-      "rank": 38,
-      "score": 66.45055114847634,
-      "stars": 81843,
-      "forks": 7548,
-      "pillarPoints": {
-        "popularity": 3.585774058577406,
-        "activity": 17.18154188896392,
-        "growth": 18.392714707705885,
-        "health": 17.365799168641782,
-        "impact": 9.924721324587331
-      }
-    },
-    {
-      "fullName": "react/react",
-      "rank": 39,
-      "score": 66.28205688581025,
-      "stars": 252498,
-      "forks": 52137,
-      "pillarPoints": {
-        "popularity": 18.112970711297073,
-        "activity": 14.363792826167943,
-        "growth": 7.976964125306492,
-        "health": 14.422057045432352,
-        "impact": 11.406272177606379
-      }
-    },
-    {
-      "fullName": "immich-app/immich",
-      "rank": 40,
-      "score": 66.14159107942311,
-      "stars": 121045,
-      "forks": 7794,
-      "pillarPoints": {
-        "popularity": 8.790794979079498,
-        "activity": 18.580601333740212,
-        "growth": 9.88525744095332,
-        "health": 16.86744331991101,
-        "impact": 12.017494005739072
-      }
-    },
-    {
-      "fullName": "kubernetes/kubernetes",
-      "rank": 41,
-      "score": 66.07286585863187,
-      "stars": 128973,
-      "forks": 45065,
-      "pillarPoints": {
-        "popularity": 15.794979079497908,
-        "activity": 19.014633024891825,
-        "growth": 3.2031010637311987,
-        "health": 14.912320108251095,
-        "impact": 13.14783258225985
+        "popularity": 11.167364016736403,
+        "activity": 12.465965550160591,
+        "growth": 17.741130016980932,
+        "health": 17.319343790913067,
+        "impact": 9.411661128053874
       }
     },
     {
       "fullName": "storytold/photocraft",
-      "rank": 42,
-      "score": 66.02427927392472,
-      "stars": 83522,
-      "forks": 14606,
+      "rank": 31,
+      "score": 68.02927871369279,
+      "stars": 84533,
+      "forks": 14697,
       "pillarPoints": {
-        "popularity": 6.606694560669456,
-        "activity": 21.69184140447706,
-        "growth": 11.89594456103687,
-        "health": 11.944331135119235,
-        "impact": 13.885467612622096
+        "popularity": 6.581589958158995,
+        "activity": 21.71627690700138,
+        "growth": 12.718489311506337,
+        "health": 12.994679133580908,
+        "impact": 14.018243403445174
+      }
+    },
+    {
+      "fullName": "Significant-Gravitas/AutoGPT",
+      "rank": 32,
+      "score": 67.71771379956549,
+      "stars": 188520,
+      "forks": 45788,
+      "pillarPoints": {
+        "popularity": 15.690376569037658,
+        "activity": 17.942644929197236,
+        "growth": 6.511346422062444,
+        "health": 14.722591489425046,
+        "impact": 12.850754389843102
+      }
+    },
+    {
+      "fullName": "koala73/worldmonitor",
+      "rank": 33,
+      "score": 67.31401797210198,
+      "stars": 94761,
+      "forks": 14847,
+      "pillarPoints": {
+        "popularity": 6.976987447698744,
+        "activity": 20.350814727423792,
+        "growth": 14.492988626241612,
+        "health": 13.062686765298546,
+        "impact": 12.43054040543929
+      }
+    },
+    {
+      "fullName": "react/react-native",
+      "rank": 34,
+      "score": 67.30529694019789,
+      "stars": 127124,
+      "forks": 25498,
+      "pillarPoints": {
+        "popularity": 14.673640167364018,
+        "activity": 18.36848216866207,
+        "growth": 7.568730626763405,
+        "health": 16.521051242163175,
+        "impact": 10.173392735245223
+      }
+    },
+    {
+      "fullName": "thedotmack/claude-mem",
+      "rank": 35,
+      "score": 67.15583628240971,
+      "stars": 122928,
+      "forks": 10766,
+      "pillarPoints": {
+        "popularity": 8.711297071129708,
+        "activity": 20.080995894041838,
+        "growth": 10.101764223679224,
+        "health": 16.13443940864898,
+        "impact": 12.127339684909954
+      }
+    },
+    {
+      "fullName": "ollama/ollama",
+      "rank": 36,
+      "score": 67.0062665504362,
+      "stars": 190174,
+      "forks": 19611,
+      "pillarPoints": {
+        "popularity": 13.535564853556489,
+        "activity": 16.127542199050847,
+        "growth": 11.250185642298549,
+        "health": 14.030834848983861,
+        "impact": 12.06213900654644
+      }
+    },
+    {
+      "fullName": "twbs/bootstrap",
+      "rank": 37,
+      "score": 66.98400155155323,
+      "stars": 175196,
+      "forks": 78699,
+      "pillarPoints": {
+        "popularity": 17.322175732217577,
+        "activity": 15.014584279700808,
+        "growth": 6.660103546570936,
+        "health": 15.938435064193618,
+        "impact": 12.048702928870295
+      }
+    },
+    {
+      "fullName": "rustdesk/rustdesk",
+      "rank": 38,
+      "score": 66.43184714564713,
+      "stars": 135400,
+      "forks": 22268,
+      "pillarPoints": {
+        "popularity": 11.732217573221758,
+        "activity": 16.20767218551146,
+        "growth": 12.712931497415022,
+        "health": 15.316133662531525,
+        "impact": 10.462892226967362
+      }
+    },
+    {
+      "fullName": "mvanhorn/last30days-skill",
+      "rank": 39,
+      "score": 66.31701483664544,
+      "stars": 84470,
+      "forks": 7657,
+      "pillarPoints": {
+        "popularity": 3.696652719665272,
+        "activity": 17.682337492657396,
+        "growth": 17.63147720982795,
+        "health": 17.119043926588688,
+        "impact": 10.18750348790613
+      }
+    },
+    {
+      "fullName": "pbakaus/impeccable",
+      "rank": 40,
+      "score": 66.13961048047304,
+      "stars": 126573,
+      "forks": 7749,
+      "pillarPoints": {
+        "popularity": 6.2029288702928875,
+        "activity": 19.922714202044432,
+        "growth": 16.74994231405255,
+        "health": 12.499099956665157,
+        "impact": 10.764925137418011
+      }
+    },
+    {
+      "fullName": "zed-industries/zed",
+      "rank": 41,
+      "score": 65.86222837607012,
+      "stars": 96860,
+      "forks": 12131,
+      "pillarPoints": {
+        "popularity": 8.271966527196655,
+        "activity": 19.11261119300316,
+        "growth": 9.186410022737608,
+        "health": 16.42890800794879,
+        "impact": 12.862332625183914
+      }
+    },
+    {
+      "fullName": "mrdoob/three.js",
+      "rank": 42,
+      "score": 65.77791175699294,
+      "stars": 121189,
+      "forks": 37294,
+      "pillarPoints": {
+        "popularity": 14.313807531380752,
+        "activity": 16.760886532482456,
+        "growth": 9.752691527731177,
+        "health": 14.80192360525624,
+        "impact": 10.14860256014232
       }
     },
     {
       "fullName": "mattpocock/skills",
       "rank": 43,
-      "score": 65.79485241525234,
-      "stars": 341872,
-      "forks": 29024,
+      "score": 65.56028213767362,
+      "stars": 347198,
+      "forks": 29497,
       "pillarPoints": {
-        "popularity": 13.598326359832635,
-        "activity": 13.356495904942442,
-        "growth": 18.149872129006347,
-        "health": 11.56154620228311,
-        "impact": 9.128611819187801
+        "popularity": 13.665271966527198,
+        "activity": 13.639432225615861,
+        "growth": 18.140284680976883,
+        "health": 11.016374859464829,
+        "impact": 9.098918405088858
       }
     },
     {
-      "fullName": "Significant-Gravitas/AutoGPT",
+      "fullName": "paperclipai/paperclip",
       "rank": 44,
-      "score": 65.72550261846972,
-      "stars": 188334,
-      "forks": 45819,
+      "score": 65.55998659813307,
+      "stars": 121928,
+      "forks": 20373,
       "pillarPoints": {
-        "popularity": 15.690376569037658,
-        "activity": 17.76691481279109,
-        "growth": 5.075437799960615,
-        "health": 14.31952525430269,
-        "impact": 12.873248182377669
-      }
-    },
-    {
-      "fullName": "flutter/flutter",
-      "rank": 45,
-      "score": 65.60928708134885,
-      "stars": 181664,
-      "forks": 31999,
-      "pillarPoints": {
-        "popularity": 16.464435146443513,
-        "activity": 16.387806567584985,
-        "growth": 7.333422329092282,
-        "health": 14.434634036140093,
-        "impact": 10.988989002087996
-      }
-    },
-    {
-      "fullName": "supabase/supabase",
-      "rank": 46,
-      "score": 65.59552082236222,
-      "stars": 115959,
-      "forks": 15146,
-      "pillarPoints": {
-        "popularity": 11.230125523012552,
-        "activity": 17.78912336470622,
-        "growth": 8.505329825145806,
-        "health": 16.899885549721656,
-        "impact": 11.17105655977598
-      }
-    },
-    {
-      "fullName": "ZhuLinsen/daily_stock_analysis",
-      "rank": 47,
-      "score": 65.54739680749545,
-      "stars": 76616,
-      "forks": 59704,
-      "pillarPoints": {
-        "popularity": 6.949790794979081,
-        "activity": 16.734637544446407,
-        "growth": 16.67562048247154,
-        "health": 13.86606346676997,
-        "impact": 11.321284518828453
-      }
-    },
-    {
-      "fullName": "elastic/elasticsearch",
-      "rank": 48,
-      "score": 65.43148496231724,
-      "stars": 78987,
-      "forks": 26130,
-      "pillarPoints": {
-        "popularity": 10.175732217573222,
-        "activity": 20.947308444565298,
-        "growth": 6.953077234391635,
-        "health": 15.028318475141939,
-        "impact": 12.327048590645152
-      }
-    },
-    {
-      "fullName": "EbookFoundation/free-programming-books",
-      "rank": 49,
-      "score": 65.34891017800005,
-      "stars": 403411,
-      "forks": 67471,
-      "pillarPoints": {
-        "popularity": 19.347280334728033,
-        "activity": 10.922394141134854,
-        "growth": 11.69974710620576,
-        "health": 14.509463589508398,
-        "impact": 8.870025006423
-      }
-    },
-    {
-      "fullName": "avelino/awesome-go",
-      "rank": 50,
-      "score": 64.6250568271154,
-      "stars": 198107,
-      "forks": 13846,
-      "pillarPoints": {
-        "popularity": 14.866108786610882,
-        "activity": 10.97174202564251,
-        "growth": 14.32196419980913,
-        "health": 17.74475506509845,
-        "impact": 6.7204867499544285
-      }
-    },
-    {
-      "fullName": "deepseek-ai/deepseek-harness",
-      "rank": 51,
-      "score": 64.43768676710364,
-      "stars": 291906,
-      "forks": 36671,
-      "pillarPoints": {
-        "popularity": 13.953974895397488,
-        "activity": 13.631223083257025,
-        "growth": 12.248189436582205,
-        "health": 13.741046966527199,
-        "impact": 10.86325238533973
-      }
-    },
-    {
-      "fullName": "angular/angular",
-      "rank": 52,
-      "score": 64.17778531149948,
-      "stars": 101754,
-      "forks": 28055,
-      "pillarPoints": {
-        "popularity": 13.012552301255232,
-        "activity": 17.993770572942676,
-        "growth": 5.565335492148864,
-        "health": 16.477136939475713,
-        "impact": 11.128990005676997
-      }
-    },
-    {
-      "fullName": "ollama/ollama",
-      "rank": 53,
-      "score": 64.15933425521081,
-      "stars": 189489,
-      "forks": 19458,
-      "pillarPoints": {
-        "popularity": 13.527196652719667,
-        "activity": 15.522123345610161,
-        "growth": 9.231589918241708,
-        "health": 13.848787215269093,
-        "impact": 12.029637123370184
-      }
-    },
-    {
-      "fullName": "pytorch/pytorch",
-      "rank": 54,
-      "score": 64.06549097825283,
-      "stars": 106012,
-      "forks": 30707,
-      "pillarPoints": {
-        "popularity": 13.644351464435148,
-        "activity": 17.21803453156149,
-        "growth": 6.748896055449858,
-        "health": 15.211280675374459,
-        "impact": 11.242928251431868
-      }
-    },
-    {
-      "fullName": "Comfy-Org/ComfyUI",
-      "rank": 55,
-      "score": 63.974992186644386,
-      "stars": 150362,
-      "forks": 18008,
-      "pillarPoints": {
-        "popularity": 11.864016736401675,
-        "activity": 16.72771240917784,
-        "growth": 11.240605585290947,
-        "health": 12.439685024221154,
-        "impact": 11.702972431552773
-      }
-    },
-    {
-      "fullName": "ohmyzsh/ohmyzsh",
-      "rank": 56,
-      "score": 63.90021434606491,
-      "stars": 191204,
-      "forks": 27038,
-      "pillarPoints": {
-        "popularity": 16.280334728033473,
-        "activity": 11.901748621278259,
-        "growth": 10.55447870911665,
-        "health": 17.430527144248742,
-        "impact": 7.733125143387784
-      }
-    },
-    {
-      "fullName": "bitcoin/bitcoin",
-      "rank": 57,
-      "score": 63.701387184627535,
-      "stars": 92022,
-      "forks": 39815,
-      "pillarPoints": {
-        "popularity": 12.175732217573223,
-        "activity": 16.589382112692395,
-        "growth": 11.696412731737603,
-        "health": 12.655257612164064,
-        "impact": 10.584602510460254
+        "popularity": 10.142259414225943,
+        "activity": 20.646501624728458,
+        "growth": 11.114968303318253,
+        "health": 10.312620500895065,
+        "impact": 13.34363675496534
       }
     },
     {
       "fullName": "godotengine/godot",
-      "rank": 58,
-      "score": 63.144413640715726,
-      "stars": 121683,
-      "forks": 27831,
+      "rank": 45,
+      "score": 65.43088690881241,
+      "stars": 122142,
+      "forks": 27944,
       "pillarPoints": {
-        "popularity": 13.84518828451883,
-        "activity": 17.02226452547722,
-        "growth": 8.460483420580461,
-        "health": 12.554399469573635,
-        "impact": 11.262077940565577
+        "popularity": 13.794979079497912,
+        "activity": 19.088506536139597,
+        "growth": 9.49178608486328,
+        "health": 11.73733236049247,
+        "impact": 11.318282847819146
+      }
+    },
+    {
+      "fullName": "avelino/awesome-go",
+      "rank": 46,
+      "score": 65.11795837552664,
+      "stars": 199622,
+      "forks": 13878,
+      "pillarPoints": {
+        "popularity": 14.845188284518832,
+        "activity": 10.99614151559946,
+        "growth": 14.82414991189271,
+        "health": 17.719970641471132,
+        "impact": 6.73250802204451
+      }
+    },
+    {
+      "fullName": "Comfy-Org/ComfyUI",
+      "rank": 47,
+      "score": 65.08419736148272,
+      "stars": 151344,
+      "forks": 18195,
+      "pillarPoints": {
+        "popularity": 11.903765690376572,
+        "activity": 16.951791089868184,
+        "growth": 11.607693010281205,
+        "health": 12.891326648066043,
+        "impact": 11.729620922890732
+      }
+    },
+    {
+      "fullName": "immich-app/immich",
+      "rank": 48,
+      "score": 64.78258968722007,
+      "stars": 121458,
+      "forks": 7873,
+      "pillarPoints": {
+        "popularity": 8.677824267782428,
+        "activity": 18.3255338891971,
+        "growth": 8.931308706719673,
+        "health": 16.81677819725716,
+        "impact": 12.031144626263702
+      }
+    },
+    {
+      "fullName": "deepseek-ai/deepseek-harness",
+      "rank": 49,
+      "score": 64.76890351568696,
+      "stars": 295074,
+      "forks": 37112,
+      "pillarPoints": {
+        "popularity": 13.94142259414226,
+        "activity": 13.990629527723447,
+        "growth": 12.352757637499355,
+        "health": 13.62054487447699,
+        "impact": 10.863548881844913
+      }
+    },
+    {
+      "fullName": "rust-lang/rust",
+      "rank": 50,
+      "score": 64.36654031879755,
+      "stars": 122664,
+      "forks": 16553,
+      "pillarPoints": {
+        "popularity": 13.039748953974895,
+        "activity": 20.431712531256096,
+        "growth": 6.926188762657033,
+        "health": 13.356359316420683,
+        "impact": 10.612530754488843
+      }
+    },
+    {
+      "fullName": "ultraworkers/claw-code",
+      "rank": 51,
+      "score": 64.1338481002201,
+      "stars": 194482,
+      "forks": 106719,
+      "pillarPoints": {
+        "popularity": 14.384937238493725,
+        "activity": 16.027506052657177,
+        "growth": 9.212552301255231,
+        "health": 12.654459202374646,
+        "impact": 11.854393305439332
+      }
+    },
+    {
+      "fullName": "garrytan/gstack",
+      "rank": 52,
+      "score": 64.133432573498,
+      "stars": 144045,
+      "forks": 21392,
+      "pillarPoints": {
+        "popularity": 9.9581589958159,
+        "activity": 19.728606378220654,
+        "growth": 11.685582248496068,
+        "health": 11.343588971021875,
+        "impact": 11.417495979943507
+      }
+    },
+    {
+      "fullName": "ant-design/ant-design",
+      "rank": 53,
+      "score": 64.07983291338697,
+      "stars": 100589,
+      "forks": 54594,
+      "pillarPoints": {
+        "popularity": 11.564853556485355,
+        "activity": 16.434673204373357,
+        "growth": 7.47677675870443,
+        "health": 15.635998013070685,
+        "impact": 12.967531380753137
+      }
+    },
+    {
+      "fullName": "supabase/supabase",
+      "rank": 54,
+      "score": 64.05344852771093,
+      "stars": 115982,
+      "forks": 15093,
+      "pillarPoints": {
+        "popularity": 11.154811715481172,
+        "activity": 17.932272251886122,
+        "growth": 6.342618373847123,
+        "health": 17.477254151843034,
+        "impact": 11.146492034653479
+      }
+    },
+    {
+      "fullName": "flutter/flutter",
+      "rank": 55,
+      "score": 63.95017494822453,
+      "stars": 181617,
+      "forks": 31844,
+      "pillarPoints": {
+        "popularity": 16.410041841004187,
+        "activity": 16.539664839912565,
+        "growth": 5.935498150184204,
+        "health": 14.085563402505988,
+        "impact": 10.97940671461759
+      }
+    },
+    {
+      "fullName": "react/react",
+      "rank": 56,
+      "score": 63.938083493087625,
+      "stars": 252575,
+      "forks": 51924,
+      "pillarPoints": {
+        "popularity": 18.10041841004184,
+        "activity": 13.613342091066801,
+        "growth": 6.773253017935164,
+        "health": 14.021950503751013,
+        "impact": 11.429119470292804
+      }
+    },
+    {
+      "fullName": "EbookFoundation/free-programming-books",
+      "rank": 57,
+      "score": 63.540633400663005,
+      "stars": 403796,
+      "forks": 67352,
+      "pillarPoints": {
+        "popularity": 19.347280334728033,
+        "activity": 11.09368781319247,
+        "growth": 10.325350755552973,
+        "health": 14.020906789888302,
+        "impact": 8.753407707301227
+      }
+    },
+    {
+      "fullName": "DietrichGebert/ponytail",
+      "rank": 58,
+      "score": 63.49688518272653,
+      "stars": 213182,
+      "forks": 12725,
+      "pillarPoints": {
+        "popularity": 10.855648535564853,
+        "activity": 13.067305745126584,
+        "growth": 16.24472513783174,
+        "health": 13.747938419691824,
+        "impact": 9.581267344511529
+      }
+    },
+    {
+      "fullName": "ZhuLinsen/daily_stock_analysis",
+      "rank": 59,
+      "score": 63.43496068312133,
+      "stars": 77344,
+      "forks": 60034,
+      "pillarPoints": {
+        "popularity": 6.962343096234311,
+        "activity": 15.948228898047075,
+        "growth": 15.145036800379785,
+        "health": 14.147690800594056,
+        "impact": 11.231661087866108
       }
     },
     {
       "fullName": "clash-verge-rev/clash-verge-rev",
-      "rank": 59,
-      "score": 63.07760906562045,
-      "stars": 163028,
-      "forks": 11719,
-      "pillarPoints": {
-        "popularity": 10.020920502092052,
-        "activity": 15.650804958042375,
-        "growth": 12.47994019872429,
-        "health": 14.494826747693596,
-        "impact": 10.431116659068138
-      }
-    },
-    {
-      "fullName": "electron/electron",
       "rank": 60,
-      "score": 62.80960822087963,
-      "stars": 124354,
-      "forks": 17953,
+      "score": 63.403728155475505,
+      "stars": 164486,
+      "forks": 11798,
       "pillarPoints": {
-        "popularity": 13.225941422594142,
-        "activity": 17.30349929004342,
-        "growth": 5.426576277919992,
-        "health": 15.736385890700136,
-        "impact": 11.117205339621945
+        "popularity": 9.981171548117155,
+        "activity": 16.18390830126253,
+        "growth": 12.10598041985349,
+        "health": 14.674814714421732,
+        "impact": 10.457853171820604
       }
     },
     {
-      "fullName": "infiniflow/ragflow",
+      "fullName": "opencv/opencv",
       "rank": 61,
-      "score": 62.80668557178382,
-      "stars": 95278,
-      "forks": 11548,
+      "score": 63.38408384508655,
+      "stars": 92052,
+      "forks": 57168,
       "pillarPoints": {
-        "popularity": 7.598326359832636,
-        "activity": 19.795524942362455,
-        "growth": 7.639726130585781,
-        "health": 16.305298541349885,
-        "impact": 11.46780959765306
+        "popularity": 12.451882845188285,
+        "activity": 18.147775438679513,
+        "growth": 8.806220861455099,
+        "health": 13.144313486374534,
+        "impact": 10.83389121338912
       }
     },
     {
-      "fullName": "sveltejs/svelte",
+      "fullName": "ohmyzsh/ohmyzsh",
       "rank": 62,
-      "score": 62.794072920597536,
-      "stars": 90314,
-      "forks": 6026,
+      "score": 63.275187410871965,
+      "stars": 191206,
+      "forks": 26866,
       "pillarPoints": {
-        "popularity": 6.514644351464437,
-        "activity": 17.56737580826088,
-        "growth": 11.989822968758729,
-        "health": 16.670194068863232,
-        "impact": 10.052035723250254
+        "popularity": 16.238493723849377,
+        "activity": 12.182355161067214,
+        "growth": 9.79689185791382,
+        "health": 17.337587201262156,
+        "impact": 7.719859466779395
       }
     },
     {
-      "fullName": "OpenHands/OpenHands",
+      "fullName": "hindsightai/hindsight",
       "rank": 63,
-      "score": 62.78998579569318,
-      "stars": 95073,
-      "forks": 12776,
+      "score": 63.1473772455562,
+      "stars": 73265,
+      "forks": 9144,
       "pillarPoints": {
-        "popularity": 7.665271966527198,
-        "activity": 18.83333395278765,
-        "growth": 8.714875964438706,
-        "health": 15.58226651576482,
-        "impact": 11.994237396174803
+        "popularity": 3.0836820083682017,
+        "activity": 19.176194473626406,
+        "growth": 15.5587479322515,
+        "health": 13.262609562206446,
+        "impact": 12.066143269103646
       }
     },
     {
       "fullName": "freeCodeCamp/freeCodeCamp",
       "rank": 64,
-      "score": 62.68898280509472,
-      "stars": 460031,
-      "forks": 47389,
+      "score": 63.098626177408306,
+      "stars": 460273,
+      "forks": 47294,
       "pillarPoints": {
         "popularity": 19.305439330543937,
-        "activity": 13.09225397763746,
-        "growth": 5.162883438165236,
-        "health": 15.388598017887386,
-        "impact": 9.7398080408607
-      }
-    },
-    {
-      "fullName": "rust-lang/rust",
-      "rank": 65,
-      "score": 62.6672317315679,
-      "stars": 122519,
-      "forks": 16649,
-      "pillarPoints": {
-        "popularity": 13.221757322175733,
-        "activity": 20.512331560610825,
-        "growth": 5.06311503306291,
-        "health": 13.250705596341719,
-        "impact": 10.619322219376718
-      }
-    },
-    {
-      "fullName": "HKUDS/DeepTutor",
-      "rank": 66,
-      "score": 62.317447348760865,
-      "stars": 66168,
-      "forks": 7962,
-      "pillarPoints": {
-        "popularity": 3.2384937238493725,
-        "activity": 19.108533965208967,
-        "growth": 13.93397207503064,
-        "health": 14.788062720279536,
-        "impact": 11.24838486439235
-      }
-    },
-    {
-      "fullName": "nilbuild/developer-roadmap",
-      "rank": 67,
-      "score": 62.24364370064357,
-      "stars": 373449,
-      "forks": 45775,
-      "pillarPoints": {
-        "popularity": 18.309623430962343,
-        "activity": 11.241707771266814,
-        "growth": 9.536144453950051,
-        "health": 14.588504008572578,
-        "impact": 8.567664035891779
-      }
-    },
-    {
-      "fullName": "firecrawl/firecrawl",
-      "rank": 68,
-      "score": 61.925325814382624,
-      "stars": 217932,
-      "forks": 11592,
-      "pillarPoints": {
-        "popularity": 11.075313807531382,
-        "activity": 14.374763247436897,
-        "growth": 14.00295388053493,
-        "health": 12.136600707798301,
-        "impact": 10.335694171081117
+        "activity": 13.173420648925688,
+        "growth": 5.77632013297724,
+        "health": 15.172919918876794,
+        "impact": 9.67052614608465
       }
     },
     {
       "fullName": "microsoft/PowerToys",
-      "rank": 69,
-      "score": 61.884218489974636,
-      "stars": 141885,
-      "forks": 8787,
+      "rank": 65,
+      "score": 62.93313077893447,
+      "stars": 142264,
+      "forks": 8792,
       "pillarPoints": {
-        "popularity": 10.652719665271967,
-        "activity": 17.39343315074591,
-        "growth": 7.276855069394686,
-        "health": 15.836483009006534,
-        "impact": 10.724727595555535
+        "popularity": 10.615062761506277,
+        "activity": 17.510264606663462,
+        "growth": 8.59264074462923,
+        "health": 15.481579127534273,
+        "impact": 10.733583538601225
       }
     },
     {
-      "fullName": "anthropics/claude-code",
-      "rank": 70,
-      "score": 61.82450843156961,
-      "stars": 158421,
-      "forks": 25222,
+      "fullName": "pytorch/pytorch",
+      "rank": 66,
+      "score": 62.555687030257545,
+      "stars": 106001,
+      "forks": 30666,
       "pillarPoints": {
-        "popularity": 11.263598326359835,
-        "activity": 16.139517993670278,
-        "growth": 12.555035362370177,
-        "health": 10.14825501246695,
-        "impact": 11.718101736702366
+        "popularity": 13.589958158995815,
+        "activity": 17.277316491388962,
+        "growth": 5.474623742484539,
+        "health": 14.990751020983014,
+        "impact": 11.223037616405215
       }
     },
     {
-      "fullName": "2dust/v2rayN",
-      "rank": 71,
-      "score": 61.77546038385411,
-      "stars": 122339,
-      "forks": 16480,
+      "fullName": "OpenHands/OpenHands",
+      "rank": 67,
+      "score": 62.2345334977167,
+      "stars": 95554,
+      "forks": 12840,
       "pillarPoints": {
-        "popularity": 10.087866108786612,
-        "activity": 15.745781737863398,
-        "growth": 10.430098974519202,
-        "health": 15.841454418474832,
-        "impact": 9.67025914421006
+        "popularity": 7.6589958158995834,
+        "activity": 18.71790538964911,
+        "growth": 8.798429367213533,
+        "health": 15.065013544601896,
+        "impact": 11.99418938035257
       }
     },
     {
-      "fullName": "lobehub/lobehub",
-      "rank": 72,
-      "score": 61.582004485837686,
-      "stars": 86499,
-      "forks": 16405,
+      "fullName": "kubernetes/kubernetes",
+      "rank": 68,
+      "score": 61.84195654293298,
+      "stars": 128901,
+      "forks": 44965,
       "pillarPoints": {
-        "popularity": 6.481171548117154,
-        "activity": 19.890576805693332,
-        "growth": 7.54715661581946,
-        "health": 14.670635232996695,
-        "impact": 12.992464283211053
-      }
-    },
-    {
-      "fullName": "iptv-org/iptv",
-      "rank": 73,
-      "score": 61.571449384285344,
-      "stars": 146055,
-      "forks": 8730,
-      "pillarPoints": {
-        "popularity": 11.000000000000002,
-        "activity": 14.02828170620448,
-        "growth": 12.682769828639518,
-        "health": 14.650708878888183,
-        "impact": 9.209688970553161
-      }
-    },
-    {
-      "fullName": "opencv/opencv",
-      "rank": 74,
-      "score": 61.53780856778721,
-      "stars": 91884,
-      "forks": 57155,
-      "pillarPoints": {
-        "popularity": 12.506276150627615,
-        "activity": 17.95640965681208,
-        "growth": 7.066421608779801,
-        "health": 13.183094457007046,
-        "impact": 10.82560669456067
-      }
-    },
-    {
-      "fullName": "ant-design/ant-design",
-      "rank": 75,
-      "score": 61.47279233356387,
-      "stars": 100511,
-      "forks": 54600,
-      "pillarPoints": {
-        "popularity": 11.690376569037658,
-        "activity": 16.18934915537171,
-        "growth": 5.421131199556442,
-        "health": 15.172019091606433,
-        "impact": 12.99991631799163
-      }
-    },
-    {
-      "fullName": "mui/material-ui",
-      "rank": 76,
-      "score": 61.450377049233516,
-      "stars": 99462,
-      "forks": 32450,
-      "pillarPoints": {
-        "popularity": 12.543933054393305,
-        "activity": 16.455108147896055,
-        "growth": 5.4936837351447,
-        "health": 15.406773284124975,
-        "impact": 11.55087882767448
-      }
-    },
-    {
-      "fullName": "storybookjs/storybook",
-      "rank": 77,
-      "score": 61.41741789674069,
-      "stars": 91916,
-      "forks": 10600,
-      "pillarPoints": {
-        "popularity": 8.313807531380755,
-        "activity": 19.79000337898154,
-        "growth": 6.745057858427274,
-        "health": 15.291447546572744,
-        "impact": 11.277101581378378
-      }
-    },
-    {
-      "fullName": "public-apis/public-apis",
-      "rank": 78,
-      "score": 61.35820780241385,
-      "stars": 503480,
-      "forks": 56944,
-      "pillarPoints": {
-        "popularity": 18.79497907949791,
-        "activity": 13.246784451216348,
-        "growth": 10.721288574160466,
-        "health": 9.985097588172785,
-        "impact": 8.610058109366342
-      }
-    },
-    {
-      "fullName": "koala73/worldmonitor",
-      "rank": 79,
-      "score": 60.984271805038595,
-      "stars": 91593,
-      "forks": 14249,
-      "pillarPoints": {
-        "popularity": 6.43305439330544,
-        "activity": 20.705870202538108,
-        "growth": 9.30775771046186,
-        "health": 12.153449143275836,
-        "impact": 12.384140355457356
+        "popularity": 15.761506276150627,
+        "activity": 16.804410280977503,
+        "growth": 1.382683863645176,
+        "health": 14.726356705559615,
+        "impact": 13.166999416600053
       }
     },
     {
       "fullName": "microsoft/playwright",
-      "rank": 80,
-      "score": 60.90725599050043,
-      "stars": 102018,
-      "forks": 7105,
+      "rank": 69,
+      "score": 61.696938408464774,
+      "stars": 102522,
+      "forks": 7185,
       "pillarPoints": {
-        "popularity": 7.753138075313809,
-        "activity": 17.85316933228965,
-        "growth": 9.251187552888698,
-        "health": 15.316186216604677,
-        "impact": 10.733574813403589
+        "popularity": 7.6861924686192475,
+        "activity": 18.0121876987919,
+        "growth": 9.39450832332499,
+        "health": 15.810459965936277,
+        "impact": 10.793589951792365
       }
     },
     {
-      "fullName": "browser-use/browser-use",
-      "rank": 81,
-      "score": 60.766208623089,
-      "stars": 122973,
-      "forks": 13780,
+      "fullName": "public-apis/public-apis",
+      "rank": 70,
+      "score": 61.67810292434163,
+      "stars": 504857,
+      "forks": 57331,
       "pillarPoints": {
-        "popularity": 9.376569037656903,
-        "activity": 16.36120650602246,
-        "growth": 11.214672882351312,
-        "health": 12.56017070313023,
-        "impact": 11.253589493928098
+        "popularity": 18.8326359832636,
+        "activity": 13.475155880023726,
+        "growth": 11.287817703078954,
+        "health": 9.49850952487984,
+        "impact": 8.58398383309552
       }
     },
     {
-      "fullName": "codecrafters-io/build-your-own-x",
-      "rank": 82,
-      "score": 60.570838744274006,
-      "stars": 567923,
-      "forks": 53048,
+      "fullName": "anthropics/claude-code",
+      "rank": 71,
+      "score": 61.356693063511756,
+      "stars": 159292,
+      "forks": 25178,
       "pillarPoints": {
-        "popularity": 16.841004184100417,
-        "activity": 7.4447049428447345,
-        "growth": 15.35767607118847,
-        "health": 13.848353901341323,
-        "impact": 7.079099644799068
-      }
-    },
-    {
-      "fullName": "google-gemini/gemini-cli",
-      "rank": 83,
-      "score": 60.50810871162294,
-      "stars": 109744,
-      "forks": 15107,
-      "pillarPoints": {
-        "popularity": 9.90376569037657,
-        "activity": 15.003798265618393,
-        "growth": 5.926933325663762,
-        "health": 16.303905579726827,
-        "impact": 13.369705850237388
-      }
-    },
-    {
-      "fullName": "harry0703/MoneyPrinterTurbo",
-      "rank": 84,
-      "score": 60.05674085746558,
-      "stars": 148228,
-      "forks": 23950,
-      "pillarPoints": {
-        "popularity": 11.744769874476987,
-        "activity": 13.886200192952183,
-        "growth": 9.870493676741138,
-        "health": 16.128934155149707,
-        "impact": 8.42634295814556
+        "popularity": 11.200836820083682,
+        "activity": 16.273177819450986,
+        "growth": 11.740081288040773,
+        "health": 10.438024086384514,
+        "impact": 11.704573049551799
       }
     },
     {
       "fullName": "tt-a1i/archify",
-      "rank": 85,
-      "score": 59.95198442015486,
-      "stars": 105210,
-      "forks": 7214,
+      "rank": 72,
+      "score": 61.32736995119122,
+      "stars": 110344,
+      "forks": 7614,
       "pillarPoints": {
-        "popularity": 5.359832635983263,
-        "activity": 18.489223807832126,
-        "growth": 15.63885522478429,
-        "health": 10.693118057237893,
-        "impact": 9.770954694317282
+        "popularity": 5.7092050209205025,
+        "activity": 18.515713476938032,
+        "growth": 16.73316040208147,
+        "health": 10.528176753992316,
+        "impact": 9.841114297258903
       }
     },
     {
-      "fullName": "bytedance/deer-flow",
-      "rank": 86,
-      "score": 59.90700830196961,
-      "stars": 86226,
-      "forks": 12200,
+      "fullName": "nilbuild/developer-roadmap",
+      "rank": 73,
+      "score": 61.32385091464884,
+      "stars": 373836,
+      "forks": 45508,
       "pillarPoints": {
-        "popularity": 6.355648535564855,
-        "activity": 18.67384636693516,
-        "growth": 6.640638817621215,
-        "health": 17.42359566035697,
-        "impact": 10.813278921491413
+        "popularity": 18.309623430962343,
+        "activity": 11.387775809725849,
+        "growth": 8.710567456277829,
+        "health": 14.504903765690377,
+        "impact": 8.410980451992438
       }
     },
     {
-      "fullName": "oven-sh/bun",
-      "rank": 87,
-      "score": 58.80034405920444,
-      "stars": 97359,
-      "forks": 5243,
+      "fullName": "mui/material-ui",
+      "rank": 74,
+      "score": 61.2844776841365,
+      "stars": 99486,
+      "forks": 32434,
       "pillarPoints": {
-        "popularity": 7.029288702928869,
-        "activity": 18.940086226500526,
-        "growth": 8.754268332365115,
-        "health": 12.973316151161942,
-        "impact": 11.103384646247996
-      }
-    },
-    {
-      "fullName": "headroomlabs-ai/headroom",
-      "rank": 88,
-      "score": 58.763344650556476,
-      "stars": 81676,
-      "forks": 6450,
-      "pillarPoints": {
-        "popularity": 3.807531380753139,
-        "activity": 17.597528055728098,
-        "growth": 8.235552758092874,
-        "health": 17.400169480855215,
-        "impact": 11.72256297512715
-      }
-    },
-    {
-      "fullName": "bilawalsidhu/gods-eye-view",
-      "rank": 89,
-      "score": 58.6564559284773,
-      "stars": 68432,
-      "forks": 13626,
-      "pillarPoints": {
-        "popularity": 4.832635983263598,
-        "activity": 19.353785946999164,
-        "growth": 12.493586495488698,
-        "health": 11.85373547879322,
-        "impact": 10.122712023932621
-      }
-    },
-    {
-      "fullName": "microsoft/TypeScript",
-      "rank": 90,
-      "score": 58.38726954973862,
-      "stars": 112019,
-      "forks": 14537,
-      "pillarPoints": {
-        "popularity": 11.585774058577405,
-        "activity": 17.04608697983855,
-        "growth": 6.141772496921831,
-        "health": 13.31098857499641,
-        "impact": 10.302647439404424
-      }
-    },
-    {
-      "fullName": "nexu-io/open-design",
-      "rank": 91,
-      "score": 58.366215747127754,
-      "stars": 111419,
-      "forks": 12553,
-      "pillarPoints": {
-        "popularity": 8.564853556485359,
-        "activity": 14.90767883398149,
-        "growth": 7.63772542148595,
-        "health": 15.015901040361863,
-        "impact": 12.24005689481309
-      }
-    },
-    {
-      "fullName": "garrytan/gstack",
-      "rank": 92,
-      "score": 58.11210026319018,
-      "stars": 142811,
-      "forks": 21260,
-      "pillarPoints": {
-        "popularity": 9.89539748953975,
-        "activity": 19.65404651108671,
-        "growth": 5.836004770818544,
-        "health": 11.338579526805939,
-        "impact": 11.388071964939234
+        "popularity": 12.410041841004185,
+        "activity": 16.212041337458054,
+        "growth": 5.752996919264572,
+        "health": 15.346686907074393,
+        "impact": 11.562710679335297
       }
     },
     {
       "fullName": "Ebony-Vinyl/dsh-our-free-model",
-      "rank": 93,
-      "score": 57.83226852269018,
-      "stars": 95629,
-      "forks": 2735,
+      "rank": 75,
+      "score": 61.13582034804707,
+      "stars": 98335,
+      "forks": 2843,
       "pillarPoints": {
-        "popularity": 3.02928870292887,
-        "activity": 16.880299816603696,
-        "growth": 14.780562494995378,
-        "health": 13.717673697525672,
-        "impact": 9.424443810636566
+        "popularity": 3.3389121338912133,
+        "activity": 18.18323187972397,
+        "growth": 17.318990928146317,
+        "health": 12.591598824532015,
+        "impact": 9.703086581753558
       }
     },
     {
-      "fullName": "scikit-learn/scikit-learn",
-      "rank": 94,
-      "score": 57.614419182450476,
-      "stars": 68521,
-      "forks": 27772,
+      "fullName": "electron/electron",
+      "rank": 76,
+      "score": 61.07957891942914,
+      "stars": 124348,
+      "forks": 17972,
       "pillarPoints": {
-        "popularity": 9.784518828451883,
-        "activity": 14.985412960808006,
-        "growth": 8.168065850792454,
-        "health": 13.941191416875123,
-        "impact": 10.735230125523012
+        "popularity": 13.092050209205022,
+        "activity": 16.89590256655898,
+        "growth": 4.175332551581606,
+        "health": 15.824297790854613,
+        "impact": 11.091995801228917
       }
     },
     {
       "fullName": "langflow-ai/langflow",
-      "rank": 95,
-      "score": 57.600218779824075,
-      "stars": 157143,
-      "forks": 10506,
+      "rank": 77,
+      "score": 60.981675142714366,
+      "stars": 157282,
+      "forks": 10522,
       "pillarPoints": {
-        "popularity": 10.129707112970712,
-        "activity": 16.67197372068249,
-        "growth": 5.260055950177493,
-        "health": 13.525066406211433,
-        "impact": 12.013415589781946
+        "popularity": 10.069037656903767,
+        "activity": 17.367814692321314,
+        "growth": 6.810678296230606,
+        "health": 14.713643635309834,
+        "impact": 12.020500861948843
       }
     },
     {
-      "fullName": "Stirling-Tools/Stirling-PDF",
-      "rank": 96,
-      "score": 57.35168100799521,
-      "stars": 98330,
-      "forks": 9361,
+      "fullName": "bitcoin/bitcoin",
+      "rank": 78,
+      "score": 60.65679953114234,
+      "stars": 92432,
+      "forks": 39726,
       "pillarPoints": {
-        "popularity": 6.2154811715481175,
-        "activity": 17.051809720178635,
-        "growth": 10.37105235414623,
-        "health": 13.02471901736938,
-        "impact": 10.688618744752851
+        "popularity": 12.142259414225942,
+        "activity": 16.39178798385901,
+        "growth": 7.917841950822291,
+        "health": 13.584910182235099,
+        "impact": 10.620000000000001
       }
     },
     {
-      "fullName": "tw93/Mole",
-      "rank": 97,
-      "score": 57.33856189774654,
-      "stars": 77502,
-      "forks": 2824,
+      "fullName": "storybookjs/storybook",
+      "rank": 79,
+      "score": 60.648203317093504,
+      "stars": 91948,
+      "forks": 10577,
       "pillarPoints": {
-        "popularity": 2.1924686192468625,
-        "activity": 18.408278556631576,
-        "growth": 11.583121769908463,
-        "health": 15.786788711399616,
-        "impact": 9.367904240560021
+        "popularity": 8.182008368200838,
+        "activity": 19.889516982656755,
+        "growth": 5.898105343260298,
+        "health": 15.410339273691237,
+        "impact": 11.268233349284378
       }
     },
     {
-      "fullName": "spring-projects/spring-boot",
-      "rank": 98,
-      "score": 56.995072652932116,
-      "stars": 81998,
-      "forks": 42587,
+      "fullName": "firecrawl/firecrawl",
+      "rank": 80,
+      "score": 60.23596960788801,
+      "stars": 220430,
+      "forks": 11621,
       "pillarPoints": {
-        "popularity": 11.225941422594143,
-        "activity": 17.551379957836467,
-        "growth": 5.02458394925169,
-        "health": 13.409150586848146,
-        "impact": 9.784016736401673
+        "popularity": 11.054393305439332,
+        "activity": 14.231808604712736,
+        "growth": 11.918841636311406,
+        "health": 12.733269020991777,
+        "impact": 10.297657040432764
+      }
+    },
+    {
+      "fullName": "infiniflow/ragflow",
+      "rank": 81,
+      "score": 60.23210447540079,
+      "stars": 95545,
+      "forks": 11607,
+      "pillarPoints": {
+        "popularity": 7.460251046025104,
+        "activity": 16.472190853621534,
+        "growth": 8.21288245800498,
+        "health": 16.63729782819296,
+        "impact": 11.449482289556217
+      }
+    },
+    {
+      "fullName": "HKUDS/DeepTutor",
+      "rank": 82,
+      "score": 60.1265624883433,
+      "stars": 67453,
+      "forks": 8136,
+      "pillarPoints": {
+        "popularity": 3.2970711297071134,
+        "activity": 19.62629418837844,
+        "growth": 12.811851718334818,
+        "health": 13.137126698520984,
+        "impact": 11.25421875340195
+      }
+    },
+    {
+      "fullName": "2dust/v2rayN",
+      "rank": 83,
+      "score": 60.00852447058577,
+      "stars": 122818,
+      "forks": 16507,
+      "pillarPoints": {
+        "popularity": 10.00418410041841,
+        "activity": 15.64763798548836,
+        "growth": 9.345417657001692,
+        "health": 15.356028769257076,
+        "impact": 9.655255958420225
+      }
+    },
+    {
+      "fullName": "angular/angular",
+      "rank": 84,
+      "score": 59.935681760906746,
+      "stars": 101556,
+      "forks": 27894,
+      "pillarPoints": {
+        "popularity": 12.89121338912134,
+        "activity": 17.41909402609606,
+        "growth": 2.8458845619190023,
+        "health": 15.76197686882728,
+        "impact": 11.017512914943065
+      }
+    },
+    {
+      "fullName": "bytedance/deer-flow",
+      "rank": 85,
+      "score": 59.67671471334451,
+      "stars": 86460,
+      "forks": 12247,
+      "pillarPoints": {
+        "popularity": 6.280334728033473,
+        "activity": 18.496168258788945,
+        "growth": 7.378002262718397,
+        "health": 16.688192117644153,
+        "impact": 10.834017346159541
+      }
+    },
+    {
+      "fullName": "google-gemini/gemini-cli",
+      "rank": 86,
+      "score": 59.650768748637844,
+      "stars": 109974,
+      "forks": 15162,
+      "pillarPoints": {
+        "popularity": 9.765690376569038,
+        "activity": 14.511207474885502,
+        "growth": 5.616034580640691,
+        "health": 16.44233468218902,
+        "impact": 13.315501634353591
       }
     },
     {
       "fullName": "jaywcjlove/awesome-mac",
-      "rank": 99,
-      "score": 56.83102709601689,
-      "stars": 120422,
-      "forks": 11066,
+      "rank": 87,
+      "score": 59.49346904270306,
+      "stars": 120976,
+      "forks": 11322,
       "pillarPoints": {
-        "popularity": 10.790794979079498,
-        "activity": 15.053273445094433,
-        "growth": 11.45335914299181,
-        "health": 12.573359577908755,
-        "impact": 6.960239950942395
+        "popularity": 10.78661087866109,
+        "activity": 17.547075909930367,
+        "growth": 11.425260323686762,
+        "health": 12.750778725506848,
+        "impact": 6.9837432049179915
       }
     },
     {
-      "fullName": "Shubhamsaboo/awesome-llm-apps",
-      "rank": 100,
-      "score": 56.71324146921202,
-      "stars": 147150,
-      "forks": 21736,
+      "fullName": "harry0703/MoneyPrinterTurbo",
+      "rank": 88,
+      "score": 59.35816068554067,
+      "stars": 149196,
+      "forks": 24107,
       "pillarPoints": {
-        "popularity": 11.589958158995815,
-        "activity": 11.051043454816135,
-        "growth": 13.785611418471227,
-        "health": 13.333440549067854,
-        "impact": 6.95318788786099
+        "popularity": 11.769874476987448,
+        "activity": 13.661543960041278,
+        "growth": 9.436155760832097,
+        "health": 16.11392192848777,
+        "impact": 8.376664559192081
       }
     },
     {
-      "fullName": "addyosmani/agent-skills",
-      "rank": 101,
-      "score": 56.67938202253943,
-      "stars": 123255,
-      "forks": 12818,
+      "fullName": "codecrafters-io/build-your-own-x",
+      "rank": 89,
+      "score": 59.34416105378119,
+      "stars": 569220,
+      "forks": 53117,
       "pillarPoints": {
-        "popularity": 8.44979079497908,
-        "activity": 13.569965834345696,
-        "growth": 11.136136577589841,
-        "health": 14.780422120544765,
-        "impact": 8.743066695080055
+        "popularity": 16.82426778242678,
+        "activity": 6.864827965323629,
+        "growth": 15.037730653474984,
+        "health": 13.650359068702448,
+        "impact": 6.96697558385335
       }
     },
     {
-      "fullName": "tauri-apps/tauri",
-      "rank": 102,
-      "score": 56.61680565995393,
-      "stars": 113626,
-      "forks": 4270,
+      "fullName": "sveltejs/svelte",
+      "rank": 90,
+      "score": 59.193157297243566,
+      "stars": 90170,
+      "forks": 5856,
       "pillarPoints": {
-        "popularity": 7.784518828451885,
-        "activity": 16.25109716289246,
-        "growth": 8.854681787258572,
-        "health": 15.435768641179184,
-        "impact": 8.29073924017184
+        "popularity": 6.401673640167364,
+        "activity": 17.659475577009427,
+        "growth": 8.912584253332424,
+        "health": 16.21258020313726,
+        "impact": 10.006843623597083
       }
     },
     {
-      "fullName": "neovim/neovim",
-      "rank": 103,
-      "score": 56.46458952422244,
-      "stars": 104351,
-      "forks": 7356,
+      "fullName": "iptv-org/iptv",
+      "rank": 91,
+      "score": 58.9131633709571,
+      "stars": 146793,
+      "forks": 8755,
       "pillarPoints": {
-        "popularity": 8.79497907949791,
-        "activity": 17.47799971539526,
-        "growth": 7.966803909098003,
-        "health": 12.707467463187614,
-        "impact": 9.517339357043651
+        "popularity": 10.95397489539749,
+        "activity": 13.657564582842472,
+        "growth": 10.667082951295754,
+        "health": 14.465705694041612,
+        "impact": 9.168835247379773
       }
     },
     {
-      "fullName": "mermaid-js/mermaid",
-      "rank": 104,
-      "score": 56.39104170238548,
-      "stars": 91371,
-      "forks": 9591,
+      "fullName": "microsoft/TypeScript",
+      "rank": 92,
+      "score": 58.37704353360047,
+      "stars": 112052,
+      "forks": 14367,
       "pillarPoints": {
-        "popularity": 6.7656903765690375,
-        "activity": 19.13445441489329,
-        "growth": 7.805259007762184,
-        "health": 13.733469082395342,
-        "impact": 8.952168820765623
-      }
-    },
-    {
-      "fullName": "shadcn-ui/ui",
-      "rank": 105,
-      "score": 56.260533777809435,
-      "stars": 130166,
-      "forks": 11521,
-      "pillarPoints": {
-        "popularity": 9.803347280334728,
-        "activity": 15.15455184182229,
-        "growth": 9.093941227209845,
-        "health": 11.412341524529982,
-        "impact": 10.796351903912589
-      }
-    },
-    {
-      "fullName": "ruvnet/RuView",
-      "rank": 106,
-      "score": 56.21005542726054,
-      "stars": 106417,
-      "forks": 13874,
-      "pillarPoints": {
-        "popularity": 7.782426778242679,
-        "activity": 14.045393090681463,
-        "growth": 10.634173730236734,
-        "health": 13.586704429875116,
-        "impact": 10.161357398224549
-      }
-    },
-    {
-      "fullName": "code-yeongyu/oh-my-openagent",
-      "rank": 107,
-      "score": 56.01054045596734,
-      "stars": 71354,
-      "forks": 5907,
-      "pillarPoints": {
-        "popularity": 2.9205020920502096,
-        "activity": 21.411182232084304,
-        "growth": 7.858918500644683,
-        "health": 11.216496451768371,
-        "impact": 12.603441179419766
-      }
-    },
-    {
-      "fullName": "Alishahryar1/free-claude-code",
-      "rank": 108,
-      "score": 55.843708914029996,
-      "stars": 77987,
-      "forks": 12171,
-      "pillarPoints": {
-        "popularity": 3.7719665271966534,
-        "activity": 15.037344175595734,
-        "growth": 15.591894155706761,
-        "health": 10.460902616593458,
-        "impact": 10.981601438937387
-      }
-    },
-    {
-      "fullName": "fastapi/fastapi",
-      "rank": 109,
-      "score": 55.76756939403357,
-      "stars": 105328,
-      "forks": 10405,
-      "pillarPoints": {
-        "popularity": 8.89121338912134,
-        "activity": 15.134205228584847,
-        "growth": 6.476661490060143,
-        "health": 14.416986931082054,
-        "impact": 10.84850235518519
-      }
-    },
-    {
-      "fullName": "sherlock-project/sherlock",
-      "rank": 110,
-      "score": 55.708562857900795,
-      "stars": 121848,
-      "forks": 13793,
-      "pillarPoints": {
-        "popularity": 10.238493723849373,
-        "activity": 10.47788193198911,
-        "growth": 17.713070788648615,
-        "health": 10.065426765374259,
-        "impact": 7.2136896480394395
-      }
-    },
-    {
-      "fullName": "ai-job-search-dev/ai-job-search",
-      "rank": 111,
-      "score": 55.65508942664792,
-      "stars": 74943,
-      "forks": 23806,
-      "pillarPoints": {
-        "popularity": 4.740585774058578,
-        "activity": 14.274304365509563,
-        "growth": 9.7119057661197,
-        "health": 16.225614460606423,
-        "impact": 10.70267906035365
-      }
-    },
-    {
-      "fullName": "ultraworkers/claw-code",
-      "rank": 112,
-      "score": 55.249803359114935,
-      "stars": 194637,
-      "forks": 106827,
-      "pillarPoints": {
-        "popularity": 14.393305439330545,
-        "activity": 12.581653552515073,
-        "growth": 1.2316074431993067,
-        "health": 16.187504706496796,
-        "impact": 10.855732217573223
-      }
-    },
-    {
-      "fullName": "redis/redis",
-      "rank": 113,
-      "score": 55.21942253535568,
-      "stars": 78026,
-      "forks": 24995,
-      "pillarPoints": {
-        "popularity": 9.271966527196653,
-        "activity": 14.322943575071648,
-        "growth": 6.784567800481378,
-        "health": 14.642101930886692,
-        "impact": 10.197842701719317
-      }
-    },
-    {
-      "fullName": "ripienaar/free-for-dev",
-      "rank": 114,
-      "score": 55.05847719582445,
-      "stars": 145032,
-      "forks": 15723,
-      "pillarPoints": {
-        "popularity": 13.573221757322179,
-        "activity": 11.504417061037875,
-        "growth": 10.322691009381035,
-        "health": 13.923336122733613,
-        "impact": 5.734811245349749
-      }
-    },
-    {
-      "fullName": "louislam/uptime-kuma",
-      "rank": 115,
-      "score": 55.04732119342903,
-      "stars": 95304,
-      "forks": 8928,
-      "pillarPoints": {
-        "popularity": 7.125523012552303,
-        "activity": 15.565338848270677,
-        "growth": 7.996476602847431,
-        "health": 15.434375522063501,
-        "impact": 8.92560720769512
-      }
-    },
-    {
-      "fullName": "rtk-ai/rtk",
-      "rank": 116,
-      "score": 54.81029003483478,
-      "stars": 89038,
-      "forks": 5759,
-      "pillarPoints": {
-        "popularity": 3.7154811715481175,
-        "activity": 16.783712229322006,
-        "growth": 9.594260921306429,
-        "health": 13.054987293089168,
-        "impact": 11.661848419569061
+        "popularity": 11.447698744769873,
+        "activity": 16.625453421063423,
+        "growth": 6.253753581505707,
+        "health": 13.71576015196825,
+        "impact": 10.334377634293222
       }
     },
     {
       "fullName": "ruvnet/ruflo",
-      "rank": 117,
-      "score": 54.67208402970838,
-      "stars": 83085,
-      "forks": 9798,
+      "rank": 93,
+      "score": 58.150137279057574,
+      "stars": 84344,
+      "forks": 9922,
       "pillarPoints": {
-        "popularity": 3.96652719665272,
-        "activity": 18.54890555007791,
-        "growth": 6.143548794782023,
-        "health": 14.437719598061788,
-        "impact": 11.575382890133938
+        "popularity": 3.972803347280335,
+        "activity": 17.85946554808918,
+        "growth": 9.58946823281342,
+        "health": 15.153599912202722,
+        "impact": 11.574800238671914
       }
     },
     {
-      "fullName": "puppeteer/puppeteer",
-      "rank": 118,
-      "score": 54.32148767457117,
-      "stars": 95942,
-      "forks": 9611,
+      "fullName": "oven-sh/bun",
+      "rank": 94,
+      "score": 57.834450856372804,
+      "stars": 97300,
+      "forks": 5226,
       "pillarPoints": {
-        "popularity": 7.803347280334727,
-        "activity": 15.698187182822082,
-        "growth": 5.39717745985973,
-        "health": 15.889799508672892,
-        "impact": 9.532976242881748
+        "popularity": 6.815899581589958,
+        "activity": 19.276920636667384,
+        "growth": 7.027152838935703,
+        "health": 13.604584624896706,
+        "impact": 11.10989317428305
+      }
+    },
+    {
+      "fullName": "Shubhamsaboo/awesome-llm-apps",
+      "rank": 95,
+      "score": 57.639460765514436,
+      "stars": 148100,
+      "forks": 21873,
+      "pillarPoints": {
+        "popularity": 11.615062761506277,
+        "activity": 11.80182466462897,
+        "growth": 15.093308064752788,
+        "health": 12.198833300866726,
+        "impact": 6.9304319737596725
+      }
+    },
+    {
+      "fullName": "scikit-learn/scikit-learn",
+      "rank": 96,
+      "score": 57.46512438978225,
+      "stars": 68513,
+      "forks": 27797,
+      "pillarPoints": {
+        "popularity": 9.717573221757323,
+        "activity": 16.009606067611703,
+        "growth": 6.919955819891668,
+        "health": 14.106859573408585,
+        "impact": 10.711129707112969
+      }
+    },
+    {
+      "fullName": "bilawalsidhu/gods-eye-view",
+      "rank": 97,
+      "score": 57.24366922739651,
+      "stars": 69345,
+      "forks": 13819,
+      "pillarPoints": {
+        "popularity": 4.828451882845189,
+        "activity": 19.051994935795204,
+        "growth": 12.361973264534438,
+        "health": 10.978294134840711,
+        "impact": 10.022955009380965
+      }
+    },
+    {
+      "fullName": "tw93/Mole",
+      "rank": 98,
+      "score": 57.09032801844975,
+      "stars": 78142,
+      "forks": 2849,
+      "pillarPoints": {
+        "popularity": 2.259414225941423,
+        "activity": 18.617192271063793,
+        "growth": 11.034808750469036,
+        "health": 15.832694755366328,
+        "impact": 9.346218015609175
+      }
+    },
+    {
+      "fullName": "mermaid-js/mermaid",
+      "rank": 99,
+      "score": 57.08129885841397,
+      "stars": 91451,
+      "forks": 9606,
+      "pillarPoints": {
+        "popularity": 6.748953974895398,
+        "activity": 19.17258915014214,
+        "growth": 7.92963871382504,
+        "health": 14.149394899756022,
+        "impact": 9.080722119795364
       }
     },
     {
       "fullName": "microsoft/generative-ai-for-beginners",
-      "rank": 119,
-      "score": 54.32097958800126,
-      "stars": 125024,
-      "forks": 67587,
+      "rank": 100,
+      "score": 56.752600834012405,
+      "stars": 125416,
+      "forks": 67803,
       "pillarPoints": {
-        "popularity": 12.426778242677823,
-        "activity": 10.425882061749316,
-        "growth": 9.759931509729496,
-        "health": 12.643617899367635,
-        "impact": 9.064769874476987
+        "popularity": 12.338912133891217,
+        "activity": 11.15224291631769,
+        "growth": 11.780308685108775,
+        "health": 12.46230864681188,
+        "impact": 9.018828451882847
       }
     },
     {
-      "fullName": "NationalSecurityAgency/ghidra",
-      "rank": 120,
-      "score": 53.87803361247859,
-      "stars": 102408,
-      "forks": 11687,
+      "fullName": "code-yeongyu/oh-my-openagent",
+      "rank": 101,
+      "score": 56.74957389924671,
+      "stars": 71525,
+      "forks": 5870,
       "pillarPoints": {
-        "popularity": 8.94560669456067,
-        "activity": 15.192992007857478,
-        "growth": 9.582995224512162,
-        "health": 11.711498093315193,
-        "impact": 8.444941592233086
+        "popularity": 2.868200836820084,
+        "activity": 21.455350206175194,
+        "growth": 8.082001938486757,
+        "health": 11.75024815346511,
+        "impact": 12.593772764299574
       }
     },
     {
-      "fullName": "python/cpython",
-      "rank": 121,
-      "score": 53.813859477988274,
-      "stars": 78037,
-      "forks": 36524,
+      "fullName": "headroomlabs-ai/headroom",
+      "rank": 102,
+      "score": 56.47653317350564,
+      "stars": 82089,
+      "forks": 6501,
       "pillarPoints": {
-        "popularity": 10.698744769874478,
-        "activity": 16.179687640687927,
-        "growth": 3.731911496701628,
-        "health": 12.82451975482466,
-        "impact": 10.378995815899582
+        "popularity": 3.728033472803347,
+        "activity": 17.203654041881002,
+        "growth": 7.011066508143081,
+        "health": 16.985837929008973,
+        "impact": 11.547941221669243
       }
     },
     {
-      "fullName": "tailwindlabs/tailwindcss",
-      "rank": 122,
-      "score": 53.76476701984453,
-      "stars": 99205,
-      "forks": 6340,
+      "fullName": "debpalash/VoiceStudio",
+      "rank": 103,
+      "score": 56.273009960978584,
+      "stars": 127929,
+      "forks": 14385,
       "pillarPoints": {
-        "popularity": 6.857740585774058,
-        "activity": 14.108511788445163,
-        "growth": 8.562665134320447,
-        "health": 14.070774174933002,
-        "impact": 10.165075336371855
-      }
-    },
-    {
-      "fullName": "golang/go",
-      "rank": 123,
-      "score": 53.590803964025746,
-      "stars": 139537,
-      "forks": 20109,
-      "pillarPoints": {
-        "popularity": 14.418410041841003,
-        "activity": 12.662827040103336,
-        "growth": 6.299346793617912,
-        "health": 14.342736948540766,
-        "impact": 5.867483139922727
-      }
-    },
-    {
-      "fullName": "localsend/localsend",
-      "rank": 124,
-      "score": 53.58349348170835,
-      "stars": 102693,
-      "forks": 5973,
-      "pillarPoints": {
-        "popularity": 6.092050209205022,
-        "activity": 13.55807144463299,
-        "growth": 13.621657168475092,
-        "health": 11.738710417601641,
-        "impact": 8.573004241793603
+        "popularity": 9.148535564853558,
+        "activity": 19.096589325429665,
+        "growth": 2.0515505604599054,
+        "health": 14.23557018646421,
+        "impact": 11.740764323771248
       }
     },
     {
       "fullName": "modelcontextprotocol/servers",
-      "rank": 125,
-      "score": 53.54792917179785,
-      "stars": 92628,
-      "forks": 12051,
+      "rank": 104,
+      "score": 56.165447807798266,
+      "stars": 92871,
+      "forks": 12070,
       "pillarPoints": {
-        "popularity": 8.041841004184104,
-        "activity": 17.10264897110303,
-        "growth": 6.51076686371179,
-        "health": 11.464522183273838,
-        "impact": 10.428150149525084
+        "popularity": 7.937238493723851,
+        "activity": 17.95336614981327,
+        "growth": 8.350752773418957,
+        "health": 11.493529087222631,
+        "impact": 10.430561303619555
       }
     },
     {
-      "fullName": "ansible/ansible",
-      "rank": 126,
-      "score": 53.20446665157664,
-      "stars": 71800,
-      "forks": 24377,
+      "fullName": "Stirling-Tools/Stirling-PDF",
+      "rank": 105,
+      "score": 56.10699262498853,
+      "stars": 98861,
+      "forks": 9271,
       "pillarPoints": {
-        "popularity": 9.782426778242678,
-        "activity": 12.789954573487117,
-        "growth": 5.27918980393691,
-        "health": 14.28761026613405,
-        "impact": 11.065285229775878
+        "popularity": 6.077405857740586,
+        "activity": 16.763891816643213,
+        "growth": 9.738568783030491,
+        "health": 12.792258338482052,
+        "impact": 10.734867829092188
       }
     },
     {
-      "fullName": "astral-sh/uv",
-      "rank": 127,
-      "score": 52.90817633237685,
-      "stars": 93113,
-      "forks": 4007,
+      "fullName": "nexu-io/open-design",
+      "rank": 106,
+      "score": 56.10581880748572,
+      "stars": 112257,
+      "forks": 12606,
       "pillarPoints": {
-        "popularity": 5.129707112970712,
-        "activity": 16.900930150951012,
-        "growth": 5.692622355517965,
-        "health": 14.243776762725044,
-        "impact": 10.941139950212113
+        "popularity": 8.506276150627617,
+        "activity": 14.146757344573166,
+        "growth": 6.7901116078135635,
+        "health": 14.540503111387801,
+        "impact": 12.122170593083572
       }
     },
     {
-      "fullName": "torvalds/linux",
-      "rank": 128,
-      "score": 52.671464496286426,
-      "stars": 257635,
-      "forks": 67188,
+      "fullName": "tauri-apps/tauri",
+      "rank": 107,
+      "score": 55.54328746244015,
+      "stars": 113636,
+      "forks": 4291,
       "pillarPoints": {
-        "popularity": 19.096234309623433,
-        "activity": 10.6066461292652,
-        "growth": 7.367972287218884,
-        "health": 10.753205020920504,
-        "impact": 4.847406749258401
-      }
-    },
-    {
-      "fullName": "denoland/deno",
-      "rank": 129,
-      "score": 52.03884032545884,
-      "stars": 109149,
-      "forks": 6806,
-      "pillarPoints": {
-        "popularity": 9.292887029288705,
-        "activity": 12.081668396284902,
-        "growth": 9.539743482327696,
-        "health": 10.132404570804997,
-        "impact": 10.992136846752535
-      }
-    },
-    {
-      "fullName": "axios/axios",
-      "rank": 130,
-      "score": 51.749547708062764,
-      "stars": 109549,
-      "forks": 12460,
-      "pillarPoints": {
-        "popularity": 9.96234309623431,
-        "activity": 12.81834359492283,
-        "growth": 6.121097686483637,
-        "health": 14.709846301184083,
-        "impact": 8.137917029237904
-      }
-    },
-    {
-      "fullName": "upstash/context7",
-      "rank": 131,
-      "score": 51.74330410327971,
-      "stars": 66042,
-      "forks": 3323,
-      "pillarPoints": {
-        "popularity": 1.4184100418410042,
-        "activity": 16.88421435225307,
-        "growth": 8.839387338351893,
-        "health": 14.662110055129748,
-        "impact": 9.939182315704004
-      }
-    },
-    {
-      "fullName": "gohugoio/hugo",
-      "rank": 132,
-      "score": 51.71565799440581,
-      "stars": 90662,
-      "forks": 8557,
-      "pillarPoints": {
-        "popularity": 7.075313807531382,
-        "activity": 15.198283981504376,
-        "growth": 6.566323677065758,
-        "health": 14.27466880413796,
-        "impact": 8.601067724166334
-      }
-    },
-    {
-      "fullName": "microsoft/terminal",
-      "rank": 133,
-      "score": 51.64988217139797,
-      "stars": 105610,
-      "forks": 9771,
-      "pillarPoints": {
-        "popularity": 8.9163179916318,
-        "activity": 13.000383674976893,
-        "growth": 7.045702022014192,
-        "health": 13.029621537727007,
-        "impact": 9.657856945048074
-      }
-    },
-    {
-      "fullName": "D4Vinci/Scrapling",
-      "rank": 134,
-      "score": 51.556882613241676,
-      "stars": 108422,
-      "forks": 11419,
-      "pillarPoints": {
-        "popularity": 6.397489539748954,
-        "activity": 13.369938476224345,
-        "growth": 10.167698965324526,
-        "health": 13.898318075422681,
-        "impact": 7.723437556521169
-      }
-    },
-    {
-      "fullName": "JuliusBrussee/caveman",
-      "rank": 135,
-      "score": 51.54574100975988,
-      "stars": 125416,
-      "forks": 7363,
-      "pillarPoints": {
-        "popularity": 6.7364016736401675,
-        "activity": 13.490054097845295,
-        "growth": 8.683413187795756,
-        "health": 13.324521467328172,
-        "impact": 9.311350583150489
-      }
-    },
-    {
-      "fullName": "usestrix/strix",
-      "rank": 136,
-      "score": 51.51430321895972,
-      "stars": 79480,
-      "forks": 9267,
-      "pillarPoints": {
-        "popularity": 3.0878661087866104,
-        "activity": 14.205773603879676,
-        "growth": 13.142304470078054,
-        "health": 11.691508356167445,
-        "impact": 9.386850680047926
-      }
-    },
-    {
-      "fullName": "github/gitignore",
-      "rank": 137,
-      "score": 50.95349004049354,
-      "stars": 176716,
-      "forks": 81953,
-      "pillarPoints": {
-        "popularity": 17.1255230125523,
-        "activity": 7.963323817614465,
-        "growth": 6.417701870878216,
-        "health": 11.612045941959018,
-        "impact": 7.83489539748954
-      }
-    },
-    {
-      "fullName": "massgravel/Microsoft-Activation-Scripts",
-      "rank": 138,
-      "score": 50.577091035157004,
-      "stars": 202421,
-      "forks": 19046,
-      "pillarPoints": {
-        "popularity": 11.87866108786611,
-        "activity": 8.064569052287943,
-        "growth": 12.847005873326752,
-        "health": 10.523960288777765,
-        "impact": 7.262894732898431
-      }
-    },
-    {
-      "fullName": "hindsightai/hindsight",
-      "rank": 139,
-      "score": 50.57352575785049,
-      "stars": 65353,
-      "forks": 7480,
-      "pillarPoints": {
-        "popularity": 2.472803347280335,
-        "activity": 18.847303713436283,
-        "growth": 3.8653635425204795,
-        "health": 13.485315600571287,
-        "impact": 11.902739554042109
-      }
-    },
-    {
-      "fullName": "f/prompts.chat",
-      "rank": 140,
-      "score": 50.458983389267374,
-      "stars": 179427,
-      "forks": 22806,
-      "pillarPoints": {
-        "popularity": 14.72384937238494,
-        "activity": 11.42166374553655,
-        "growth": 5.193838540393218,
-        "health": 12.829595647957373,
-        "impact": 6.290036082995304
-      }
-    },
-    {
-      "fullName": "punkpeye/awesome-mcp-servers",
-      "rank": 141,
-      "score": 50.42405725209333,
-      "stars": 98914,
-      "forks": 21948,
-      "pillarPoints": {
-        "popularity": 9.9581589958159,
-        "activity": 13.675338016521508,
-        "growth": 7.304584643046217,
-        "health": 10.879553695955371,
-        "impact": 8.606421900754325
-      }
-    },
-    {
-      "fullName": "excalidraw/excalidraw",
-      "rank": 142,
-      "score": 50.142779866103886,
-      "stars": 137052,
-      "forks": 16524,
-      "pillarPoints": {
-        "popularity": 10.836820083682008,
-        "activity": 10.714734800684825,
-        "growth": 10.13072542975435,
-        "health": 8.884632018821483,
-        "impact": 9.575867533161222
-      }
-    },
-    {
-      "fullName": "rohitg00/ai-engineering-from-scratch",
-      "rank": 143,
-      "score": 49.95045858433998,
-      "stars": 82045,
-      "forks": 14806,
-      "pillarPoints": {
-        "popularity": 4.573221757322176,
-        "activity": 14.43797183833975,
-        "growth": 7.424766543043021,
-        "health": 14.586523930424864,
-        "impact": 8.927974515210169
-      }
-    },
-    {
-      "fullName": "microsoft/markitdown",
-      "rank": 144,
-      "score": 49.88036308174916,
-      "stars": 200234,
-      "forks": 15281,
-      "pillarPoints": {
-        "popularity": 11.460251046025105,
-        "activity": 11.343506928280501,
-        "growth": 10.063849038081699,
-        "health": 7.943031906883004,
-        "impact": 9.069724162478854
-      }
-    },
-    {
-      "fullName": "vinta/awesome-python",
-      "rank": 145,
-      "score": 49.70920003329811,
-      "stars": 338598,
-      "forks": 29196,
-      "pillarPoints": {
-        "popularity": 16.71548117154812,
-        "activity": 9.593076956194883,
-        "growth": 8.064119106089201,
-        "health": 9.604786610878662,
-        "impact": 5.731736188587244
-      }
-    },
-    {
-      "fullName": "PaddlePaddle/PaddleOCR",
-      "rank": 146,
-      "score": 49.48450790617254,
-      "stars": 93945,
-      "forks": 11770,
-      "pillarPoints": {
-        "popularity": 6.711297071129707,
-        "activity": 10.255806154860156,
-        "growth": 13.218744390066412,
-        "health": 9.608985511563601,
-        "impact": 9.689674778552664
-      }
-    },
-    {
-      "fullName": "DietrichGebert/ponytail",
-      "rank": 147,
-      "score": 49.46513293221507,
-      "stars": 206495,
-      "forks": 11930,
-      "pillarPoints": {
-        "popularity": 10.543933054393307,
-        "activity": 8.38849041871537,
-        "growth": 10.37479126183376,
-        "health": 10.514386196791605,
-        "impact": 9.643532000481033
-      }
-    },
-    {
-      "fullName": "nvm-sh/nvm",
-      "rank": 148,
-      "score": 49.43739220936632,
-      "stars": 96393,
-      "forks": 10714,
-      "pillarPoints": {
-        "popularity": 7.953974895397491,
-        "activity": 13.388297875156734,
-        "growth": 9.703471264733109,
-        "health": 12.02719019485195,
-        "impact": 6.364457979227038
-      }
-    },
-    {
-      "fullName": "cathrynlavery/diagram-design",
-      "rank": 149,
-      "score": 49.407504376731445,
-      "stars": 80282,
-      "forks": 5566,
-      "pillarPoints": {
-        "popularity": 2.0753138075313813,
-        "activity": 11.029357522030521,
-        "growth": 14.164738429138493,
-        "health": 14.828926781203982,
-        "impact": 7.309167836827067
-      }
-    },
-    {
-      "fullName": "laravel/laravel",
-      "rank": 150,
-      "score": 49.404953524267654,
-      "stars": 85561,
-      "forks": 25300,
-      "pillarPoints": {
-        "popularity": 10.209205020920503,
-        "activity": 10.062584858437864,
-        "growth": 9.834703689858662,
-        "health": 10.92895048814505,
-        "impact": 8.369509466905576
-      }
-    },
-    {
-      "fullName": "Panniantong/Agent-Reach",
-      "rank": 151,
-      "score": 49.30792600870761,
-      "stars": 118127,
-      "forks": 10685,
-      "pillarPoints": {
-        "popularity": 6.686192468619247,
-        "activity": 12.367677101798057,
-        "growth": 11.649720899070054,
-        "health": 10.185091295957925,
-        "impact": 8.419244243262328
-      }
-    },
-    {
-      "fullName": "hugohe3/ppt-master",
-      "rank": 152,
-      "score": 49.22543733480742,
-      "stars": 83032,
-      "forks": 6441,
-      "pillarPoints": {
-        "popularity": 2.087866108786611,
-        "activity": 12.789469091496036,
-        "growth": 12.482342955193499,
-        "health": 14.294655573764672,
-        "impact": 7.571103605566599
-      }
-    },
-    {
-      "fullName": "OpenMontageInc/OpenMontage",
-      "rank": 153,
-      "score": 49.10750669583127,
-      "stars": 86129,
-      "forks": 11800,
-      "pillarPoints": {
-        "popularity": 4.7887029288702925,
-        "activity": 10.852465359889777,
-        "growth": 14.180063489639224,
-        "health": 10.779763899683035,
-        "impact": 8.506511017748943
-      }
-    },
-    {
-      "fullName": "Genymobile/scrcpy",
-      "rank": 154,
-      "score": 49.065578455635816,
-      "stars": 156803,
-      "forks": 14365,
-      "pillarPoints": {
-        "popularity": 11.305439330543932,
-        "activity": 10.500722354666054,
-        "growth": 14.046209260646908,
-        "health": 6.267535837221859,
-        "impact": 6.945671672557071
+        "popularity": 7.732217573221758,
+        "activity": 16.159108145749517,
+        "growth": 8.080758954067246,
+        "health": 15.315307422988338,
+        "impact": 8.25589536641329
       }
     },
     {
       "fullName": "obra/superpowers",
-      "rank": 155,
-      "score": 48.74690925859702,
-      "stars": 334361,
-      "forks": 29938,
+      "rank": 108,
+      "score": 55.12181923338181,
+      "stars": 337884,
+      "forks": 30177,
       "pillarPoints": {
-        "popularity": 13.552301255230123,
-        "activity": 8.247604866635838,
-        "growth": 9.175741970092954,
-        "health": 8.692081618185986,
-        "impact": 9.079179548452123
+        "popularity": 13.554393305439334,
+        "activity": 11.868158308713005,
+        "growth": 10.70324147259524,
+        "health": 10.079647060181891,
+        "impact": 8.916379086452338
       }
     },
     {
-      "fullName": "Fission-AI/OpenSpec",
-      "rank": 156,
-      "score": 48.6983315997362,
-      "stars": 76613,
-      "forks": 5256,
+      "fullName": "rtk-ai/rtk",
+      "rank": 109,
+      "score": 54.983363042037666,
+      "stars": 89894,
+      "forks": 5824,
       "pillarPoints": {
-        "popularity": 2.322175732217574,
-        "activity": 14.0835802159304,
-        "growth": 9.052352865156369,
-        "health": 13.311709393547652,
-        "impact": 9.928513392884204
+        "popularity": 3.6861924686192475,
+        "activity": 16.626632691376496,
+        "growth": 9.935424194817754,
+        "health": 13.137263536795949,
+        "impact": 11.597850150428219
+      }
+    },
+    {
+      "fullName": "browser-use/browser-use",
+      "rank": 110,
+      "score": 54.8642632606278,
+      "stars": 123480,
+      "forks": 13837,
+      "pillarPoints": {
+        "popularity": 9.326359832635983,
+        "activity": 14.69959564334889,
+        "growth": 6.889254015537391,
+        "health": 12.737629101210885,
+        "impact": 11.211424667894654
+      }
+    },
+    {
+      "fullName": "NationalSecurityAgency/ghidra",
+      "rank": 111,
+      "score": 54.80810559959589,
+      "stars": 103064,
+      "forks": 11817,
+      "pillarPoints": {
+        "popularity": 8.92887029288703,
+        "activity": 14.603454225803747,
+        "growth": 10.970660341517128,
+        "health": 11.85783364930106,
+        "impact": 8.447287090086933
+      }
+    },
+    {
+      "fullName": "Genymobile/scrcpy",
+      "rank": 112,
+      "score": 54.663146959826804,
+      "stars": 157798,
+      "forks": 14512,
+      "pillarPoints": {
+        "popularity": 11.476987447698745,
+        "activity": 13.386654876681364,
+        "growth": 14.482147767678669,
+        "health": 8.46666842391727,
+        "impact": 6.850688443850755
+      }
+    },
+    {
+      "fullName": "shadcn-ui/ui",
+      "rank": 113,
+      "score": 54.41499823874257,
+      "stars": 130607,
+      "forks": 11434,
+      "pillarPoints": {
+        "popularity": 9.736401673640168,
+        "activity": 13.975238998939348,
+        "growth": 8.0222275043283,
+        "health": 11.927876630071191,
+        "impact": 10.753253431763559
+      }
+    },
+    {
+      "fullName": "Alishahryar1/free-claude-code",
+      "rank": 114,
+      "score": 54.40987474033306,
+      "stars": 80022,
+      "forks": 12460,
+      "pillarPoints": {
+        "popularity": 4.054393305439331,
+        "activity": 14.651989447320988,
+        "growth": 14.090165885993652,
+        "health": 10.684757414348821,
+        "impact": 10.92856868723026
+      }
+    },
+    {
+      "fullName": "ripienaar/free-for-dev",
+      "rank": 115,
+      "score": 54.40565737818321,
+      "stars": 145566,
+      "forks": 15814,
+      "pillarPoints": {
+        "popularity": 13.615062761506277,
+        "activity": 11.092921525135264,
+        "growth": 10.022950856068611,
+        "health": 13.933377963737797,
+        "impact": 5.741344271735256
+      }
+    },
+    {
+      "fullName": "spring-projects/spring-boot",
+      "rank": 116,
+      "score": 54.205265450331865,
+      "stars": 81917,
+      "forks": 42404,
+      "pillarPoints": {
+        "popularity": 11.092050209205023,
+        "activity": 16.600448368569793,
+        "growth": 3.2056833088773504,
+        "health": 13.52909193188053,
+        "impact": 9.777991631799164
+      }
+    },
+    {
+      "fullName": "addyosmani/agent-skills",
+      "rank": 117,
+      "score": 53.97980069875109,
+      "stars": 124775,
+      "forks": 13006,
+      "pillarPoints": {
+        "popularity": 8.476987447698747,
+        "activity": 11.541155847582807,
+        "growth": 10.489580990569708,
+        "health": 14.826697074022913,
+        "impact": 8.645379338876923
+      }
+    },
+    {
+      "fullName": "microsoft/terminal",
+      "rank": 118,
+      "score": 53.97316268502583,
+      "stars": 105659,
+      "forks": 9771,
+      "pillarPoints": {
+        "popularity": 8.811715481171548,
+        "activity": 13.750162597881827,
+        "growth": 8.623522223335131,
+        "health": 13.146783402377102,
+        "impact": 9.640978980260213
+      }
+    },
+    {
+      "fullName": "louislam/uptime-kuma",
+      "rank": 119,
+      "score": 53.90384993931307,
+      "stars": 95558,
+      "forks": 8954,
+      "pillarPoints": {
+        "popularity": 7.01255230125523,
+        "activity": 14.8958979288039,
+        "growth": 7.908068701522736,
+        "health": 15.26737352277672,
+        "impact": 8.81995748495448
+      }
+    },
+    {
+      "fullName": "fastapi/fastapi",
+      "rank": 120,
+      "score": 53.6799247990451,
+      "stars": 105394,
+      "forks": 10390,
+      "pillarPoints": {
+        "popularity": 8.828451882845188,
+        "activity": 14.914838263762375,
+        "growth": 4.627059015877898,
+        "health": 14.448986931082056,
+        "impact": 10.860588705477586
+      }
+    },
+    {
+      "fullName": "localsend/localsend",
+      "rank": 121,
+      "score": 53.661384320994955,
+      "stars": 103938,
+      "forks": 6060,
+      "pillarPoints": {
+        "popularity": 6.033472803347281,
+        "activity": 14.079163931953175,
+        "growth": 13.847208909905959,
+        "health": 11.167440332158995,
+        "impact": 8.534098343629543
+      }
+    },
+    {
+      "fullName": "puppeteer/puppeteer",
+      "rank": 122,
+      "score": 53.63059828840539,
+      "stars": 95962,
+      "forks": 9585,
+      "pillarPoints": {
+        "popularity": 7.627615062761506,
+        "activity": 15.273337115184887,
+        "growth": 5.5864997788793325,
+        "health": 15.674028505215515,
+        "impact": 9.469117826364148
+      }
+    },
+    {
+      "fullName": "astral-sh/uv",
+      "rank": 123,
+      "score": 53.181661324801254,
+      "stars": 93236,
+      "forks": 3989,
+      "pillarPoints": {
+        "popularity": 4.94979079497908,
+        "activity": 17.31677031370984,
+        "growth": 6.061602244111686,
+        "health": 13.85164633748377,
+        "impact": 11.001851634516878
+      }
+    },
+    {
+      "fullName": "coreyhaines31/marketingskills",
+      "rank": 124,
+      "score": 53.16785907437944,
+      "stars": 66341,
+      "forks": 9906,
+      "pillarPoints": {
+        "popularity": 2.8619246861924683,
+        "activity": 17.428380688935093,
+        "growth": 6.871454727851116,
+        "health": 15.989630907734021,
+        "impact": 10.016468063666744
+      }
+    },
+    {
+      "fullName": "neovim/neovim",
+      "rank": 125,
+      "score": 52.96782877770601,
+      "stars": 104309,
+      "forks": 7364,
+      "pillarPoints": {
+        "popularity": 8.723849372384938,
+        "activity": 17.358640161440835,
+        "growth": 4.946062474838991,
+        "health": 12.431724775248748,
+        "impact": 9.507551993792502
+      }
+    },
+    {
+      "fullName": "python/cpython",
+      "rank": 126,
+      "score": 52.88674113279423,
+      "stars": 77952,
+      "forks": 36433,
+      "pillarPoints": {
+        "popularity": 10.527196652719667,
+        "activity": 16.107648737188487,
+        "growth": 3.354368202223475,
+        "health": 12.515519172461762,
+        "impact": 10.382008368200838
+      }
+    },
+    {
+      "fullName": "golang/go",
+      "rank": 127,
+      "score": 52.731749397764666,
+      "stars": 139451,
+      "forks": 20017,
+      "pillarPoints": {
+        "popularity": 14.351464435146442,
+        "activity": 12.57889457721451,
+        "growth": 5.834395023745003,
+        "health": 14.09081903253976,
+        "impact": 5.876176329118948
+      }
+    },
+    {
+      "fullName": "D4Vinci/Scrapling",
+      "rank": 128,
+      "score": 52.53736499308614,
+      "stars": 109441,
+      "forks": 11539,
+      "pillarPoints": {
+        "popularity": 6.414225941422594,
+        "activity": 13.225894247927414,
+        "growth": 11.196116861421235,
+        "health": 14.067609388900884,
+        "impact": 7.6335185534140235
+      }
+    },
+    {
+      "fullName": "punkpeye/awesome-mcp-servers",
+      "rank": 129,
+      "score": 52.183128196818025,
+      "stars": 99180,
+      "forks": 22676,
+      "pillarPoints": {
+        "popularity": 9.91213389121339,
+        "activity": 13.476079565950927,
+        "growth": 8.206173708385583,
+        "health": 11.928859135285915,
+        "impact": 8.6598818959822
+      }
+    },
+    {
+      "fullName": "ai-job-search-dev/ai-job-search",
+      "rank": 130,
+      "score": 52.164592748276,
+      "stars": 75985,
+      "forks": 24008,
+      "pillarPoints": {
+        "popularity": 4.744769874476988,
+        "activity": 13.211575681545204,
+        "growth": 8.159513573287507,
+        "health": 15.438110304466054,
+        "impact": 10.61062331450025
+      }
+    },
+    {
+      "fullName": "redis/redis",
+      "rank": 131,
+      "score": 51.96561521482514,
+      "stars": 77963,
+      "forks": 24999,
+      "pillarPoints": {
+        "popularity": 9.205020920502092,
+        "activity": 14.46312544512148,
+        "growth": 3.8293519802031226,
+        "health": 14.19988196978089,
+        "impact": 10.268234899217562
+      }
+    },
+    {
+      "fullName": "hugohe3/ppt-master",
+      "rank": 132,
+      "score": 51.85630098029734,
+      "stars": 84639,
+      "forks": 6550,
+      "pillarPoints": {
+        "popularity": 2.179916317991632,
+        "activity": 13.605982522953832,
+        "growth": 14.196007742439773,
+        "health": 14.331359260731224,
+        "impact": 7.543035136180879
+      }
+    },
+    {
+      "fullName": "torvalds/linux",
+      "rank": 133,
+      "score": 51.54742015636557,
+      "stars": 257945,
+      "forks": 66945,
+      "pillarPoints": {
+        "popularity": 19.096234309623433,
+        "activity": 10.521769426202583,
+        "growth": 6.440597226330673,
+        "health": 10.681707112970711,
+        "impact": 4.807112081238167
+      }
+    },
+    {
+      "fullName": "gohugoio/hugo",
+      "rank": 134,
+      "score": 51.34298453445102,
+      "stars": 90725,
+      "forks": 8531,
+      "pillarPoints": {
+        "popularity": 7.029288702928871,
+        "activity": 14.750188660595,
+        "growth": 7.232250634110576,
+        "health": 13.669460484329118,
+        "impact": 8.661796052487459
+      }
+    },
+    {
+      "fullName": "ansible/ansible",
+      "rank": 135,
+      "score": 51.11216533731874,
+      "stars": 71731,
+      "forks": 24360,
+      "pillarPoints": {
+        "popularity": 9.682008368200837,
+        "activity": 12.393412890146195,
+        "growth": 3.610852805980116,
+        "health": 14.311007021864839,
+        "impact": 11.114884251126757
+      }
+    },
+    {
+      "fullName": "excalidraw/excalidraw",
+      "rank": 136,
+      "score": 50.96526670086981,
+      "stars": 137424,
+      "forks": 16608,
+      "pillarPoints": {
+        "popularity": 10.767782426778243,
+        "activity": 11.037225455882181,
+        "growth": 10.84612758683663,
+        "health": 8.718137270039517,
+        "impact": 9.595993961333242
+      }
+    },
+    {
+      "fullName": "microsoft/markitdown",
+      "rank": 137,
+      "score": 50.912535591440786,
+      "stars": 201918,
+      "forks": 15475,
+      "pillarPoints": {
+        "popularity": 11.472803347280337,
+        "activity": 11.705503513512665,
+        "growth": 11.461351168995495,
+        "health": 7.266717937469131,
+        "impact": 9.006159624183162
+      }
+    },
+    {
+      "fullName": "vinta/awesome-python",
+      "rank": 138,
+      "score": 50.90043390296883,
+      "stars": 340142,
+      "forks": 29233,
+      "pillarPoints": {
+        "popularity": 16.694560669456067,
+        "activity": 8.493724903302208,
+        "growth": 10.319677178450135,
+        "health": 9.727163179916321,
+        "impact": 5.665307971844101
       }
     },
     {
       "fullName": "Snailclimb/JavaGuide",
-      "rank": 157,
-      "score": 48.646463496172515,
-      "stars": 159813,
-      "forks": 46075,
+      "rank": 139,
+      "score": 50.83677916217327,
+      "stars": 159882,
+      "forks": 46058,
       "pillarPoints": {
-        "popularity": 15.870292887029292,
-        "activity": 7.720720595307387,
-        "growth": 7.068806489683286,
-        "health": 10.303616490203067,
-        "impact": 7.683027033949484
+        "popularity": 15.803347280334728,
+        "activity": 7.8624908897961,
+        "growth": 8.524485336411987,
+        "health": 11.026094220295738,
+        "impact": 7.620361435334712
+      }
+    },
+    {
+      "fullName": "ruvnet/RuView",
+      "rank": 140,
+      "score": 50.800074058102695,
+      "stars": 107406,
+      "forks": 13987,
+      "pillarPoints": {
+        "popularity": 7.761506276150628,
+        "activity": 12.31662637562605,
+        "growth": 7.26551429698149,
+        "health": 13.464464600763511,
+        "impact": 9.991962508581016
+      }
+    },
+    {
+      "fullName": "denoland/deno",
+      "rank": 141,
+      "score": 50.684511897595875,
+      "stars": 109125,
+      "forks": 6663,
+      "pillarPoints": {
+        "popularity": 9.171548117154812,
+        "activity": 12.058589918315676,
+        "growth": 8.163243611389284,
+        "health": 10.295526368581072,
+        "impact": 10.995603882155029
+      }
+    },
+    {
+      "fullName": "rohitg00/ai-engineering-from-scratch",
+      "rank": 142,
+      "score": 50.64880703628396,
+      "stars": 83256,
+      "forks": 15004,
+      "pillarPoints": {
+        "popularity": 4.560669456066946,
+        "activity": 14.078637677295166,
+        "growth": 8.889329941723584,
+        "health": 14.381503080240682,
+        "impact": 8.73866688095758
+      }
+    },
+    {
+      "fullName": "cathrynlavery/diagram-design",
+      "rank": 143,
+      "score": 50.60926822350467,
+      "stars": 82128,
+      "forks": 5673,
+      "pillarPoints": {
+        "popularity": 2.163179916317992,
+        "activity": 12.108958607452667,
+        "growth": 14.938771504073275,
+        "health": 13.936636706111202,
+        "impact": 7.461721489549531
+      }
+    },
+    {
+      "fullName": "f/prompts.chat",
+      "rank": 144,
+      "score": 50.351583006660114,
+      "stars": 180043,
+      "forks": 22868,
+      "pillarPoints": {
+        "popularity": 14.686192468619247,
+        "activity": 10.790592897849018,
+        "growth": 5.920855268205714,
+        "health": 12.743637488961559,
+        "impact": 6.210304883024574
+      }
+    },
+    {
+      "fullName": "upstash/context7",
+      "rank": 145,
+      "score": 50.13158716728579,
+      "stars": 66419,
+      "forks": 3376,
+      "pillarPoints": {
+        "popularity": 1.384937238493724,
+        "activity": 16.161689210809378,
+        "growth": 7.836127889686245,
+        "health": 14.824789944968138,
+        "impact": 9.924042883328301
+      }
+    },
+    {
+      "fullName": "sherlock-project/sherlock",
+      "rank": 146,
+      "score": 50.08994403150187,
+      "stars": 122920,
+      "forks": 13938,
+      "pillarPoints": {
+        "popularity": 10.330543933054393,
+        "activity": 9.917568138932342,
+        "growth": 14.008289940923351,
+        "health": 8.705831019704183,
+        "impact": 7.127710998887597
+      }
+    },
+    {
+      "fullName": "usestrix/strix",
+      "rank": 147,
+      "score": 49.93437326650864,
+      "stars": 80465,
+      "forks": 9404,
+      "pillarPoints": {
+        "popularity": 3.0732217573221754,
+        "activity": 13.865913035519577,
+        "growth": 12.782898539717324,
+        "health": 11.001247541326876,
+        "impact": 9.21109239262269
       }
     },
     {
       "fullName": "blader/humanizer",
-      "rank": 158,
-      "score": 48.195074161664124,
-      "stars": 77988,
-      "forks": 6158,
+      "rank": 148,
+      "score": 49.90771153363825,
+      "stars": 80750,
+      "forks": 6414,
       "pillarPoints": {
-        "popularity": 1.9205020920502094,
-        "activity": 9.25618989511042,
-        "growth": 18.197384944764806,
-        "health": 11.877428786959271,
-        "impact": 6.943568442779418
-      }
-    },
-    {
-      "fullName": "Leonxlnx/taste-skill",
-      "rank": 159,
-      "score": 47.495823163118374,
-      "stars": 126726,
-      "forks": 8608,
-      "pillarPoints": {
-        "popularity": 6.481171548117157,
-        "activity": 10.950147514547766,
-        "growth": 10.33162181343882,
-        "health": 11.933743404833674,
-        "impact": 7.799138882180953
-      }
-    },
-    {
-      "fullName": "microsoft/ai-agents-for-beginners",
-      "rank": 160,
-      "score": 47.45863544429692,
-      "stars": 82364,
-      "forks": 26899,
-      "pillarPoints": {
-        "popularity": 6.822175732217575,
-        "activity": 9.798197404650297,
-        "growth": 8.820505055153456,
-        "health": 13.487963671418374,
-        "impact": 8.529793580857218
-      }
-    },
-    {
-      "fullName": "colbymchenry/codegraph",
-      "rank": 161,
-      "score": 47.42146387614486,
-      "stars": 79745,
-      "forks": 5336,
-      "pillarPoints": {
-        "popularity": 1.7405857740585777,
-        "activity": 16.95556000777783,
-        "growth": 7.58727304824785,
-        "health": 11.267537168571403,
-        "impact": 9.870507877489205
-      }
-    },
-    {
-      "fullName": "krahets/hello-algo",
-      "rank": 162,
-      "score": 47.180367172486385,
-      "stars": 133161,
-      "forks": 15646,
-      "pillarPoints": {
-        "popularity": 10.405857740585773,
-        "activity": 8.507604664669364,
-        "growth": 8.147944331983625,
-        "health": 11.931280080554448,
-        "impact": 8.18768035469317
-      }
-    },
-    {
-      "fullName": "TauricResearch/TradingAgents",
-      "rank": 163,
-      "score": 46.87522283514013,
-      "stars": 125709,
-      "forks": 24053,
-      "pillarPoints": {
-        "popularity": 9.790794979079498,
-        "activity": 9.915072121819676,
-        "growth": 8.413569566725549,
-        "health": 10.376222648781111,
-        "impact": 8.379563518734292
-      }
-    },
-    {
-      "fullName": "Egonex-AI/Understand-Anything",
-      "rank": 164,
-      "score": 46.21396392658363,
-      "stars": 95780,
-      "forks": 8147,
-      "pillarPoints": {
-        "popularity": 4.48744769874477,
-        "activity": 10.039922438293852,
-        "growth": 11.940916010839063,
-        "health": 11.27124092856734,
-        "impact": 8.474436850138611
-      }
-    },
-    {
-      "fullName": "anthropics/skills",
-      "rank": 165,
-      "score": 46.200673657985575,
-      "stars": 205463,
-      "forks": 24077,
-      "pillarPoints": {
-        "popularity": 12.17154811715481,
-        "activity": 7.361338850276315,
-        "growth": 13.281609857731652,
-        "health": 4.907137390992294,
-        "impact": 8.479039441830501
-      }
-    },
-    {
-      "fullName": "awesome-selfhosted/awesome-selfhosted",
-      "rank": 166,
-      "score": 45.978004875726356,
-      "stars": 344083,
-      "forks": 16079,
-      "pillarPoints": {
-        "popularity": 15.933054393305444,
-        "activity": 6.332835331538324,
-        "growth": 10.864445732256748,
-        "health": 7.886192468619246,
-        "impact": 4.961476950006602
-      }
-    },
-    {
-      "fullName": "sindresorhus/awesome",
-      "rank": 167,
-      "score": 45.858481289499096,
-      "stars": 548991,
-      "forks": 38917,
-      "pillarPoints": {
-        "popularity": 17.80753138075314,
-        "activity": 1.7795903181612065,
-        "growth": 12.434950797162003,
-        "health": 7.751925674932779,
-        "impact": 6.084483118489972
-      }
-    },
-    {
-      "fullName": "syncthing/syncthing",
-      "rank": 168,
-      "score": 45.45099267306205,
-      "stars": 91448,
-      "forks": 5656,
-      "pillarPoints": {
-        "popularity": 5.7907949790794975,
-        "activity": 12.14895281636903,
-        "growth": 8.268956577544548,
-        "health": 11.176345314522445,
-        "impact": 8.065942985546533
-      }
-    },
-    {
-      "fullName": "unclecode/crawl4ai",
-      "rank": 169,
-      "score": 45.26036169474986,
-      "stars": 88612,
-      "forks": 9254,
-      "pillarPoints": {
-        "popularity": 4.152719665271968,
-        "activity": 12.039869203011209,
-        "growth": 7.541555827747085,
-        "health": 13.773769398944202,
-        "impact": 7.752447599775392
-      }
-    },
-    {
-      "fullName": "msitarzewski/agency-agents",
-      "rank": 170,
-      "score": 45.20393794187926,
-      "stars": 173509,
-      "forks": 28396,
-      "pillarPoints": {
-        "popularity": 12.72384937238494,
-        "activity": 7.604762830110788,
-        "growth": 7.64001675433822,
-        "health": 8.638454012767582,
-        "impact": 8.596854972277734
-      }
-    },
-    {
-      "fullName": "django/django",
-      "rank": 171,
-      "score": 44.98185068895998,
-      "stars": 91331,
-      "forks": 35031,
-      "pillarPoints": {
-        "popularity": 11.8744769874477,
-        "activity": 9.460214352223963,
-        "growth": 3.3617250903812597,
-        "health": 12.563509572714594,
-        "impact": 7.721924686192468
-      }
-    },
-    {
-      "fullName": "VoltAgent/awesome-design-md",
-      "rank": 172,
-      "score": 44.6305336508176,
-      "stars": 136665,
-      "forks": 14966,
-      "pillarPoints": {
-        "popularity": 8.414225941422595,
-        "activity": 7.520118945422985,
-        "growth": 13.923116275701092,
-        "health": 7.437204332209631,
-        "impact": 7.335868156061297
-      }
-    },
-    {
-      "fullName": "rasbt/LLMs-from-scratch",
-      "rank": 173,
-      "score": 44.62734704709481,
-      "stars": 109678,
-      "forks": 16947,
-      "pillarPoints": {
-        "popularity": 8.700836820083683,
-        "activity": 7.961314485752793,
-        "growth": 9.069874801123072,
-        "health": 11.795245454581158,
-        "impact": 7.1000754855540995
-      }
-    },
-    {
-      "fullName": "ossu/computer-science",
-      "rank": 174,
-      "score": 43.59194079009867,
-      "stars": 212346,
-      "forks": 26353,
-      "pillarPoints": {
-        "popularity": 14.811715481171547,
-        "activity": 4.067621284946334,
-        "growth": 9.373200158231406,
-        "health": 9.62878352861665,
-        "impact": 5.710620337132729
-      }
-    },
-    {
-      "fullName": "jwasham/coding-interview-university",
-      "rank": 175,
-      "score": 43.09548296614838,
-      "stars": 365464,
-      "forks": 85359,
-      "pillarPoints": {
-        "popularity": 17.497907949790793,
-        "activity": 4.907517843423712,
-        "growth": 5.044545592562678,
-        "health": 8.69026961035351,
-        "impact": 6.955241970017687
-      }
-    },
-    {
-      "fullName": "datawhalechina/hello-agents",
-      "rank": 176,
-      "score": 42.93110226822965,
-      "stars": 89190,
-      "forks": 11146,
-      "pillarPoints": {
-        "popularity": 4.430962343096235,
-        "activity": 9.542881867004759,
-        "growth": 12.221869385613884,
-        "health": 8.448832427818788,
-        "impact": 8.286556244695987
-      }
-    },
-    {
-      "fullName": "521xueweihan/HelloGitHub",
-      "rank": 177,
-      "score": 42.60960189431707,
-      "stars": 193625,
-      "forks": 13486,
-      "pillarPoints": {
-        "popularity": 11.560669456066947,
-        "activity": 8.62315304171226,
-        "growth": 8.893074943329005,
-        "health": 6.433621245524591,
-        "impact": 7.0990832076842665
-      }
-    },
-    {
-      "fullName": "practical-tutorials/project-based-learning",
-      "rank": 178,
-      "score": 42.57624345857581,
-      "stars": 291152,
-      "forks": 36916,
-      "pillarPoints": {
-        "popularity": 15.221757322175733,
-        "activity": 6.680240176396686,
-        "growth": 8.837203329800438,
-        "health": 5.6702426955960465,
-        "impact": 6.166799934606905
-      }
-    },
-    {
-      "fullName": "hacksider/Deep-Live-Cam",
-      "rank": 179,
-      "score": 41.916314399731384,
-      "stars": 99346,
-      "forks": 14550,
-      "pillarPoints": {
-        "popularity": 7.066945606694562,
-        "activity": 9.5535402067315,
-        "growth": 6.018836155370845,
-        "health": 12.33736213322258,
-        "impact": 6.939630297711891
+        "popularity": 2.1736401673640167,
+        "activity": 12.060061452947181,
+        "growth": 15.633272598434884,
+        "health": 13.01357944865384,
+        "impact": 7.027157866238326
       }
     },
     {
       "fullName": "TheAlgorithms/Python",
-      "rank": 180,
-      "score": 41.31428516562741,
-      "stars": 226679,
-      "forks": 51369,
+      "rank": 149,
+      "score": 49.79235125321685,
+      "stars": 226811,
+      "forks": 51380,
       "pillarPoints": {
-        "popularity": 17.794979079497907,
-        "activity": 3.8714754159684346,
-        "growth": 2.0658403276880226,
-        "health": 8.65621568658628,
-        "impact": 8.92577465588677
+        "popularity": 17.77824267782427,
+        "activity": 6.140174693130816,
+        "growth": 5.185806947137468,
+        "health": 11.772743466068563,
+        "impact": 8.915383469055733
+      }
+    },
+    {
+      "fullName": "nvm-sh/nvm",
+      "rank": 150,
+      "score": 49.737910010760686,
+      "stars": 96337,
+      "forks": 10700,
+      "pillarPoints": {
+        "popularity": 7.723849372384938,
+        "activity": 13.947026161905388,
+        "growth": 9.02120217015169,
+        "health": 12.636014038047295,
+        "impact": 6.409818268271383
+      }
+    },
+    {
+      "fullName": "Fission-AI/OpenSpec",
+      "rank": 151,
+      "score": 49.39650961099572,
+      "stars": 77086,
+      "forks": 5280,
+      "pillarPoints": {
+        "popularity": 2.2887029288702934,
+        "activity": 14.225784895611948,
+        "growth": 9.364705367645326,
+        "health": 13.585450010247973,
+        "impact": 9.931866408620184
+      }
+    },
+    {
+      "fullName": "microsoft/ai-agents-for-beginners",
+      "rank": 152,
+      "score": 49.13428513945004,
+      "stars": 83217,
+      "forks": 27224,
+      "pillarPoints": {
+        "popularity": 6.7322175732217575,
+        "activity": 9.979233395530091,
+        "growth": 10.715810783991769,
+        "health": 13.17208368200837,
+        "impact": 8.53493970469805
+      }
+    },
+    {
+      "fullName": "tailwindlabs/tailwindcss",
+      "rank": 153,
+      "score": 49.08256482908182,
+      "stars": 99163,
+      "forks": 6181,
+      "pillarPoints": {
+        "popularity": 6.606694560669456,
+        "activity": 12.114673137927175,
+        "growth": 6.237502575922858,
+        "health": 13.956412472151802,
+        "impact": 10.16728208241053
+      }
+    },
+    {
+      "fullName": "syncthing/syncthing",
+      "rank": 154,
+      "score": 48.77330379630234,
+      "stars": 91668,
+      "forks": 5672,
+      "pillarPoints": {
+        "popularity": 5.715481171548118,
+        "activity": 12.461716927503023,
+        "growth": 10.37659885090697,
+        "health": 11.99295748310637,
+        "impact": 8.226549363237867
       }
     },
     {
       "fullName": "microsoft/Web-Dev-For-Beginners",
-      "rank": 181,
-      "score": 40.861649562268795,
-      "stars": 97263,
-      "forks": 16219,
+      "rank": 155,
+      "score": 48.527472362790704,
+      "stars": 97332,
+      "forks": 16249,
       "pillarPoints": {
-        "popularity": 9.481171548117157,
-        "activity": 6.857487128260457,
-        "growth": 10.35425616746182,
-        "health": 7.519528090770939,
-        "impact": 6.649206627658424
-      }
-    },
-    {
-      "fullName": "fatedier/frp",
-      "rank": 182,
-      "score": 40.58080065283012,
-      "stars": 111074,
-      "forks": 15353,
-      "pillarPoints": {
-        "popularity": 9.589958158995818,
-        "activity": 9.45451125806934,
-        "growth": 2.8619641077042686,
-        "health": 11.609884178362186,
-        "impact": 7.0644829496985055
+        "popularity": 9.414225941422593,
+        "activity": 9.852779624754165,
+        "growth": 11.282964150776548,
+        "health": 11.337848454437632,
+        "impact": 6.639654191399767
       }
     },
     {
       "fullName": "ayghri/i-have-adhd",
-      "rank": 183,
-      "score": 39.467056038445385,
-      "stars": 65212,
-      "forks": 3843,
+      "rank": 156,
+      "score": 48.253656462493964,
+      "stars": 66496,
+      "forks": 3929,
       "pillarPoints": {
-        "popularity": 0.8033472803347281,
-        "activity": 12.629101687479396,
-        "growth": 8.614655542639188,
-        "health": 10.52608021468038,
-        "impact": 6.89387131331169
+        "popularity": 0.8284518828451884,
+        "activity": 12.150241966935134,
+        "growth": 16.806345412716443,
+        "health": 11.70467310948532,
+        "impact": 6.763944090511878
       }
     },
     {
-      "fullName": "danielmiessler/SecLists",
-      "rank": 184,
-      "score": 39.437419844229744,
-      "stars": 75188,
-      "forks": 25216,
+      "fullName": "JuliusBrussee/caveman",
+      "rank": 157,
+      "score": 48.030438736302806,
+      "stars": 126781,
+      "forks": 7420,
       "pillarPoints": {
-        "popularity": 7.92887029288703,
-        "activity": 10.334897939884852,
-        "growth": 6.895788013647142,
-        "health": 7.715536052219562,
-        "impact": 6.562327545591157
+        "popularity": 6.682008368200837,
+        "activity": 11.628644115028694,
+        "growth": 8.280871894850545,
+        "health": 12.257664370656455,
+        "impact": 9.181249987566275
       }
     },
     {
-      "fullName": "ruanyf/weekly",
-      "rank": 185,
-      "score": 39.428351965319585,
-      "stars": 109470,
-      "forks": 4610,
+      "fullName": "fatedier/frp",
+      "rank": 158,
+      "score": 47.813283415918605,
+      "stars": 111148,
+      "forks": 15369,
       "pillarPoints": {
-        "popularity": 7.502092050209207,
-        "activity": 9.493013445387096,
-        "growth": 11.307796336484879,
-        "health": 5.7346831058760595,
-        "impact": 5.390767027362342
+        "popularity": 9.560669456066947,
+        "activity": 12.398452832357101,
+        "growth": 6.776206327171142,
+        "health": 11.947574969925018,
+        "impact": 7.130379830398399
       }
     },
     {
-      "fullName": "odysseus-dev/odysseus",
-      "rank": 186,
-      "score": 39.05382104752064,
-      "stars": 96185,
-      "forks": 2090,
+      "fullName": "colbymchenry/codegraph",
+      "rank": 159,
+      "score": 47.727343835532565,
+      "stars": 80203,
+      "forks": 5361,
       "pillarPoints": {
-        "popularity": 5.372384937238494,
-        "activity": 10.017797546160558,
-        "growth": 2.670171922703347,
-        "health": 10.937771268811021,
-        "impact": 10.055695372607225
+        "popularity": 1.6359832635983265,
+        "activity": 17.300262314703378,
+        "growth": 8.323062280634595,
+        "health": 10.698202342570223,
+        "impact": 9.769833634026043
       }
     },
     {
-      "fullName": "vuejs/vue",
-      "rank": 187,
-      "score": 39.00823149773143,
-      "stars": 211919,
-      "forks": 33736,
+      "fullName": "PaddlePaddle/PaddleOCR",
+      "rank": 160,
+      "score": 47.62544829137041,
+      "stars": 94447,
+      "forks": 11818,
       "pillarPoints": {
-        "popularity": 15.89539748953975,
-        "activity": 1.4143561178663804,
-        "growth": 5.557322175732218,
-        "health": 7.334799476525415,
-        "impact": 8.806356238067671
+        "popularity": 6.661087866108787,
+        "activity": 8.678705556239997,
+        "growth": 13.688164701615355,
+        "health": 8.946607680480504,
+        "impact": 9.650882486925767
       }
     },
     {
-      "fullName": "multica-ai/andrej-karpathy-skills",
-      "rank": 188,
-      "score": 38.981119207243246,
-      "stars": 239178,
-      "forks": 23758,
+      "fullName": "awesome-selfhosted/awesome-selfhosted",
+      "rank": 161,
+      "score": 47.56778516556777,
+      "stars": 346269,
+      "forks": 16152,
       "pillarPoints": {
-        "popularity": 12.347280334728035,
-        "activity": 1.4074481305888316,
-        "growth": 12.114333644584514,
-        "health": 5.958290167364017,
-        "impact": 7.153766929977852
+        "popularity": 15.899581589958162,
+        "activity": 6.2354166161028814,
+        "growth": 12.673966374267723,
+        "health": 7.835983263598329,
+        "impact": 4.922837321640681
       }
     },
     {
-      "fullName": "trimstray/the-book-of-secret-knowledge",
-      "rank": 189,
-      "score": 38.22079587706098,
-      "stars": 264296,
-      "forks": 15065,
+      "fullName": "axios/axios",
+      "rank": 162,
+      "score": 47.293968778613845,
+      "stars": 109396,
+      "forks": 12686,
       "pillarPoints": {
-        "popularity": 13.062761506276152,
-        "activity": 1.4074477012006867,
-        "growth": 11.539233391789733,
-        "health": 7.673640167364017,
-        "impact": 4.537713110430387
+        "popularity": 9.876569037656905,
+        "activity": 10.848869728841459,
+        "growth": 4.689849769503999,
+        "health": 13.741312515888055,
+        "impact": 8.137367726723426
       }
     },
     {
-      "fullName": "papers-we-love/papers-we-love",
-      "rank": 190,
-      "score": 37.7060887814993,
-      "stars": 112187,
-      "forks": 6485,
+      "fullName": "github/gitignore",
+      "rank": 163,
+      "score": 46.93236720422377,
+      "stars": 176531,
+      "forks": 81907,
       "pillarPoints": {
-        "popularity": 8.82426778242678,
-        "activity": 7.138285969603583,
-        "growth": 6.344549447812836,
-        "health": 11.176804362857972,
-        "impact": 4.222181218798127
+        "popularity": 17.104602510460253,
+        "activity": 7.49338400806185,
+        "growth": 2.6112493298538904,
+        "health": 11.936060226140665,
+        "impact": 7.787071129707113
       }
     },
     {
-      "fullName": "asgeirtj/system_prompts_leaks",
-      "rank": 191,
-      "score": 37.57976704856803,
-      "stars": 74239,
-      "forks": 12213,
+      "fullName": "Leonxlnx/taste-skill",
+      "rank": 164,
+      "score": 46.11552075995057,
+      "stars": 129323,
+      "forks": 8785,
       "pillarPoints": {
-        "popularity": 3.7824267782426784,
-        "activity": 9.263143974938309,
-        "growth": 9.075755383881729,
-        "health": 9.418756952691075,
-        "impact": 6.039683958814235
+        "popularity": 6.589958158995817,
+        "activity": 10.86587891782359,
+        "growth": 9.525094739076522,
+        "health": 11.406588429142694,
+        "impact": 7.728000514911951
       }
     },
     {
-      "fullName": "eternity4719/HowToLiveBetter",
-      "rank": 192,
-      "score": 37.37249570594314,
-      "stars": 78697,
-      "forks": 6973,
+      "fullName": "django/django",
+      "rank": 165,
+      "score": 46.04837290993074,
+      "stars": 91325,
+      "forks": 34898,
       "pillarPoints": {
-        "popularity": 2.0000000000000004,
-        "activity": 9.442539990826974,
-        "growth": 6.305522580654488,
-        "health": 11.482204565727919,
-        "impact": 8.142228568733755
+        "popularity": 11.841004184100418,
+        "activity": 9.50501369997279,
+        "growth": 4.20389988267436,
+        "health": 12.771635059501168,
+        "impact": 7.726820083682008
       }
     },
     {
-      "fullName": "Chalarangelo/30-seconds-of-code",
-      "rank": 193,
-      "score": 37.2809516744727,
-      "stars": 129687,
-      "forks": 12503,
+      "fullName": "sindresorhus/awesome",
+      "rank": 166,
+      "score": 45.98587162527343,
+      "stars": 552777,
+      "forks": 39072,
       "pillarPoints": {
-        "popularity": 11.506276150627615,
-        "activity": 4.968263250112636,
-        "growth": 5.592696009971805,
-        "health": 9.343140167364016,
-        "impact": 5.870576096396626
+        "popularity": 17.790794979079504,
+        "activity": 1.756496377493059,
+        "growth": 12.678585541544187,
+        "health": 7.7218001519202275,
+        "impact": 6.038194575236455
       }
     },
     {
-      "fullName": "CyC2018/CS-Notes",
-      "rank": 194,
-      "score": 36.79807290441672,
-      "stars": 186674,
-      "forks": 50546,
+      "fullName": "unclecode/crawl4ai",
+      "rank": 167,
+      "score": 45.83473163868952,
+      "stars": 89010,
+      "forks": 9313,
       "pillarPoints": {
-        "popularity": 15.451882845188287,
-        "activity": 6.290022258512564,
-        "growth": 1.4428016031160513,
-        "health": 7.031899224791559,
-        "impact": 6.581466972808256
+        "popularity": 4.125523012552302,
+        "activity": 12.757898106634505,
+        "growth": 7.860649175055899,
+        "health": 13.425297095025357,
+        "impact": 7.66536424942146
       }
     },
     {
-      "fullName": "AUTOMATIC1111/stable-diffusion-webui",
-      "rank": 195,
-      "score": 36.63759950572678,
-      "stars": 165414,
-      "forks": 30959,
+      "fullName": "Egonex-AI/Understand-Anything",
+      "rank": 168,
+      "score": 45.79301528012925,
+      "stars": 96418,
+      "forks": 8201,
       "pillarPoints": {
-        "popularity": 14.422594142259415,
-        "activity": 1.4823832084445663,
-        "growth": 4.703765690376569,
-        "health": 5.493655074478906,
-        "impact": 10.535201390167325
+        "popularity": 4.410041841004184,
+        "activity": 11.679470801725998,
+        "growth": 10.04171571742281,
+        "health": 11.368123218403491,
+        "impact": 8.293663701572761
       }
     },
     {
-      "fullName": "tensorflow/models",
-      "rank": 196,
-      "score": 36.26298059811978,
-      "stars": 77628,
-      "forks": 44678,
+      "fullName": "krahets/hello-algo",
+      "rank": 169,
+      "score": 45.32768689022506,
+      "stars": 133263,
+      "forks": 15621,
       "pillarPoints": {
-        "popularity": 10.276150627615062,
-        "activity": 5.850373631234095,
-        "growth": 2.6433144394390666,
-        "health": 8.839585414475907,
-        "impact": 8.653556485355649
-      }
-    },
-    {
-      "fullName": "react/create-react-app",
-      "rank": 197,
-      "score": 35.60747800696032,
-      "stars": 103199,
-      "forks": 26790,
-      "pillarPoints": {
-        "popularity": 12.04602510460251,
-        "activity": 1.7749193774186718,
-        "growth": 4.703765690376569,
-        "health": 7.370500039486065,
-        "impact": 9.712267795076505
-      }
-    },
-    {
-      "fullName": "HKUDS/CLI-Anything",
-      "rank": 198,
-      "score": 35.41323525999551,
-      "stars": 71718,
-      "forks": 6688,
-      "pillarPoints": {
-        "popularity": 2.3096234309623433,
-        "activity": 3.9516352456788217,
-        "growth": 15.038493723849372,
-        "health": 5.834605394174405,
-        "impact": 8.278877465330565
-      }
-    },
-    {
-      "fullName": "MunGell/awesome-for-beginners",
-      "rank": 199,
-      "score": 35.2844077437383,
-      "stars": 92203,
-      "forks": 8101,
-      "pillarPoints": {
-        "popularity": 6.577405857740586,
-        "activity": 4.597897229097108,
-        "growth": 11.9921276746886,
-        "health": 8.163682768748052,
-        "impact": 3.9532942134639524
-      }
-    },
-    {
-      "fullName": "d3/d3",
-      "rank": 200,
-      "score": 35.047045914784086,
-      "stars": 114089,
-      "forks": 22653,
-      "pillarPoints": {
-        "popularity": 11.08786610878661,
-        "activity": 7.197613658592227,
-        "growth": 1.985277413727875,
-        "health": 7.054220415949497,
-        "impact": 7.722068317727872
-      }
-    },
-    {
-      "fullName": "996icu/996.ICU",
-      "rank": 201,
-      "score": 34.83354589959062,
-      "stars": 277243,
-      "forks": 20594,
-      "pillarPoints": {
-        "popularity": 15.794979079497908,
-        "activity": 1.4074477012007103,
-        "growth": 4.703765690376569,
-        "health": 6.680615167364016,
-        "impact": 6.246738261151416
-      }
-    },
-    {
-      "fullName": "openai/whisper",
-      "rank": 202,
-      "score": 34.42817057846894,
-      "stars": 114375,
-      "forks": 13850,
-      "pillarPoints": {
-        "popularity": 8.280334728033473,
-        "activity": 1.5769299369113583,
-        "growth": 9.693179320479311,
-        "health": 6.873640167364018,
-        "impact": 8.004086425680773
-      }
-    },
-    {
-      "fullName": "ytdl-org/youtube-dl",
-      "rank": 203,
-      "score": 34.41367168535573,
-      "stars": 141735,
-      "forks": 10677,
-      "pillarPoints": {
-        "popularity": 11.910041841004185,
-        "activity": 6.134496231119795,
-        "growth": 1.2399024964118148,
-        "health": 7.4587745986521545,
-        "impact": 7.670456518167781
-      }
-    },
-    {
-      "fullName": "donnemartin/system-design-primer",
-      "rank": 204,
-      "score": 34.28035944011711,
-      "stars": 379606,
-      "forks": 59481,
-      "pillarPoints": {
-        "popularity": 16.523012552301257,
-        "activity": 1.9219792951476768,
-        "growth": 5.319665271966527,
-        "health": 4.257034617277725,
-        "impact": 6.258667703423922
-      }
-    },
-    {
-      "fullName": "airbnb/javascript",
-      "rank": 205,
-      "score": 33.9902807792587,
-      "stars": 148020,
-      "forks": 26455,
-      "pillarPoints": {
-        "popularity": 14.280334728033475,
-        "activity": 2.0260254413501397,
-        "growth": 4.703765690376569,
-        "health": 7.007303710315538,
-        "impact": 5.972851209182973
-      }
-    },
-    {
-      "fullName": "Anduin2017/HowToCook",
-      "rank": 206,
-      "score": 33.877378203923826,
-      "stars": 104609,
-      "forks": 11243,
-      "pillarPoints": {
-        "popularity": 8.06276150627615,
-        "activity": 5.957200238877116,
-        "growth": 4.7952491216700475,
-        "health": 8.908558926846283,
-        "impact": 6.153608410254228
-      }
-    },
-    {
-      "fullName": "DigitalPlatDev/FreeDomain",
-      "rank": 207,
-      "score": 33.16085642457987,
-      "stars": 210393,
-      "forks": 4727,
-      "pillarPoints": {
-        "popularity": 7.646443514644352,
-        "activity": 1.4086098311241377,
-        "growth": 9.465315692477173,
-        "health": 8.171190167364017,
-        "impact": 6.469297218970188
-      }
-    },
-    {
-      "fullName": "yangshun/tech-interview-handbook",
-      "rank": 208,
-      "score": 33.077022263136605,
-      "stars": 143902,
-      "forks": 16932,
-      "pillarPoints": {
-        "popularity": 11.93723849372385,
-        "activity": 1.9108671584438435,
-        "growth": 6.243653251219636,
-        "health": 7.920400616572534,
-        "impact": 5.064862743176741
-      }
-    },
-    {
-      "fullName": "justjavac/free-programming-books-zh_CN",
-      "rank": 209,
-      "score": 33.05921337912524,
-      "stars": 119779,
-      "forks": 28226,
-      "pillarPoints": {
-        "popularity": 12.058577405857744,
-        "activity": 1.4078757117465133,
-        "growth": 5.536046245111191,
-        "health": 8.873640167364016,
-        "impact": 5.183073849045773
-      }
-    },
-    {
-      "fullName": "shareAI-lab/learn-claude-code",
-      "rank": 210,
-      "score": 33.044412171801625,
-      "stars": 81403,
-      "forks": 12965,
-      "pillarPoints": {
-        "popularity": 3.9393305439330546,
-        "activity": 5.006906684220003,
-        "growth": 4.866502561120628,
-        "health": 12.288029553166696,
-        "impact": 6.943642829361249
-      }
-    },
-    {
-      "fullName": "expressjs/express",
-      "rank": 211,
-      "score": 33.0118210162936,
-      "stars": 69852,
-      "forks": 26108,
-      "pillarPoints": {
-        "popularity": 7.870292887029288,
-        "activity": 6.456020802837164,
-        "growth": 3.58993240919578,
-        "health": 6.544445210118398,
-        "impact": 8.551129707112972
-      }
-    },
-    {
-      "fullName": "anuraghazra/github-readme-stats",
-      "rank": 212,
-      "score": 32.922110882467294,
-      "stars": 79837,
-      "forks": 38336,
-      "pillarPoints": {
-        "popularity": 7.426778242677826,
-        "activity": 4.253854709520739,
-        "growth": 5.339748953974896,
-        "health": 7.686385880059523,
-        "impact": 8.21534309623431
-      }
-    },
-    {
-      "fullName": "trekhleb/javascript-algorithms",
-      "rank": 213,
-      "score": 32.77492617310258,
-      "stars": 196756,
-      "forks": 30950,
-      "pillarPoints": {
-        "popularity": 14.987447698744768,
-        "activity": 1.4077973261789307,
-        "growth": 4.703765690376569,
-        "health": 6.260135962675884,
-        "impact": 5.415779495126431
-      }
-    },
-    {
-      "fullName": "getify/You-Dont-Know-JS",
-      "rank": 214,
-      "score": 32.56864905224544,
-      "stars": 184837,
-      "forks": 33276,
-      "pillarPoints": {
-        "popularity": 14.891213389121342,
-        "activity": 1.7098314185135077,
-        "growth": 2.1037656903765694,
-        "health": 8.828940167364019,
-        "impact": 5.034898386870005
-      }
-    },
-    {
-      "fullName": "666ghj/MiroFish",
-      "rank": 215,
-      "score": 32.4583772129235,
-      "stars": 87794,
-      "forks": 13297,
-      "pillarPoints": {
-        "popularity": 4.577405857740586,
-        "activity": 2.9953184640857935,
-        "growth": 10.184666269734365,
-        "health": 7.1680414549342695,
-        "impact": 7.5329451664284885
-      }
-    },
-    {
-      "fullName": "shanraisshan/claude-code-best-practice",
-      "rank": 216,
-      "score": 31.770945237649805,
-      "stars": 69725,
-      "forks": 6907,
-      "pillarPoints": {
-        "popularity": 1.665271966527197,
-        "activity": 9.685904528575593,
-        "growth": 7.171911519188409,
-        "health": 7.686558176445378,
-        "impact": 5.561299046913232
-      }
-    },
-    {
-      "fullName": "OpenCut-app/OpenCut",
-      "rank": 217,
-      "score": 30.86615281238696,
-      "stars": 100040,
-      "forks": 10045,
-      "pillarPoints": {
-        "popularity": 5.857740585774061,
-        "activity": 3.7206862007372727,
-        "growth": 8.9585486092899,
-        "health": 4.640452538336187,
-        "impact": 7.688724878249538
-      }
-    },
-    {
-      "fullName": "jackfrued/Python-100-Days",
-      "rank": 218,
-      "score": 30.676038037440527,
-      "stars": 188163,
-      "forks": 55630,
-      "pillarPoints": {
-        "popularity": 14.205020920502095,
-        "activity": 1.7751744130608962,
-        "growth": 5.91508514827153,
-        "health": 3.0941552766951963,
-        "impact": 5.68660227891081
+        "popularity": 10.430962343096235,
+        "activity": 7.181293421076142,
+        "growth": 7.520697156176218,
+        "health": 12.0918970302632,
+        "impact": 8.102836939613262
       }
     },
     {
       "fullName": "microsoft/ML-For-Beginners",
-      "rank": 219,
-      "score": 30.263075567598435,
-      "stars": 92662,
-      "forks": 23031,
+      "rank": 170,
+      "score": 45.32148710778682,
+      "stars": 92821,
+      "forks": 23078,
       "pillarPoints": {
-        "popularity": 8.209205020920503,
-        "activity": 5.096993183059533,
-        "growth": 2.4691159863052268,
-        "health": 7.344906823998469,
-        "impact": 7.142854553314702
+        "popularity": 8.062761506276152,
+        "activity": 9.138474788793511,
+        "growth": 8.37445357709596,
+        "health": 12.609140650144834,
+        "impact": 7.13665658547637
+      }
+    },
+    {
+      "fullName": "rasbt/LLMs-from-scratch",
+      "rank": 171,
+      "score": 45.140572531100986,
+      "stars": 109986,
+      "forks": 17007,
+      "pillarPoints": {
+        "popularity": 8.589958158995817,
+        "activity": 7.495461687691021,
+        "growth": 9.337626868588183,
+        "health": 12.6859266985705,
+        "impact": 7.03159911725547
+      }
+    },
+    {
+      "fullName": "TauricResearch/TradingAgents",
+      "rank": 172,
+      "score": 44.64521230801553,
+      "stars": 126354,
+      "forks": 24145,
+      "pillarPoints": {
+        "popularity": 9.667364016736402,
+        "activity": 10.393736576069903,
+        "growth": 5.961078034331266,
+        "health": 10.363502866773496,
+        "impact": 8.259530814104465
+      }
+    },
+    {
+      "fullName": "VoltAgent/awesome-design-md",
+      "rank": 173,
+      "score": 44.099289447852314,
+      "stars": 140565,
+      "forks": 15242,
+      "pillarPoints": {
+        "popularity": 8.644351464435147,
+        "activity": 6.069685567384926,
+        "growth": 15.175237915587958,
+        "health": 6.717324464550578,
+        "impact": 7.492690035893698
+      }
+    },
+    {
+      "fullName": "msitarzewski/agency-agents",
+      "rank": 174,
+      "score": 43.846301950866454,
+      "stars": 175515,
+      "forks": 28701,
+      "pillarPoints": {
+        "popularity": 12.70292887029289,
+        "activity": 5.836117272418842,
+        "growth": 8.625037586991322,
+        "health": 8.204561593810805,
+        "impact": 8.477656627352594
+      }
+    },
+    {
+      "fullName": "anthropics/skills",
+      "rank": 175,
+      "score": 43.57916384781539,
+      "stars": 208098,
+      "forks": 24376,
+      "pillarPoints": {
+        "popularity": 12.188284518828452,
+        "activity": 5.570117438020207,
+        "growth": 13.16610418940867,
+        "health": 4.275747438767888,
+        "impact": 8.378910262790171
+      }
+    },
+    {
+      "fullName": "hacksider/Deep-Live-Cam",
+      "rank": 176,
+      "score": 43.352495532927286,
+      "stars": 99536,
+      "forks": 14579,
+      "pillarPoints": {
+        "popularity": 6.95397489539749,
+        "activity": 10.951918394517888,
+        "growth": 7.357545877834763,
+        "health": 11.199048329901835,
+        "impact": 6.89000803527531
+      }
+    },
+    {
+      "fullName": "OpenMontageInc/OpenMontage",
+      "rank": 177,
+      "score": 42.91950935637903,
+      "stars": 87696,
+      "forks": 12021,
+      "pillarPoints": {
+        "popularity": 4.897489539748954,
+        "activity": 8.908130408170626,
+        "growth": 8.929258579028764,
+        "health": 11.80563480741778,
+        "impact": 8.378996022012904
+      }
+    },
+    {
+      "fullName": "laravel/laravel",
+      "rank": 178,
+      "score": 42.85178970050637,
+      "stars": 85447,
+      "forks": 25125,
+      "pillarPoints": {
+        "popularity": 10.09623430962343,
+        "activity": 7.930777197553608,
+        "growth": 5.552101050317729,
+        "health": 10.939550209205024,
+        "impact": 8.33312693380658
+      }
+    },
+    {
+      "fullName": "Panniantong/Agent-Reach",
+      "rank": 179,
+      "score": 42.740254042888765,
+      "stars": 120355,
+      "forks": 10927,
+      "pillarPoints": {
+        "popularity": 6.677824267782427,
+        "activity": 10.211332664110978,
+        "growth": 9.420541940809683,
+        "health": 8.100019619411809,
+        "impact": 8.33053555077387
+      }
+    },
+    {
+      "fullName": "massgravel/Microsoft-Activation-Scripts",
+      "rank": 180,
+      "score": 42.307680877288846,
+      "stars": 203294,
+      "forks": 19100,
+      "pillarPoints": {
+        "popularity": 11.855648535564853,
+        "activity": 6.336947929018573,
+        "growth": 7.6969598823903445,
+        "health": 9.239824801328474,
+        "impact": 7.1782997289866035
+      }
+    },
+    {
+      "fullName": "521xueweihan/HelloGitHub",
+      "rank": 181,
+      "score": 41.72165925476602,
+      "stars": 195220,
+      "forks": 13525,
+      "pillarPoints": {
+        "popularity": 11.594142259414225,
+        "activity": 7.6513800437632975,
+        "growth": 9.026207553482363,
+        "health": 6.304551070726099,
+        "impact": 7.145378327380031
+      }
+    },
+    {
+      "fullName": "ossu/computer-science",
+      "rank": 182,
+      "score": 41.706440089431126,
+      "stars": 213383,
+      "forks": 26515,
+      "pillarPoints": {
+        "popularity": 14.82845188284519,
+        "activity": 4.992554149392285,
+        "growth": 7.375853618740229,
+        "health": 9.00005392301632,
+        "impact": 5.509526515437099
+      }
+    },
+    {
+      "fullName": "d3/d3",
+      "rank": 183,
+      "score": 41.61507299490354,
+      "stars": 114138,
+      "forks": 22643,
+      "pillarPoints": {
+        "popularity": 11.016736401673642,
+        "activity": 9.020049367041068,
+        "growth": 4.951691760095354,
+        "health": 8.92535328777466,
+        "impact": 7.701242178318825
+      }
+    },
+    {
+      "fullName": "practical-tutorials/project-based-learning",
+      "rank": 184,
+      "score": 41.49907382395041,
+      "stars": 291551,
+      "forks": 36911,
+      "pillarPoints": {
+        "popularity": 15.175732217573223,
+        "activity": 6.083175438426746,
+        "growth": 8.488151750970335,
+        "health": 5.619725389815061,
+        "impact": 6.132289027165045
+      }
+    },
+    {
+      "fullName": "papers-we-love/papers-we-love",
+      "rank": 185,
+      "score": 41.423234260121234,
+      "stars": 112396,
+      "forks": 6487,
+      "pillarPoints": {
+        "popularity": 8.765690376569038,
+        "activity": 7.247233217631857,
+        "growth": 8.919728729771363,
+        "health": 12.292393798004415,
+        "impact": 4.198188138144555
+      }
+    },
+    {
+      "fullName": "cloudflare/security-audit-skill",
+      "rank": 186,
+      "score": 41.31677890583209,
+      "stars": 87668,
+      "forks": 6310,
+      "pillarPoints": {
+        "popularity": 2.4288702928870296,
+        "activity": 10.432840897955115,
+        "growth": 9.212552301255231,
+        "health": 11.611651570818792,
+        "impact": 7.6308638429159235
       }
     },
     {
       "fullName": "gin-gonic/gin",
+      "rank": 187,
+      "score": 41.03237302865499,
+      "stars": 89702,
+      "forks": 8860,
+      "pillarPoints": {
+        "popularity": 6.7071129707112975,
+        "activity": 8.358119205165657,
+        "growth": 9.53723849372385,
+        "health": 10.19222045013195,
+        "impact": 6.237681908922234
+      }
+    },
+    {
+      "fullName": "odysseus-dev/odysseus",
+      "rank": 188,
+      "score": 40.49341226253951,
+      "stars": 96433,
+      "forks": 2104,
+      "pillarPoints": {
+        "popularity": 5.334728033472803,
+        "activity": 11.818861787737825,
+        "growth": 6.082105182411926,
+        "health": 7.378366392594736,
+        "impact": 9.879350866322214
+      }
+    },
+    {
+      "fullName": "anuraghazra/github-readme-stats",
+      "rank": 189,
+      "score": 40.29203154179777,
+      "stars": 79842,
+      "forks": 38340,
+      "pillarPoints": {
+        "popularity": 7.297071129707114,
+        "activity": 6.4455344303981335,
+        "growth": 10.125270227156008,
+        "health": 8.248728976293833,
+        "impact": 8.175426778242677
+      }
+    },
+    {
+      "fullName": "MunGell/awesome-for-beginners",
+      "rank": 190,
+      "score": 39.77360180100925,
+      "stars": 92452,
+      "forks": 8106,
+      "pillarPoints": {
+        "popularity": 6.447698744769874,
+        "activity": 7.1850173569917395,
+        "growth": 12.17662639400471,
+        "health": 10.14822088584918,
+        "impact": 3.8160384193937484
+      }
+    },
+    {
+      "fullName": "multica-ai/andrej-karpathy-skills",
+      "rank": 191,
+      "score": 39.33455390304927,
+      "stars": 241221,
+      "forks": 23993,
+      "pillarPoints": {
+        "popularity": 12.359832635983265,
+        "activity": 1.3862764127051903,
+        "growth": 12.517229840167584,
+        "health": 5.928164644351465,
+        "impact": 7.143050369841757
+      }
+    },
+    {
+      "fullName": "danielmiessler/SecLists",
+      "rank": 192,
+      "score": 39.202253112493594,
+      "stars": 75329,
+      "forks": 25207,
+      "pillarPoints": {
+        "popularity": 7.953974895397489,
+        "activity": 9.999536349942218,
+        "growth": 7.0443092233740305,
+        "health": 7.6508742236478255,
+        "impact": 6.553558420132028
+      }
+    },
+    {
+      "fullName": "donnemartin/system-design-primer",
+      "rank": 193,
+      "score": 38.84727418670617,
+      "stars": 380429,
+      "forks": 59536,
+      "pillarPoints": {
+        "popularity": 16.472803347280337,
+        "activity": 1.915418600270037,
+        "growth": 9.955586763618369,
+        "health": 4.217578236179784,
+        "impact": 6.2858872393576455
+      }
+    },
+    {
+      "fullName": "vuejs/vue",
+      "rank": 194,
+      "score": 38.334851461156,
+      "stars": 211871,
+      "forks": 33604,
+      "pillarPoints": {
+        "popularity": 15.84518828451883,
+        "activity": 1.3929009019940293,
+        "growth": 5.012552301255231,
+        "health": 7.3046739535128635,
+        "impact": 8.779536019875044
+      }
+    },
+    {
+      "fullName": "trimstray/the-book-of-secret-knowledge",
+      "rank": 195,
+      "score": 38.17012160011412,
+      "stars": 266034,
+      "forks": 15109,
+      "pillarPoints": {
+        "popularity": 13.06694560669456,
+        "activity": 1.3862761530835321,
+        "growth": 11.584986693896104,
+        "health": 7.643514644351465,
+        "impact": 4.488398502088464
+      }
+    },
+    {
+      "fullName": "AUTOMATIC1111/stable-diffusion-webui",
+      "rank": 196,
+      "score": 37.70149129376488,
+      "stars": 165443,
+      "forks": 30791,
+      "pillarPoints": {
+        "popularity": 14.334728033472807,
+        "activity": 1.4581347157562004,
+        "growth": 5.983721242115739,
+        "health": 5.463529551466354,
+        "impact": 10.461377750953778
+      }
+    },
+    {
+      "fullName": "ruanyf/weekly",
+      "rank": 197,
+      "score": 37.67571533223714,
+      "stars": 110039,
+      "forks": 4619,
+      "pillarPoints": {
+        "popularity": 7.481171548117155,
+        "activity": 8.875088668782922,
+        "growth": 10.305436092025792,
+        "health": 5.588833472209014,
+        "impact": 5.425185551102252
+      }
+    },
+    {
+      "fullName": "Chalarangelo/30-seconds-of-code",
+      "rank": 198,
+      "score": 36.36897542123551,
+      "stars": 129734,
+      "forks": 12500,
+      "pillarPoints": {
+        "popularity": 11.468619246861925,
+        "activity": 3.5832229929308372,
+        "growth": 6.202119405749927,
+        "health": 9.313014644351467,
+        "impact": 5.801999131341355
+      }
+    },
+    {
+      "fullName": "asgeirtj/system_prompts_leaks",
+      "rank": 199,
+      "score": 35.94691574437941,
+      "stars": 74664,
+      "forks": 12220,
+      "pillarPoints": {
+        "popularity": 3.7405857740585775,
+        "activity": 8.98286620532778,
+        "growth": 8.067199179917205,
+        "health": 9.209635231008956,
+        "impact": 5.946629354066889
+      }
+    },
+    {
+      "fullName": "jwasham/coding-interview-university",
+      "rank": 200,
+      "score": 35.686800849384475,
+      "stars": 365751,
+      "forks": 85222,
+      "pillarPoints": {
+        "popularity": 17.506276150627617,
+        "activity": 1.683119333298814,
+        "growth": 3.3828087410731866,
+        "health": 6.30797365508511,
+        "impact": 6.806622969299747
+      }
+    },
+    {
+      "fullName": "CyC2018/CS-Notes",
+      "rank": 201,
+      "score": 35.56496384433574,
+      "stars": 186692,
+      "forks": 50528,
+      "pillarPoints": {
+        "popularity": 15.468619246861925,
+        "activity": 4.900511832294762,
+        "growth": 1.6618006092052064,
+        "health": 6.981690019770638,
+        "impact": 6.552342136203213
+      }
+    },
+    {
+      "fullName": "Anduin2017/HowToCook",
+      "rank": 202,
+      "score": 35.52969475776732,
+      "stars": 104800,
+      "forks": 11245,
+      "pillarPoints": {
+        "popularity": 8.000000000000002,
+        "activity": 8.5038606879807,
+        "growth": 3.883533931991925,
+        "health": 9.01029937124194,
+        "impact": 6.132000766552747
+      }
+    },
+    {
+      "fullName": "react/create-react-app",
+      "rank": 203,
+      "score": 35.3963632067547,
+      "stars": 103190,
+      "forks": 26770,
+      "pillarPoints": {
+        "popularity": 11.903765690376572,
+        "activity": 1.3864596377676583,
+        "growth": 5.012552301255231,
+        "health": 7.340374516473512,
+        "impact": 9.753211060881723
+      }
+    },
+    {
+      "fullName": "tensorflow/models",
+      "rank": 204,
+      "score": 35.05057620203949,
+      "stars": 77624,
+      "forks": 44654,
+      "pillarPoints": {
+        "popularity": 10.242677824267783,
+        "activity": 4.52658848201573,
+        "growth": 2.952101050317727,
+        "health": 8.729125163429883,
+        "impact": 8.600083682008368
+      }
+    },
+    {
+      "fullName": "996icu/996.ICU",
+      "rank": 205,
+      "score": 34.99254323038432,
+      "stars": 277225,
+      "forks": 20575,
+      "pillarPoints": {
+        "popularity": 15.744769874476988,
+        "activity": 1.3862761530835463,
+        "growth": 5.012552301255231,
+        "health": 6.650489644351465,
+        "impact": 6.198455257217093
+      }
+    },
+    {
+      "fullName": "airbnb/javascript",
+      "rank": 206,
+      "score": 34.4401740799453,
+      "stars": 148006,
+      "forks": 26442,
+      "pillarPoints": {
+        "popularity": 14.225941422594143,
+        "activity": 2.0499583635750795,
+        "growth": 5.012552301255231,
+        "health": 7.19482079881712,
+        "impact": 5.956901193703726
+      }
+    },
+    {
+      "fullName": "ytdl-org/youtube-dl",
+      "rank": 207,
+      "score": 34.26407230740329,
+      "stars": 141767,
+      "forks": 10680,
+      "pillarPoints": {
+        "popularity": 11.855648535564853,
+        "activity": 5.164794225043715,
+        "growth": 2.1236373186873685,
+        "health": 7.408459749790423,
+        "impact": 7.711532478316932
+      }
+    },
+    {
+      "fullName": "trekhleb/javascript-algorithms",
+      "rank": 208,
+      "score": 33.692826019203245,
+      "stars": 196764,
+      "forks": 30940,
+      "pillarPoints": {
+        "popularity": 15.025104602510464,
+        "activity": 1.3864875474075935,
+        "growth": 5.713805693751714,
+        "health": 6.230010439663331,
+        "impact": 5.337417735870145
+      }
+    },
+    {
+      "fullName": "HKUDS/CLI-Anything",
+      "rank": 209,
+      "score": 33.57424572521184,
+      "stars": 73553,
+      "forks": 6781,
+      "pillarPoints": {
+        "popularity": 2.330543933054394,
+        "activity": 3.4050025311507497,
+        "growth": 13.802255057257321,
+        "health": 5.775757859510196,
+        "impact": 8.260686344239177
+      }
+    },
+    {
+      "fullName": "eternity4719/HowToLiveBetter",
+      "rank": 210,
+      "score": 33.56839446759115,
+      "stars": 79245,
+      "forks": 7026,
+      "pillarPoints": {
+        "popularity": 1.9246861924686192,
+        "activity": 8.656141273650526,
+        "growth": 5.6602914051562365,
+        "health": 9.2637227462092,
+        "impact": 8.063552850106563
+      }
+    },
+    {
+      "fullName": "justjavac/free-programming-books-zh_CN",
+      "rank": 211,
+      "score": 33.48587699766953,
+      "stars": 119825,
+      "forks": 28209,
+      "pillarPoints": {
+        "popularity": 11.98326359832636,
+        "activity": 1.386534989153664,
+        "growth": 6.175890785628934,
+        "health": 8.843514644351465,
+        "impact": 5.096672980209109
+      }
+    },
+    {
+      "fullName": "DigitalPlatDev/FreeDomain",
+      "rank": 212,
+      "score": 33.36653992837895,
+      "stars": 211208,
+      "forks": 4737,
+      "pillarPoints": {
+        "popularity": 7.585774058577408,
+        "activity": 1.3869788136053098,
+        "growth": 9.800277549147,
+        "health": 8.141064644351465,
+        "impact": 6.452444862697765
+      }
+    },
+    {
+      "fullName": "getify/You-Dont-Know-JS",
+      "rank": 213,
+      "score": 33.32478498071161,
+      "stars": 184844,
+      "forks": 33261,
+      "pillarPoints": {
+        "popularity": 14.891213389121342,
+        "activity": 1.5691069160615123,
+        "growth": 3.0566151334021288,
+        "health": 8.798814644351467,
+        "impact": 5.009034897775159
+      }
+    },
+    {
+      "fullName": "datawhalechina/hello-agents",
+      "rank": 214,
+      "score": 33.23406289095159,
+      "stars": 89936,
+      "forks": 11231,
+      "pillarPoints": {
+        "popularity": 4.380753138075314,
+        "activity": 7.115552531017105,
+        "growth": 6.741757369691596,
+        "health": 6.77939093864172,
+        "impact": 8.216608913525862
+      }
+    },
+    {
+      "fullName": "openai/whisper",
+      "rank": 215,
+      "score": 33.18723427774416,
+      "stars": 114743,
+      "forks": 13905,
+      "pillarPoints": {
+        "popularity": 8.192468619246862,
+        "activity": 1.5472324742656802,
+        "growth": 8.658775060519313,
+        "health": 6.843514644351465,
+        "impact": 7.945243479360843
+      }
+    },
+    {
+      "fullName": "yangshun/tech-interview-handbook",
+      "rank": 216,
+      "score": 32.281707174992185,
+      "stars": 143955,
+      "forks": 16921,
+      "pillarPoints": {
+        "popularity": 11.845188284518832,
+        "activity": 1.7540554993638928,
+        "growth": 6.316532900273497,
+        "health": 7.3644402853454904,
+        "impact": 5.001490205490471
+      }
+    },
+    {
+      "fullName": "x1xhlol/system-prompts-and-models-of-ai-tools",
+      "rank": 217,
+      "score": 31.83236545566708,
+      "stars": 145168,
+      "forks": 34569,
+      "pillarPoints": {
+        "popularity": 12.01673640167364,
+        "activity": 1.8024137272288032,
+        "growth": 6.745720845625888,
+        "health": 4.066980619836161,
+        "impact": 7.200513861302584
+      }
+    },
+    {
+      "fullName": "666ghj/MiroFish",
+      "rank": 218,
+      "score": 31.23291101380224,
+      "stars": 88224,
+      "forks": 13353,
+      "pillarPoints": {
+        "popularity": 4.481171548117155,
+        "activity": 2.8910311091151266,
+        "growth": 9.302195668434834,
+        "health": 7.049659614255474,
+        "impact": 7.508853073879649
+      }
+    },
+    {
+      "fullName": "expressjs/express",
+      "rank": 219,
+      "score": 31.229172586237038,
+      "stars": 69707,
+      "forks": 26308,
+      "pillarPoints": {
+        "popularity": 7.824267782426779,
+        "activity": 5.988178626005304,
+        "growth": 1.9004184100418413,
+        "health": 6.971956303327967,
+        "impact": 8.544351464435145
+      }
+    },
+    {
+      "fullName": "jackfrued/Python-100-Days",
       "rank": 220,
-      "score": 30.24295490246154,
-      "stars": 89743,
-      "forks": 8854,
+      "score": 31.00430144886973,
+      "stars": 188218,
+      "forks": 55610,
       "pillarPoints": {
-        "popularity": 6.815899581589957,
-        "activity": 6.031448003148892,
-        "growth": 3.2094401017983074,
-        "health": 7.879249738834878,
-        "impact": 6.306917477089505
+        "popularity": 14.175732217573223,
+        "activity": 1.7538263815491542,
+        "growth": 6.337171554077274,
+        "health": 3.064029753682644,
+        "impact": 5.673541541987434
       }
     },
     {
-      "fullName": "iluwatar/java-design-patterns",
+      "fullName": "OpenCut-app/OpenCut",
       "rank": 221,
-      "score": 29.806639775530716,
-      "stars": 94920,
-      "forks": 27308,
+      "score": 30.672754639761365,
+      "stars": 100465,
+      "forks": 10096,
       "pillarPoints": {
-        "popularity": 11.0836820083682,
-        "activity": 1.4682321902860467,
-        "growth": 5.315292474103164,
-        "health": 6.094695087761324,
-        "impact": 5.8447380150119805
+        "popularity": 5.7615062761506275,
+        "activity": 3.5964476541621875,
+        "growth": 9.1188341398098,
+        "health": 4.605306094821543,
+        "impact": 7.590660474817204
       }
     },
     {
-      "fullName": "karpathy/autoresearch",
+      "fullName": "deepseek-ai/DeepSeek-V3",
       "rank": 222,
-      "score": 29.719650550434746,
-      "stars": 101589,
-      "forks": 13901,
+      "score": 30.338777505864524,
+      "stars": 105035,
+      "forks": 16745,
       "pillarPoints": {
-        "popularity": 6.6987447698744775,
-        "activity": 1.4074477749546648,
-        "growth": 10.520525333302306,
-        "health": 3.9710337605302017,
-        "impact": 7.121898911773098
+        "popularity": 7.665271966527197,
+        "activity": 2.5380712417463527,
+        "growth": 6.793345839149111,
+        "health": 5.799347104842457,
+        "impact": 7.542741353599407
       }
     },
     {
       "fullName": "ChatGPTNextWeb/NextChat",
       "rank": 223,
-      "score": 29.499946219155802,
-      "stars": 88985,
-      "forks": 58312,
+      "score": 29.52138724685043,
+      "stars": 88975,
+      "forks": 58246,
       "pillarPoints": {
-        "popularity": 8.80334728033473,
-        "activity": 2.3646908060139835,
-        "growth": 0.5037656903765692,
-        "health": 6.843623613978636,
-        "impact": 10.984518828451884
+        "popularity": 8.759414225941423,
+        "activity": 2.183826654515795,
+        "growth": 0.8125523012552303,
+        "health": 6.814213311999907,
+        "impact": 10.951380753138073
       }
     },
     {
-      "fullName": "deepseek-ai/DeepSeek-V3",
+      "fullName": "karpathy/autoresearch",
       "rank": 224,
-      "score": 29.28062900407071,
-      "stars": 104976,
-      "forks": 16734,
+      "score": 29.320787405545936,
+      "stars": 102293,
+      "forks": 13973,
       "pillarPoints": {
-        "popularity": 7.7196652719665275,
-        "activity": 2.585402761180611,
-        "growth": 5.419132342285319,
-        "health": 5.961076940362347,
-        "impact": 7.595351688275908
+        "popularity": 6.644351464435147,
+        "activity": 1.386276197677521,
+        "growth": 10.328856044924024,
+        "health": 3.94090823751765,
+        "impact": 7.020395460991595
+      }
+    },
+    {
+      "fullName": "iluwatar/java-design-patterns",
+      "rank": 225,
+      "score": 29.298799377786576,
+      "stars": 94909,
+      "forks": 27288,
+      "pillarPoints": {
+        "popularity": 11.000000000000002,
+        "activity": 1.4230283784198128,
+        "growth": 5.012552301255231,
+        "health": 6.064569564748771,
+        "impact": 5.798649133362763
       }
     },
     {
       "fullName": "jlevy/the-art-of-command-line",
-      "rank": 225,
-      "score": 28.85625260480778,
-      "stars": 162909,
-      "forks": 14854,
+      "rank": 226,
+      "score": 29.223235116454475,
+      "stars": 162961,
+      "forks": 14843,
       "pillarPoints": {
-        "popularity": 12.305439330543935,
-        "activity": 1.4074477012006867,
-        "growth": 5.615898768846864,
-        "health": 4.921403650212227,
-        "impact": 4.606063154004067
+        "popularity": 12.154811715481172,
+        "activity": 1.3862761530835321,
+        "growth": 6.283032837121054,
+        "health": 4.891278127199675,
+        "impact": 4.507836283569041
+      }
+    },
+    {
+      "fullName": "shanraisshan/claude-code-best-practice",
+      "rank": 227,
+      "score": 28.950382329834984,
+      "stars": 69895,
+      "forks": 6916,
+      "pillarPoints": {
+        "popularity": 1.6527196652719665,
+        "activity": 8.838439198546066,
+        "growth": 5.709641466187461,
+        "health": 7.130722394521951,
+        "impact": 5.618859605307542
       }
     },
     {
       "fullName": "labuladong/fucking-algorithm",
-      "rank": 226,
-      "score": 28.22859536377677,
-      "stars": 136130,
-      "forks": 23483,
-      "pillarPoints": {
-        "popularity": 11.439330543933057,
-        "activity": 1.5286631636178059,
-        "growth": 1.086910156253722,
-        "health": 8.873640167364018,
-        "impact": 5.300051332608167
-      }
-    },
-    {
-      "fullName": "x1xhlol/system-prompts-and-models-of-ai-tools",
-      "rank": 227,
-      "score": 27.89758443624939,
-      "stars": 145071,
-      "forks": 34586,
-      "pillarPoints": {
-        "popularity": 12.033472803347282,
-        "activity": 1.9908468099328724,
-        "growth": 2.335669251503325,
-        "health": 4.2578949237467105,
-        "impact": 7.279700647719199
-      }
-    },
-    {
-      "fullName": "3b1b/manim",
       "rank": 228,
-      "score": 27.839448360748626,
-      "stars": 97442,
-      "forks": 7995,
+      "score": 28.564753854908272,
+      "stars": 136144,
+      "forks": 23464,
       "pillarPoints": {
-        "popularity": 6.652719665271967,
-        "activity": 1.9718100681010704,
-        "growth": 8.44208900820768,
-        "health": 5.270751837976922,
-        "impact": 5.502077781190982
-      }
-    },
-    {
-      "fullName": "Hack-with-Github/Awesome-Hacking",
-      "rank": 229,
-      "score": 27.69599982114757,
-      "stars": 127570,
-      "forks": 11134,
-      "pillarPoints": {
-        "popularity": 9.497907949790797,
-        "activity": 1.6272267810664403,
-        "growth": 5.382131835957574,
-        "health": 7.273640167364018,
-        "impact": 3.9150930869687435
-      }
-    },
-    {
-      "fullName": "PanJiaChen/vue-element-admin",
-      "rank": 230,
-      "score": 27.363987849092027,
-      "stars": 90063,
-      "forks": 30132,
-      "pillarPoints": {
-        "popularity": 8.87029288702929,
-        "activity": 1.4074519229336035,
-        "growth": 4.703765690376569,
-        "health": 5.362026154546667,
-        "impact": 7.020451194205897
+        "popularity": 11.435146443514647,
+        "activity": 1.4595668569461466,
+        "growth": 1.6055569075483795,
+        "health": 8.843514644351465,
+        "impact": 5.220969002547634
       }
     },
     {
       "fullName": "goldbergyoni/nodebestpractices",
-      "rank": 231,
-      "score": 27.355423928241706,
-      "stars": 105799,
-      "forks": 10709,
+      "rank": 229,
+      "score": 27.830014885836984,
+      "stars": 105812,
+      "forks": 10706,
       "pillarPoints": {
-        "popularity": 8.88284518828452,
-        "activity": 1.7747489589738399,
-        "growth": 5.198539989556708,
-        "health": 6.635663070931417,
-        "impact": 4.863626720495218
+        "popularity": 8.824267782426778,
+        "activity": 1.7535691385466547,
+        "growth": 5.779165110855905,
+        "health": 6.605537547918866,
+        "impact": 4.867475306088782
+      }
+    },
+    {
+      "fullName": "Hack-with-Github/Awesome-Hacking",
+      "rank": 230,
+      "score": 27.596279014798196,
+      "stars": 128194,
+      "forks": 11162,
+      "pillarPoints": {
+        "popularity": 9.435146443514645,
+        "activity": 1.5191615386312098,
+        "growth": 5.496523131808019,
+        "health": 7.243514644351465,
+        "impact": 3.901933256492856
+      }
+    },
+    {
+      "fullName": "PanJiaChen/vue-element-admin",
+      "rank": 231,
+      "score": 27.435858840328034,
+      "stars": 90051,
+      "forks": 30109,
+      "pillarPoints": {
+        "popularity": 8.79916317991632,
+        "activity": 1.3862802013663231,
+        "growth": 5.012552301255231,
+        "health": 5.331900631534116,
+        "impact": 6.905962526256043
+      }
+    },
+    {
+      "fullName": "3b1b/manim",
+      "rank": 232,
+      "score": 27.392319260365838,
+      "stars": 97751,
+      "forks": 8024,
+      "pillarPoints": {
+        "popularity": 6.476987447698745,
+        "activity": 1.809872532247097,
+        "growth": 8.389600483678201,
+        "health": 5.240625366904764,
+        "impact": 5.475233429837035
       }
     },
     {
       "fullName": "bregman-arie/devops-exercises",
-      "rank": 232,
-      "score": 26.325571653258752,
-      "stars": 87092,
-      "forks": 20719,
+      "rank": 233,
+      "score": 26.84176991930464,
+      "stars": 87168,
+      "forks": 20733,
       "pillarPoints": {
-        "popularity": 7.828451882845188,
-        "activity": 1.4074477013615623,
-        "growth": 6.292564693981317,
-        "health": 5.349318131858053,
-        "impact": 5.447789243212632
+        "popularity": 7.7238493723849375,
+        "activity": 1.3862761531808023,
+        "growth": 7.0478447539458,
+        "health": 5.3191926088455,
+        "impact": 5.364607030947599
       }
     },
     {
       "fullName": "macrozheng/mall",
-      "rank": 233,
-      "score": 26.258340938565986,
-      "stars": 85103,
-      "forks": 29797,
-      "pillarPoints": {
-        "popularity": 7.376569037656903,
-        "activity": 1.4296494570379357,
-        "growth": 5.230942998801035,
-        "health": 7.006338440886009,
-        "impact": 5.2148410041841
-      }
-    },
-    {
-      "fullName": "deepseek-ai/DeepSeek-R1",
       "rank": 234,
-      "score": 24.09958211719607,
-      "stars": 92072,
-      "forks": 11646,
+      "score": 26.783949115601644,
+      "stars": 85111,
+      "forks": 29793,
       "pillarPoints": {
-        "popularity": 4.859832635983264,
-        "activity": 1.5737660250418921,
-        "growth": 5.264049887855171,
-        "health": 5.9782495022528375,
-        "impact": 6.423684066062907
-      }
-    },
-    {
-      "fullName": "florinpop17/app-ideas",
-      "rank": 235,
-      "score": 23.793138596927754,
-      "stars": 98858,
-      "forks": 10674,
-      "pillarPoints": {
-        "popularity": 7.100418410041841,
-        "activity": 1.4074477012014615,
-        "growth": 5.703112518874997,
-        "health": 5.733343948719689,
-        "impact": 3.848816018089765
-      }
-    },
-    {
-      "fullName": "mtdvio/every-programmer-should-know",
-      "rank": 236,
-      "score": 23.75977551555465,
-      "stars": 100707,
-      "forks": 8751,
-      "pillarPoints": {
-        "popularity": 7.117154811715482,
-        "activity": 1.407447701388303,
-        "growth": 5.293332142761489,
-        "health": 6.028744496998704,
-        "impact": 3.913096362690672
-      }
-    },
-    {
-      "fullName": "ByteByteGoHq/system-design-101",
-      "rank": 237,
-      "score": 23.008392867121614,
-      "stars": 91602,
-      "forks": 10212,
-      "pillarPoints": {
-        "popularity": 4.89121338912134,
-        "activity": 1.4074477012006867,
-        "growth": 6.822209745688916,
-        "health": 4.828866336779392,
-        "impact": 5.05865569433128
-      }
-    },
-    {
-      "fullName": "ryanmcdermott/clean-code-javascript",
-      "rank": 238,
-      "score": 22.902451794497352,
-      "stars": 94682,
-      "forks": 12478,
-      "pillarPoints": {
-        "popularity": 7.2887029288702925,
-        "activity": 1.4074477012006867,
-        "growth": 5.104345628740349,
-        "health": 5.4198271951381995,
-        "impact": 3.6821283405478225
+        "popularity": 7.343096234309623,
+        "activity": 1.4033194984709698,
+        "growth": 5.6908403189479,
+        "health": 6.9642788379317295,
+        "impact": 5.382414225941422
       }
     },
     {
       "fullName": "nvbn/thefuck",
-      "rank": 239,
-      "score": 22.143338352979374,
-      "stars": 98020,
-      "forks": 3971,
+      "rank": 235,
+      "score": 25.255988974506685,
+      "stars": 98242,
+      "forks": 3975,
       "pillarPoints": {
-        "popularity": 5.786610878661088,
-        "activity": 1.4075552085191634,
-        "growth": 4.847698744769875,
-        "health": 5.672309122849043,
-        "impact": 4.429164398180203
+        "popularity": 5.615062761506277,
+        "activity": 1.75365958065318,
+        "growth": 7.744580252529014,
+        "health": 5.638950723124162,
+        "impact": 4.503735656694054
       }
     },
     {
-      "fullName": "Nutlope/hallmark",
-      "rank": 240,
-      "score": 19.478413397203543,
-      "stars": 68200,
-      "forks": 3815,
+      "fullName": "deepseek-ai/DeepSeek-R1",
+      "rank": 236,
+      "score": 24.64971678331897,
+      "stars": 92090,
+      "forks": 11654,
       "pillarPoints": {
-        "popularity": 0.40585774058577406,
-        "activity": 4.636061126591392,
-        "growth": 0.5037656903765692,
-        "health": 7.759691906681305,
-        "impact": 6.173036932968502
+        "popularity": 4.744769874476988,
+        "activity": 1.5457652522586804,
+        "growth": 6.181612337578523,
+        "health": 5.948123979240284,
+        "impact": 6.229445339764492
+      }
+    },
+    {
+      "fullName": "florinpop17/app-ideas",
+      "rank": 237,
+      "score": 24.327459811115446,
+      "stars": 98924,
+      "forks": 10667,
+      "pillarPoints": {
+        "popularity": 6.928870292887031,
+        "activity": 1.3862761530840004,
+        "growth": 6.489549750019223,
+        "health": 5.7032184257071386,
+        "impact": 3.819545189418055
+      }
+    },
+    {
+      "fullName": "mtdvio/every-programmer-should-know",
+      "rank": 238,
+      "score": 23.252732642027066,
+      "stars": 100706,
+      "forks": 8747,
+      "pillarPoints": {
+        "popularity": 6.97071129707113,
+        "activity": 1.3862761531969707,
+        "growth": 5.012552301255231,
+        "health": 5.998618973986151,
+        "impact": 3.8845739165175863
+      }
+    },
+    {
+      "fullName": "ByteByteGoHq/system-design-101",
+      "rank": 239,
+      "score": 23.23972213975553,
+      "stars": 91718,
+      "forks": 10216,
+      "pillarPoints": {
+        "popularity": 4.841004184100419,
+        "activity": 1.3862761530835321,
+        "growth": 7.187001695601021,
+        "health": 4.798740813766839,
+        "impact": 5.026699293203719
+      }
+    },
+    {
+      "fullName": "ryanmcdermott/clean-code-javascript",
+      "rank": 240,
+      "score": 22.92343993662494,
+      "stars": 94671,
+      "forks": 12446,
+      "pillarPoints": {
+        "popularity": 7.108786610878662,
+        "activity": 1.7535564878115653,
+        "growth": 5.012552301255231,
+        "health": 5.424848422336079,
+        "impact": 3.6236961143434026
       }
     }
   ]
